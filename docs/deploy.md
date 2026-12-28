@@ -34,12 +34,21 @@ None are required. The site is static: no server, no database, no API keys.
 
 `.node-version` sets the Node version. If a build complains about Node anyway, add `NODE_VERSION` = `22.23.4` under **Settings > Variables and Secrets**.
 
+## Google Search
+
+1. Open [Search Console](https://search.google.com/search-console). If the main domain is already there as a **Domain** property, it covers this site too. Otherwise add one and create the TXT record it asks for in Cloudflare, under **DNS**.
+2. Open **Sitemaps**, enter `https://<your address>/sitemap.xml` and submit it.
+3. Paste the home page address in the search box at the top and choose **Request indexing**. Do the same for `/simulator/`, `/en/` and `/en/simulator/`.
+
+The addresses in the sitemap come from `SITE_URL`, so set that first. New sites can take from days to several weeks to appear.
+
 ## Files that matter here
 
 - `public/_headers`: long caching for files whose names change with their content
 - `public/_redirects`: sends the old `/es/` addresses to the root, now that Spanish is the default
 - `public/og/`: the pictures shown when a link is shared. Redraw them with `npm run og`; their address changes with the picture
 - `src/pages/sitemap.xml.ts` and `robots.txt.ts`: tell search engines which pages exist
+- `public/favicon.*` and `public/img/small/`: icon formats and phone-sized pictures. Redraw them with `npm run sizes`
 - `src/pages/404.astro`: without it, Pages answers every wrong address with the home page
 
 ## Try the production version locally

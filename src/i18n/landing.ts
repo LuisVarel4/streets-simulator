@@ -1,7 +1,7 @@
 import type { Lang } from './ui.ts';
 
 const en = {
-  title: 'Change Medellín’s streets and watch the traffic', description: 'Widen a street, open a metro line or suspend pico y placa and see how Medellín’s traffic responds. Real city data, free, in your browser.',
+  search: 'Medellín traffic simulator: streets, metro, pico y placa', title: 'Change Medellín’s streets and watch the traffic', description: 'Widen a street, open a metro line or suspend pico y placa and see how Medellín’s traffic responds. Real city data, free, in your browser.',
   h1: 'Change a street in Medellín. Watch the traffic answer.',
   lead: 'Add a lane to Avenida 80, open a new metro line, suspend pico y placa. A traffic model reroutes everyone and shows what you gained, or lost.',
   open: 'Open the simulator', how: 'How it works', other: 'Español',
@@ -18,7 +18,7 @@ const en = {
   modes: { 'A pie': 'On foot', Masivo: 'Metro system', TPC: 'Bus', Motocicleta: 'Motorcycle', 'Automóvil': 'Car', Otros: 'Other', Taxi: 'Taxi', Bicicleta: 'Bicycle' } as Record<string, string>,
   fleet: [['2.54 million', 'vehicles registered in the valley at the end of 2025, about twice as many as in 2020'], ['120 and 67', 'motorcycles and cars per 1,000 residents. Motorcycle ownership is up 48 % since 2017'], ['31,000', 'taxis, plus at least 60,000 private cars working for ride apps']],
   fleetNote: 'Registration figures disagree between sources: other 2025 counts give 1.09 million motorcycles and 870,000 cars. The simulator uses trips made, not vehicles registered.',
-  pypTitle: 'Pico y placa', pypLead: 'On one weekday each, a fifth of the plates stay off the street from 5:00 to 20:00. Cars go by the last digit, motorcycles by the first.',
+  pypTitle: 'Pico y placa', pypHead: 'Pico y placa in Medellín', pypLead: 'On one weekday each, a fifth of the plates stay off the street from 5:00 to 20:00. Cars go by the last digit, motorcycles by the first.',
   pypAsk: 'Your digit', pypAnswer: 'You leave it parked on {d}.', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
   pypExempt: 'Exempt roads', pypExemptText: 'Within Medellín: Avenida Regional and Autopista Sur, Vía Las Palmas, the road to Occidente, Calle 33 between the Autopista Sur and Las Palmas, Calle 10 between the river and Terminal del Sur, and all rural districts.',
   pypVehicles: 'Exempt vehicles', pypVehiclesText: 'Electric, hybrid and gas vehicles with a valid registration.', pypDates: 'In force since 3 August 2026. Taxis follow their own calendar. Check with the city before you drive.',
@@ -38,7 +38,7 @@ const en = {
 };
 export type Landing = typeof en;
 const es: Landing = {
-  title: 'Cambia las calles de Medellín y mira el tráfico', description: 'Amplía una calle, abre una línea de metro o suspende el pico y placa y mira cómo responde el tráfico de Medellín. Datos reales, gratis y en tu navegador.',
+  search: 'Simulador de tráfico de Medellín: calles, metro y pico y placa', title: 'Cambia las calles de Medellín y mira el tráfico', description: 'Amplía una calle, abre una línea de metro o suspende el pico y placa y mira cómo responde el tráfico de Medellín. Datos reales, gratis y en tu navegador.',
   h1: 'Cambia una calle de Medellín. Mira cómo responde el tráfico.',
   lead: 'Agrégale un carril a la 80, abre una línea de metro, suspende el pico y placa. Un modelo de tráfico reacomoda a todo el mundo y te muestra qué ganaste o qué perdiste.',
   open: 'Abrir el simulador', how: 'Cómo funciona', other: 'English',
@@ -55,7 +55,7 @@ const es: Landing = {
   modes: { 'A pie': 'A pie', Masivo: 'Sistema Metro', TPC: 'Bus', Motocicleta: 'Moto', 'Automóvil': 'Carro', Otros: 'Otros', Taxi: 'Taxi', Bicicleta: 'Bicicleta' },
   fleet: [['2,54 millones', 'de vehículos registrados en el valle al cierre de 2025, cerca del doble que en 2020'], ['120 y 67', 'motos y carros por cada 1.000 habitantes. La tenencia de motos subió 48 % desde 2017'], ['31.000', 'taxis, y al menos 60.000 carros particulares que trabajan con aplicaciones']],
   fleetNote: 'Las cifras de matrícula no coinciden entre fuentes: otros conteos de 2025 dan 1,09 millones de motos y 870.000 carros. El simulador usa viajes hechos, no vehículos matriculados.',
-  pypTitle: 'Pico y placa', pypLead: 'Un día hábil cada una, la quinta parte de las placas no circula entre las 5:00 y las 20:00. En carros cuenta el último dígito; en motos, el primero.',
+  pypTitle: 'Pico y placa', pypHead: 'Pico y placa en Medellín', pypLead: 'Un día hábil cada una, la quinta parte de las placas no circula entre las 5:00 y las 20:00. En carros cuenta el último dígito; en motos, el primero.',
   pypAsk: 'Tu dígito', pypAnswer: 'Lo dejas guardado el {d}.', days: ['lunes', 'martes', 'miércoles', 'jueves', 'viernes'],
   pypExempt: 'Vías exentas', pypExemptText: 'En jurisdicción de Medellín: Avenida Regional y Autopista Sur, Vía Las Palmas, vía a Occidente, Calle 33 entre la Autopista Sur y Las Palmas, Calle 10 entre el río y la Terminal del Sur, y todos los corregimientos.',
   pypVehicles: 'Vehículos exentos', pypVehiclesText: 'Eléctricos, híbridos y a gas con registro vigente.', pypDates: 'Rige desde el 3 de agosto de 2026. Los taxis tienen su propio calendario. Confirma con la Alcaldía antes de salir.',

@@ -1,12 +1,13 @@
 ---
 /** The example scenarios as cards. Each picture is the model's own answer: blue streets empty, pink ones fill up. */
 import type { Landing } from '../../i18n/landing.ts';
+import { srcset } from '../../site.ts';
 interface Props { t: Landing; sim: string; n(v: number, d?: number): string; tries: { id: string; name: string; text: string; delay: number }[] }
 const { t, sim, n, tries } = Astro.props;
 ---
 <section class="sec try" id="try"><div class="in head"><h2>{t.tryTitle}</h2><div><p class="lead">{t.tryLead}</p><p class="legend">{t.legend.map((x, i) => <span><i class={['less', 'more', 'mark'][i]}></i>{x}</span>)}</p></div></div>
   <ul class="cards" data-rise>{tries.map((x) => <li><a href={`${sim}?try=${x.id}`}>
-    <span class="pic"><img src={`/img/map-${x.id}.webp`} alt="" width="720" height="900" loading="lazy" /></span>
+    <span class="pic"><img src={`/img/map-${x.id}.webp`} alt="" srcset={srcset(`map-${x.id}`, 720)} sizes="(max-width: 640px) 70vw, (max-width: 1120px) 264px, 20vw" width="720" height="900" loading="lazy" /></span>
     <b class:list={['delta', x.delay > 0 && 'more']}><span data-n>{`${x.delay > 0 ? '+' : '−'}${n(Math.abs(x.delay), 1)} %`}</span></b>
     <h3>{x.name}</h3><p>{x.text}</p><span class="go">{t.tryGo}</span></a></li>)}</ul>
   <p class="in center"><a class="cta" href={sim}>{t.open}</a></p>

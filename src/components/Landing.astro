@@ -25,7 +25,7 @@ const n = (v: number, d = 0) => v.toLocaleString(loc, { minimumFractionDigits: d
 const tries = Object.entries(t.tries).map(([id, [name, text]]) => ({ id, name, text, delay: read(`${ref}/experiments/${id}.json`).delay as number })).sort((a, b) => a.delay - b.delay);
 const kms = Object.entries(facts.kmByClass as Record<string, number>).filter(([k]) => k !== 'ramp') as [string, number][];
 ---
-<Base title={t.title} description={t.description} lang={lang} paths={HOME}>
+<Base title={t.title} search={t.search} description={t.description} lang={lang} paths={HOME}>
   <Header t={t} lang={lang} name={c.name} />
   <main>
   <section class="hero">

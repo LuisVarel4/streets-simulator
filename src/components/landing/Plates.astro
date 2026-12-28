@@ -6,7 +6,7 @@ interface Props { t: Landing; days: [number, number][] }
 const { t, days } = Astro.props;
 ---
 <section class="sec pyp" id="pyp"><div class="panel">
-  <div class="ask"><h2>{t.pypTitle}</h2><p class="lead">{t.pypLead}</p>
+  <div class="ask"><h2>{t.pypHead}</h2><p class="lead">{t.pypLead}</p>
     <fieldset id="digits"><legend>{t.pypAsk}</legend>{Array.from({ length: 10 }, (_, i) => <label><input type="radio" name="d" value={i} checked={i === 5} /><span>{i}</span></label>)}</fieldset>
     <p id="plate-a" aria-live="polite" data-t={t.pypAnswer} data-days={JSON.stringify(t.days)} data-rule={JSON.stringify(days)}>{fill(t.pypAnswer, { d: t.days[0] })}</p></div>
   <div class="ride"><svg class="car" viewBox="0 0 460 330" role="img" aria-label="ABC 12">

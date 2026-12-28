@@ -19,6 +19,7 @@
     "data:relief": "node scripts/build-relief.ts medellin",
     "maps": "node scripts/build-maps.ts medellin",
     "og": "node scripts/build-og.ts medellin",
+    "sizes": "node scripts/build-sizes.ts",
     "data:experiments": "node scripts/experiments.ts medellin"
   },
   "dependencies": {

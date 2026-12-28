@@ -1,6 +1,7 @@
 ---
 /** The streets behind the map, the three steps of the model, and how far to trust it. */
 import type { Landing } from '../../i18n/landing.ts';
+import { srcset } from '../../site.ts';
 import { fill } from '../../i18n/ui.ts';
 import Blob from './Blob.astro';
 interface Props { t: Landing; n(v: number, d?: number): string; kms: [string, number][]; facts: { streets: number; simulatedKm: number; localKm: number; zones: number }; val: { rushSpeed: number; freeSpeed: number; n: number; total: number; r: number } }
@@ -13,7 +14,7 @@ const checks = [[t.checks.rush, `${n(val.rushSpeed, 1)} km/h`, `${n(15.9, 1)} km
 <section class="sec how" id="model"><div class="in"><h2>{t.modelTitle}</h2>
   <ol>{t.steps.map(([a, b], i) => <li><Blob name={(['people', 'fork', 'route'] as const)[i]} tone={(['blue', 'yellow', 'pink'] as const)[i]} /><h3>{a}</h3><p>{fill(b, { zones: facts.zones })}</p></li>)}</ol></div></section>
 
-<section class="trust"><img src="/img/skyline.webp" alt={t.photoSkyline} width="1800" height="820" loading="lazy" />
+<section class="trust"><img src="/img/skyline.webp" srcset={srcset('skyline', 1800)} sizes="(max-width: 820px) 330px, 96vw" alt={t.photoSkyline} width="1800" height="820" loading="lazy" />
   <div class="in"><div class="card"><h2>{t.checkTitle}</h2><p>{t.checkLead}</p>
     <table><thead><tr><td></td><th scope="col">{t.thModel}</th><th scope="col">{t.thReal}</th></tr></thead><tbody data-rise>{checks.map(([label, m, real]) => <tr><th scope="row">{label}</th><td data-n>{m}</td><td>{real}</td></tr>)}<tr><th scope="row">{t.checks.corr}</th><td data-n>{n(val.r, 1)}</td><td class="weak">{t.corrWord}</td></tr></tbody></table></div>
   <div class="limits"><h2>{t.limitsTitle}</h2><ul>{t.limits.map((x) => <li>{x}</li>)}</ul></div></div>

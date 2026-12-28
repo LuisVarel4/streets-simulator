@@ -5,7 +5,7 @@ const en = {
   loading: 'Laying out the streets',
   loadError: 'The city data did not load. Check your connection and reload the page.',
   noWebgl: 'This map needs WebGL, which your browser has turned off or does not support.',
-  metaTitle: 'Medellín streets simulator', metaDescription: 'Add lanes, draw streets and metro lines, or suspend pico y placa, and compare Medellín’s traffic with today’s.',
+  metaSearch: 'Medellín streets simulator: interactive traffic map', metaTitle: 'Medellín streets simulator', metaDescription: 'Add lanes, draw streets and metro lines, or suspend pico y placa, and compare Medellín’s traffic with today’s.',
   hideMenus: 'Hide menus', showMenus: 'Show menus', wholeValley: 'See the whole valley', foldLeft: 'Traffic and lines panel', foldRight: 'Results panel', foldTime: 'Hour panel',
   donate: 'Donate', contact: 'Contact', ideas: 'Is something missing?',
   // tools
@@ -55,7 +55,7 @@ const es: Strings = {
   loading: 'Trazando las calles',
   loadError: 'No se cargaron los datos de la ciudad. Revisa tu conexión y vuelve a cargar la página.',
   noWebgl: 'Este mapa necesita WebGL, y tu navegador lo tiene desactivado o no lo admite.',
-  metaTitle: 'Simulador de calles de Medellín', metaDescription: 'Agrega carriles, traza calles y líneas de metro o suspende el pico y placa, y compara el tráfico de Medellín con el de hoy.',
+  metaSearch: 'Simulador de calles de Medellín: mapa interactivo del tráfico', metaTitle: 'Simulador de calles de Medellín', metaDescription: 'Agrega carriles, traza calles y líneas de metro o suspende el pico y placa, y compara el tráfico de Medellín con el de hoy.',
   hideMenus: 'Ocultar menús', showMenus: 'Mostrar menús', wholeValley: 'Ver todo el valle', foldLeft: 'Panel de tráfico y líneas', foldRight: 'Panel de resultados', foldTime: 'Panel de la hora',
   donate: 'Donar', contact: 'Contacto', ideas: '¿Le falta algo?',
   explore: 'Explorar', widen: 'Editar una calle', newStreet: 'Calle nueva', newLine: 'Línea nueva',

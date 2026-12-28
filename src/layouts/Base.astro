@@ -4,13 +4,23 @@ import '../styles/global.css';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import type { Lang } from '../i18n/ui.ts';
-import { LINKS, other } from '../site.ts';
+import { HOME, LINKS, SIM, other } from '../site.ts';
 /** paths: this page's address in each language. Leave it out for pages that search engines should skip. */
-interface Props { title: string; description: string; lang: Lang; paths?: Record<Lang, string>; app?: boolean }
-const { title, description, lang, paths, app } = Astro.props;
+interface Props { title: string; /** title for search results and the browser tab, when it should say more than the shared-link one */ search?: string; description: string; lang: Lang; paths?: Record<Lang, string>; app?: boolean }
+const { title, search = title, description, lang, paths, app } = Astro.props;
 const abs = (p: string) => new URL(p, Astro.site).href, LOCALE = { es: 'es_CO', en: 'en_US' }, // the address changes with the picture, or chat apps keep showing the old one
   image = abs(`/og/${lang}.jpg?v=${createHash('sha1').update(fs.readFileSync(`public/og/${lang}.jpg`)).digest('hex').slice(0, 8)}`);
 const NAME = { es: 'Simulador de calles de Medellín', en: 'Medellín streets simulator' }[lang];
+/** What search engines read about the site. The site itself is described once, at the root, as Google asks for site names. */
+const PERSON = { '@type': 'Person', '@id': 'https://web.luisvarela.dev/#person', name: 'Luis Varela', url: 'https://web.luisvarela.dev/', sameAs: [LINKS.linkedin] };
+const SITE = { '@type': 'WebSite', '@id': abs('/#website'), url: abs('/'), name: 'Simulador de calles de Medellín', alternateName: ['Medellín streets simulator', Astro.site!.hostname], inLanguage: ['es', 'en'], publisher: PERSON };
+const APP = { '@type': 'WebApplication', '@id': abs(`${SIM[lang]}#app`), name: NAME, url: abs(SIM[lang]), description, inLanguage: lang, image, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', browserRequirements: 'JavaScript, WebGL', isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'COP' }, author: PERSON, about: { '@type': 'City', name: 'Medellín', sameAs: 'https://www.wikidata.org/wiki/Q48278' } };
+const graph = paths && { '@context': 'https://schema.org', '@graph': [
+  ...(paths[lang] === '/' ? [SITE] : []),
+  { '@type': 'WebPage', '@id': abs(paths[lang]), url: abs(paths[lang]), name: search, description, inLanguage: lang, isPartOf: { '@id': SITE['@id'] }, primaryImageOfPage: image, mainEntity: { '@id': APP['@id'] } },
+  APP,
+  ...(app ? [{ '@type': 'BreadcrumbList', itemListElement: [[{ es: 'Inicio', en: 'Home' }[lang], HOME], [{ es: 'Simulador', en: 'Simulator' }[lang], SIM]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs((p as Record<Lang, string>)[lang]) })) }] : []),
+] };
 const ALT = { es: 'Un carro azul con placa ABC 125 junto al mapa de las calles de Medellín, coloreadas por el tráfico de las 7 de la mañana', en: 'A blue car with the plate ABC 125 beside a map of Medellín’s streets, coloured by 7 a.m. traffic' }[lang];
 ---
 <!doctype html>
@@ -18,11 +28,13 @@ const ALT = { es: 'Un carro azul con placa ABC 125 junto al mapa de las calles d
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>{title}</title>
+    <title>{search}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Luis Varela" />
     <meta name="theme-color" content={app ? '#38618C' : '#FFFFFF'} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32 48x48" />
+    <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     {paths ? <Fragment>
       <link rel="canonical" href={abs(paths[lang])} />
@@ -30,7 +42,8 @@ const ALT = { es: 'Un carro azul con placa ABC 125 junto al mapa de las calles d
       <link rel="alternate" hreflang="en" href={abs(paths.en)} />
       <link rel="alternate" hreflang="x-default" href={abs(paths.es)} />
       <meta property="og:url" content={abs(paths[lang])} />
-      <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebApplication', name: NAME, url: abs(paths[lang]), description, inLanguage: lang, image, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: 0, priceCurrency: 'COP' }, author: { '@type': 'Person', name: 'Luis Varela', url: 'https://web.luisvarela.dev/', sameAs: [LINKS.linkedin] } })} />
+      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+      <script type="application/ld+json" is:inline set:html={JSON.stringify(graph)} />
     </Fragment> : <meta name="robots" content="noindex" />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={NAME} />

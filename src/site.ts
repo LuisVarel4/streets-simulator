@@ -15,3 +15,8 @@ export const LINKS = {
 };
 export const projectUrl = (l: Lang) => `${WEB}/${l === 'es' ? 'es/' : ''}projects/`;
 export const mailto = (subject: string) => `mailto:${LINKS.email}?subject=${encodeURIComponent(subject)}`;
+
+/** widths of the smaller pictures in public/img/small/, made by scripts/build-sizes.ts */
+export const SMALL: Record<string, number> = { skyline: 1000, avenue: 700, other: 540 };
+/** lets the browser pick the small or the full picture; width is the full one's */
+export const srcset = (name: string, width: number) => `/img/small/${name}.webp ${SMALL[name] ?? SMALL.other}w, /img/${name}.webp ${width}w`;

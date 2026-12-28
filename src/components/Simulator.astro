@@ -11,8 +11,9 @@ const t = ui[lang], c = cities[city], home = HOME[lang], alt = other(lang);
 const tools = [['explore', t.explore], ['widen', t.widen], ['street', t.newStreet], ['line', t.newLine]];
 const sliders = [['cars', t.cars], ['motos', t.motos], ['working', t.working]];
 ---
-<Base title={t.metaTitle} description={t.metaDescription} lang={lang} paths={SIM} app>
+<Base title={t.metaTitle} search={t.metaSearch} description={t.metaDescription} lang={lang} paths={SIM} app>
   <div id="app" data-city={city}>
+    <h1 class="sr">{t.metaTitle}</h1>
     <div id="map"></div>
     <div id="loading" role="status">{t.loading}…</div>
 

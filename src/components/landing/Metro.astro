@@ -1,13 +1,14 @@
 ---
 /** The network: photos stepped between the letters of its name, and every line with how full it gets. */
 import type { Landing } from '../../i18n/landing.ts';
+import { srcset } from '../../site.ts';
 import { fill } from '../../i18n/ui.ts';
 import type { TransitLine } from '../../sim/types.ts';
 interface Props { t: Landing; n(v: number, d?: number): string; lines: (TransitLine & { planned?: boolean })[]; load: Record<string, number> }
 const { t, n, lines, load } = Astro.props;
 ---
 <section class="metro" id="lines"><div class="in cols">
-  <div class="collage"><span aria-hidden="true">M</span><img src="/img/cable.webp" alt={t.photoCable} width="720" height="960" loading="lazy" /><span aria-hidden="true">E</span><img src="/img/sign.webp" alt={t.photoSign} width="640" height="480" loading="lazy" /><span aria-hidden="true">T</span><img src="/img/station.webp" alt={t.photoStation} width="720" height="540" loading="lazy" /><span aria-hidden="true">R</span><img src="/img/gondola.webp" alt="" width="640" height="640" loading="lazy" /><span aria-hidden="true">O</span></div>
+  <div class="collage"><span aria-hidden="true">M</span><img src="/img/cable.webp" srcset={srcset('cable', 720)} sizes="(max-width: 560px) 62vw, 340px" alt={t.photoCable} width="720" height="960" loading="lazy" /><span aria-hidden="true">E</span><img src="/img/sign.webp" srcset={srcset('sign', 640)} sizes="(max-width: 560px) 62vw, 340px" alt={t.photoSign} width="640" height="480" loading="lazy" /><span aria-hidden="true">T</span><img src="/img/station.webp" srcset={srcset('station', 720)} sizes="(max-width: 560px) 62vw, 340px" alt={t.photoStation} width="720" height="540" loading="lazy" /><span aria-hidden="true">R</span><img src="/img/gondola.webp" srcset={srcset('gondola', 640)} sizes="(max-width: 560px) 46vw, 260px" alt="" width="640" height="640" loading="lazy" /><span aria-hidden="true">O</span></div>
   <div><h2>{t.linesTitle}</h2><p class="lead">{t.linesLead}</p><p class="cap">{t.thLoad}</p>
     <ul data-rise>{lines.map((l) => { const f = load[l.id] ?? 0; return <li><span class="badge" style={`background:${l.color}`}>{l.ref}</span><span class="who"><b>{l.name}</b><small>{[`${n(l.km[l.km.length - 1], 1)} km`, `${l.stations.length} ${t.stationsWord}`, fill(t.perHour, { n: n(l.capacity) }), l.planned && t.building, l.approx?.includes('alignment') && t.guessed].filter(Boolean).join(', ')}</small></span>{!l.planned && <span class="full"><b data-n>{n(f * 100)} %</b><u><i style={`width:${Math.min(1, f / 1.5) * 100}%`} class={f > 1 ? 'over' : ''}></i></u></span>}</li>; })}</ul></div>
 </div></section>
