@@ -1,0 +1,26 @@
+---
+/** The network: photos stepped between the letters of its name, and every line with how full it gets. */
+import type { Landing } from '../../i18n/landing.ts';
+import { fill } from '../../i18n/ui.ts';
+import type { TransitLine } from '../../sim/types.ts';
+interface Props { t: Landing; n(v: number, d?: number): string; lines: (TransitLine & { planned?: boolean })[]; load: Record<string, number> }
+const { t, n, lines, load } = Astro.props;
+---
+<section class="metro" id="lines"><div class="in cols">
+  <div class="collage"><span aria-hidden="true">M</span><img src="/img/cable.webp" alt={t.photoCable} width="720" height="960" loading="lazy" /><span aria-hidden="true">E</span><img src="/img/sign.webp" alt={t.photoSign} width="640" height="480" loading="lazy" /><span aria-hidden="true">T</span><img src="/img/station.webp" alt={t.photoStation} width="720" height="540" loading="lazy" /><span aria-hidden="true">R</span><img src="/img/gondola.webp" alt="" width="640" height="640" loading="lazy" /><span aria-hidden="true">O</span></div>
+  <div><h2>{t.linesTitle}</h2><p class="lead">{t.linesLead}</p><p class="cap">{t.thLoad}</p>
+    <ul data-rise>{lines.map((l) => { const f = load[l.id] ?? 0; return <li><span class="badge" style={`background:${l.color}`}>{l.ref}</span><span class="who"><b>{l.name}</b><small>{[`${n(l.km[l.km.length - 1], 1)} km`, `${l.stations.length} ${t.stationsWord}`, fill(t.perHour, { n: n(l.capacity) }), l.planned && t.building, l.approx?.includes('alignment') && t.guessed].filter(Boolean).join(', ')}</small></span>{!l.planned && <span class="full"><b data-n>{n(f * 100)} %</b><u><i style={`width:${Math.min(1, f / 1.5) * 100}%`} class={f > 1 ? 'over' : ''}></i></u></span>}</li>; })}</ul></div>
+</div></section>
+<style>
+  .metro { background: var(--deep); color: #EAF4FF; border-radius: clamp(60px, 13vw, 200px) 0; padding-block: clamp(64px, 8vw, 120px); } .metro .lead { color: #BFD3E8; }
+  .cols { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 56px clamp(36px, 6vw, 90px); align-items: start; }
+  .collage { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat(4, auto); gap: 26px 0; align-items: center; } .collage img { width: 100%; height: auto; display: block; object-fit: cover; }
+  .collage span { font-size: clamp(74px, 8.500vw, 128px); line-height: .8; font-weight: 250; padding-top: .16em; }
+  .collage span:nth-of-type(1) { grid-area: 1/9/2/13; justify-self: end; align-self: start; } .collage img:nth-of-type(1) { grid-area: 1/1/2/9; border-radius: 130px 20px; aspect-ratio: 1/1.08; object-position: 50% 30%; }
+  .collage span:nth-of-type(2) { grid-area: 2/1/3/4; } .collage img:nth-of-type(2) { grid-area: 2/5/3/13; border-radius: 20px 80px; }
+  .collage img:nth-of-type(3) { grid-area: 3/1/4/9; border-radius: 80px 20px; } .collage span:nth-of-type(3) { grid-area: 3/9/4/13; justify-self: end; }
+  .collage span:nth-of-type(4) { grid-area: 4/1/5/4; align-self: start; } .collage img:nth-of-type(4) { grid-area: 4/4/5/10; border-radius: 20px 80px; } .collage span:nth-of-type(5) { grid-area: 4/10/5/13; justify-self: end; align-self: end; }
+  .cap { text-align: end; font-size: 14.5px; color: #BFD3E8; margin: 22px 0 6px; max-width: none; } li { display: grid; grid-template-columns: 50px minmax(0, 1fr) 108px; gap: 14px; align-items: center; padding: 12px 0 10px; border-top: 1px solid #ffffff24; } .badge { text-align: center; color: #fff; font-weight: 800; border-radius: 14px 5px; padding: 8px 4px 4px; text-shadow: 0 1px 1px #0005; } .who { display: grid; line-height: 1.25; } .who small { color: #BFD3E8; }
+  .full { display: grid; gap: 4px; text-align: end; font-variant-numeric: tabular-nums; } .full b { font-size: 18px; line-height: 1; } u { display: block; height: 7px; border-radius: 4px; overflow: hidden; background: linear-gradient(90deg, transparent calc(66.600% - 1px), #fff 0 calc(66.600% + 1px), transparent 0), #ffffff26; } u i { display: block; height: 100%; background: var(--sky); border-radius: 4px; transform-origin: 0 50%; transition: transform 1s cubic-bezier(.16, 1, .3, 1); } u .over { background: var(--pink); } :global(.wait) u i { transform: scaleX(0); transition: none; }
+  @media (max-width: 900px) { .cols { grid-template-columns: minmax(0, 1fr); } .collage { order: 2; max-width: 520px; margin-inline: auto; } .metro { border-radius: 90px 0; } li { grid-template-columns: 44px minmax(0, 1fr) 78px; gap: 10px; } }
+</style>

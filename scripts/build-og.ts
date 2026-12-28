@@ -23,10 +23,10 @@ const at = (lon: number, lat: number) => { const x = (lon - cx) * k, y = lat - c
 const trace = (pts: Float64Array, start: Uint32Array, l: number) => { let d = '', seen = false; for (let i = start[l]; i < start[l + 1]; i++) { const [x, y] = at(pts[2 * i], pts[2 * i + 1]); if (x > -20 && x < W + 20 && y > -20 && y < H + 20) seen = true; d += `${i === start[l] ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`; } return seen ? d : ''; };
 const main = decodeShapes(net.shape, net.shapeStart), side = decodeShapes(local.shape, local.shapeStart);
 let quiet = ''; for (let l = 0; l + 1 < local.shapeStart.length; l++) quiet += trace(side, local.shapeStart, l);
-const RAMP: [number, string][] = [[0.45, '#AEB9CF'], [0.7, '#A3ADC4'], [0.85, '#E3A94F'], [1, '#DB6A2C'], [1.25, '#D52941'], [Infinity, '#8E1230']], WIDTH = [6, 4, 3, 2.1, 1.3, 2];
+const RAMP: [number, string][] = [[0.45, '#B3CBE2'], [0.7, '#93B4D4'], [0.85, '#F7BE2D'], [1, '#FF8248'], [1.25, '#F2384B'], [Infinity, '#8F1239']], WIDTH = [6, 4, 3, 2.1, 1.3, 2];
 const groups = new Map<string, string>();
 for (let l = 0; l < net.meta.links; l++) { const v = Math.max(r.ratio[2 * l], r.ratio[2 * l + 1]), i = RAMP.findIndex(([top]) => v <= top), key = `${i}|${WIDTH[net.linkClass[l]]}`; groups.set(key, (groups.get(key) ?? '') + trace(main, net.shapeStart, l)); }
-const map = `<svg width="${W}" height="${H}" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${quiet}" stroke="#DDD2B8" stroke-width=".9"/>${[...groups].sort().map(([key, d]) => { const [i, w] = key.split('|'); return `<path d="${d}" stroke="${RAMP[+i][1]}" stroke-width="${w}"/>`; }).join('')}</svg>`;
+const map = `<svg width="${W}" height="${H}" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${quiet}" stroke="#CBDBEA" stroke-width=".9"/>${[...groups].sort().map(([key, d]) => { const [i, w] = key.split('|'); return `<path d="${d}" stroke="${RAMP[+i][1]}" stroke-width="${w}"/>`; }).join('')}</svg>`;
 
 const font = fs.readFileSync('node_modules/@fontsource-variable/overpass/files/overpass-latin-wght-normal.woff2').toString('base64'), logo = fs.readFileSync('public/favicon.svg', 'utf8');
 const TEXT = { es: ['Cambia las calles.<br>Mira el tráfico.', 'Simulador de calles de Medellín'], en: ['Change the streets.<br>Watch the traffic.', 'Medellín streets simulator'] };
@@ -34,10 +34,10 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'og-'));
 fs.mkdirSync('public/og', { recursive: true });
 for (const [lang, [title, name]] of Object.entries(TEXT)) {
   const html = `<!doctype html><meta charset="utf-8"><style>@font-face{font-family:O;src:url(data:font/woff2;base64,${font});font-weight:100 900}
-*{margin:0}body{width:${W}px;height:${H}px;overflow:hidden;background:#FFF8E8;color:#272838;font-family:O;position:relative}svg{display:block}
-.fade{position:absolute;inset:0;background:linear-gradient(180deg,#FFF8E8 34%,#FFF8E8d9 44%,#FFF8E800 58%)}
+*{margin:0}body{width:${W}px;height:${H}px;overflow:hidden;background:#FFFFFF;color:#12263A;font-family:O;position:relative}svg{display:block}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,#FFFFFF 34%,#FFFFFFd9 44%,#FFFFFF00 58%)}
 h1{position:absolute;left:60px;top:58px;font-size:104px;line-height:1.0;font-weight:850;letter-spacing:-.03em;white-space:nowrap}
-p{position:absolute;right:44px;bottom:38px;display:flex;align-items:center;gap:18px;background:#2B4570;color:#fff;border-radius:16px;padding:14px 26px 14px 16px;font-size:33px;font-weight:700}p b{font-weight:700;padding-top:7px}p svg{width:52px;height:52px}</style>
+p{position:absolute;right:44px;bottom:38px;display:flex;align-items:center;gap:18px;background:#38618C;color:#fff;border-radius:16px;padding:14px 26px 14px 16px;font-size:33px;font-weight:700}p b{font-weight:700;padding-top:7px}p svg{width:52px;height:52px}</style>
 ${map}<div class="fade"></div><h1>${title}</h1><p>${logo}<b>${name}</b></p>`;
   const page = path.join(tmp, `${lang}.html`), png = path.join(tmp, `${lang}.png`);
   fs.writeFileSync(page, html);

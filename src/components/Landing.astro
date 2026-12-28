@@ -2,18 +2,21 @@
 import fs from 'node:fs';
 import Base from '../layouts/Base.astro';
 import { cities, DEFAULT_CITY } from '../cities/index.ts';
-import { landing, SOURCES } from '../i18n/landing.ts';
+import { landing } from '../i18n/landing.ts';
 import type { Lang } from '../i18n/ui.ts';
-import { HOME, LINKS, SIM, other, projectUrl } from '../site.ts';
-import Icon from './Icon.astro';
-import Day from './landing/Day.astro';
-import Dusk from './landing/Dusk.astro';
-import Night from './landing/Night.astro';
+import { HOME, SIM } from '../site.ts';
+import Header from './landing/Header.astro';
+import Solutions from './landing/Solutions.astro';
+import People from './landing/People.astro';
+import Plates from './landing/Plates.astro';
+import Metro from './landing/Metro.astro';
+import Model from './landing/Model.astro';
+import Ask from './landing/Ask.astro';
 import '../styles/landing.css';
 import type { TransitLine } from '../sim/types.ts';
 interface Props { lang: Lang; city?: string }
 const { lang, city = DEFAULT_CITY } = Astro.props;
-const t = landing[lang], c = cities[city], loc = lang === 'es' ? 'es-CO' : 'en-US', sim = SIM[lang], alt = other(lang);
+const t = landing[lang], c = cities[city], loc = lang === 'es' ? 'es-CO' : 'en-US', sim = SIM[lang];
 const read = (p: string) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const ref = `data/reference/${city}`, facts = read(`public/cities/${city}/facts.json`), lines = read(`public/cities/${city}/transit.json`) as (TransitLine & { planned?: boolean })[];
 const eod = read(`${ref}/eod2025_indicadores.json`).indicadores, val = read(`${ref}/validation.json`), at7 = val.hours[7];
@@ -23,30 +26,32 @@ const tries = Object.entries(t.tries).map(([id, [name, text]]) => ({ id, name, t
 const kms = Object.entries(facts.kmByClass as Record<string, number>).filter(([k]) => k !== 'ramp') as [string, number][];
 ---
 <Base title={t.title} description={t.description} lang={lang} paths={HOME}>
-  <header class="hero">
-    <nav><a class="logo" href={HOME[lang]}><img src="/favicon.svg" alt="" width="30" height="30" /><b>{c.name}</b></a><span><a class="wide" href="#model">{t.how}</a><a class="wide" href={projectUrl(lang)} target="_blank" rel="noopener">{t.navProjects}</a><a class="wide" href={LINKS.contact} target="_blank" rel="noopener">{t.contact}</a><a class="ic" href={LINKS.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><Icon name="linkedin" /></a><a class="give" href={LINKS.donate} target="_blank" rel="noopener"><Icon name="heart" size={18} />{t.donate}</a><a href={HOME[alt]} lang={alt} hreflang={alt}>{t.other}</a></span></nav>
+  <Header t={t} lang={lang} name={c.name} />
+  <main>
+  <section class="hero">
     <div id="hero-map" data-city={city} role="img" aria-label={t.heroAlt}><canvas></canvas></div>
     <div class="pitch"><h1>{t.h1}</h1><p>{t.lead}</p><a class="cta" href={sim}>{t.open}</a></div>
     <div class="now"><b id="hero-clock">7:00</b><p><span><b id="hero-veh">92,700</b> {t.clockUnit}</span><span><b id="hero-speed">18 km/h</b> {t.speedUnit}</span></p><input id="hero-hour" type="range" min="0" max="23.9" step="0.1" value="7" aria-label={t.heroAlt} /><button type="button" id="hero-play" data-pause={t.pause} data-play={t.play}>{t.pause}</button><span class="compass" title={t.north}><svg id="north" viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1 17 22 10 17 3 22Z" /></svg></span></div>
-  </header>
+  </section>
+  <p class="names" aria-hidden="true">{[...t.names, ...t.names].map((x) => <span>{x}</span>)}</p>
 
-  <main>
-    <Day t={t} sim={sim} n={n} tries={tries} modes={modes} kms={kms} facts={facts} />
-    <Dusk t={t} days={c.plates.days} />
-    <Night t={t} lang={lang} sim={sim} city={city} n={n} lines={lines} load={at7.lines ?? {}} zones={facts.zones} val={{ rushSpeed: val.rushSpeed, freeSpeed: val.freeSpeed, n: at7.n, total: at7.total, r: at7.r }} sources={SOURCES} />
+    <Solutions t={t} sim={sim} n={n} tries={tries} />
+    <People t={t} n={n} modes={modes} />
+    <Plates t={t} days={c.plates.days} />
+    <Metro t={t} n={n} lines={lines} load={at7.lines ?? {}} />
+    <Model t={t} n={n} kms={kms} facts={facts} val={{ rushSpeed: val.rushSpeed, freeSpeed: val.freeSpeed, n: at7.n, total: at7.total, r: at7.r }} />
+    <Ask t={t} lang={lang} />
   </main>
 </Base>
 <script>
   import '../simulator/hero.ts';
   import '../landing/reveal.ts';
-  import '../landing/lanes.ts';
 </script>
 <style>
   .hero { position: relative; height: max(620px, min(100svh, 900px)); overflow: hidden; }
-  .hero nav { position: absolute; z-index: 2; inset: 0 0 auto; padding: 18px max(4vw, 18px); display: flex; justify-content: space-between; align-items: center; } nav a { color: var(--ink); font-weight: 650; text-decoration: none; } nav a:hover { text-decoration: underline; } nav span { display: flex; align-items: center; gap: 24px; } nav .ic { display: grid; } nav .ic:hover { color: var(--navy); } nav .give { display: inline-flex; align-items: center; gap: 7px; background: var(--surface); border: 1px solid var(--sand); border-radius: 99px; padding: 7px 15px 5px 12px; } nav .give:hover { text-decoration: none; border-color: var(--accent); } :global(.icon) { flex: none; margin-top: -3px; } .give :global(.icon) { color: var(--accent); transition: scale .2s; } .give:hover :global(.icon) { scale: 1.25; } .logo { display: flex; align-items: center; gap: 10px; font-size: 20px; } .logo b { padding-top: 4px; }
-  #hero-map { position: absolute; inset: 0; } #hero-map::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 620px 400px at 300px 270px, color-mix(in srgb, var(--cream) 90%, transparent) 45%, transparent); } canvas { width: 100%; height: 100%; mask-image: linear-gradient(#000 calc(100% - 150px), transparent); opacity: 0; transition: opacity .8s; } .ready canvas { opacity: 1; }
-  .pitch { position: absolute; z-index: 1; left: max(4vw, 18px); top: 92px; max-width: min(600px, 46vw); } h1 { font-size: clamp(36px, 4.7vw, 66px); line-height: 1.02; font-weight: 850; letter-spacing: -.025em; text-wrap: balance; } .pitch p { font-size: 19px; margin: 18px 0 24px; max-width: 44ch; } .pitch h1, .pitch p { text-shadow: 0 0 14px var(--cream), 0 0 14px var(--cream), 0 0 5px var(--cream), 0 0 3px var(--cream); }
-  .now { position: absolute; z-index: 1; right: max(4vw, 18px); bottom: 26px; display: grid; grid-template-columns: auto auto auto; align-items: center; gap: 2px 18px; background: var(--surface); border: 1px solid var(--sand); border-radius: 12px; padding: 14px 20px 10px; } #hero-clock { font-size: 46px; line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 128px; padding-top: 6px; } .now p { display: grid; line-height: 1.35; font-size: 15.5px; font-variant-numeric: tabular-nums; min-width: 224px; } .now input { grid-column: 1/3; width: 100%; accent-color: var(--accent); height: 30px; margin: 0; } .now button { border: 1px solid var(--sand); background: var(--cream); border-radius: 8px; min-height: 36px; padding: 3px 12px 0; font-weight: 650; min-width: 98px; } .compass { grid-column: 3; grid-row: 1; justify-self: center; } .compass svg { width: 24px; height: 30px; fill: var(--navy); display: block; }
-  @media (max-width: 1000px) { nav .wide { display: none; } }
-  @media (max-width: 820px) { #hero-map::after { display: none; } .hero { height: auto; display: flex; flex-direction: column; } .hero nav { position: static; padding-block: 14px; } .pitch { position: static; max-width: none; padding: 14px 18px 0; } #hero-map { position: relative; inset: auto; height: 460px; order: 3; } .now { position: static; order: 4; border-radius: 0; border-inline: 0; gap: 2px 12px; } #hero-clock { font-size: 34px; min-width: 92px; } .now p { min-width: 0; font-size: 14.5px; } .now button { padding-inline: 8px; min-width: 84px; } .pitch p { font-size: 18px; } nav span { gap: 16px; } }
+  .names { display: flex; gap: 26px; overflow: hidden; max-width: none; background: var(--blue); color: #fff; padding: 15px 0 10px; font-size: 20px; font-weight: 700; white-space: nowrap; } .names span { flex: none; } .names span::before { content: ''; display: inline-block; width: 9px; height: 9px; border-radius: 47% 53% 44% 56%; background: var(--yellow); margin-inline-end: 26px; vertical-align: 2px; }
+  #hero-map { position: absolute; inset: 0; } #hero-map::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 620px 400px at 300px 270px, color-mix(in srgb, #fff 90%, transparent) 45%, transparent); } canvas { width: 100%; height: 100%; mask-image: linear-gradient(#000 calc(100% - 150px), transparent); opacity: 0; transition: opacity .8s; } .ready canvas { opacity: 1; }
+  .pitch { position: absolute; z-index: 1; left: max(4vw, 18px); top: calc(var(--bar) + 34px); max-width: min(600px, 46vw); } h1 { font-size: clamp(36px, 4.7vw, 66px); line-height: 1.02; font-weight: 850; letter-spacing: -.025em; text-wrap: balance; } .pitch p { font-size: 19px; margin: 18px 0 24px; max-width: 44ch; } .pitch h1, .pitch p { text-shadow: 0 0 14px #fff, 0 0 14px #fff, 0 0 5px #fff, 0 0 3px #fff; }
+  .now { position: absolute; z-index: 1; right: max(4vw, 18px); bottom: 26px; display: grid; grid-template-columns: auto auto auto; align-items: center; gap: 2px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px 46px; padding: 16px 26px 12px; } #hero-clock { font-size: 46px; line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 128px; padding-top: 6px; } .now p { display: grid; line-height: 1.35; font-size: 15.5px; font-variant-numeric: tabular-nums; min-width: 224px; } .now input { grid-column: 1/3; width: 100%; accent-color: var(--accent); height: 30px; margin: 0; } .now button { border: 0; background: var(--yellow); border-radius: 99px; min-height: 36px; padding: 3px 12px 0; font-weight: 650; min-width: 98px; } .compass { grid-column: 3; grid-row: 1; justify-self: center; } .compass svg { width: 24px; height: 30px; fill: var(--blue); display: block; }
+  @media (max-width: 820px) { #hero-map::after { display: none; } .hero { height: auto; display: flex; flex-direction: column; } .pitch { position: static; max-width: none; padding: calc(var(--bar) + 26px) 18px 0; } #hero-map { position: relative; inset: auto; height: 460px; order: 3; } .now { position: static; order: 4; border-radius: 0; border-inline: 0; gap: 2px 12px; } #hero-clock { font-size: 34px; min-width: 92px; } .now p { min-width: 0; font-size: 14.5px; } .now button { padding-inline: 8px; min-width: 84px; } .pitch p { font-size: 18px; } }
 </style>

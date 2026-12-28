@@ -17,6 +17,7 @@
     "data:calibrate": "node scripts/calibrate.ts medellin",
     "data:counts": "node scripts/counts.ts medellin",
     "data:relief": "node scripts/build-relief.ts medellin",
+    "maps": "node scripts/build-maps.ts medellin",
     "og": "node scripts/build-og.ts medellin",
     "data:experiments": "node scripts/experiments.ts medellin"
   },

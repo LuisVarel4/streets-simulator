@@ -19,9 +19,9 @@ for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
   const gx = (at(1, 0) - at(-1, 0)) / (2 * m), gy = (at(0, 1) - at(0, -1)) / (2 * m), len = Math.hypot(gx * 1.4, gy * 1.4, 1);
   const light = (gx * 1.4 * 0.5 + gy * 1.4 * 0.5 + 0.707) / len; // sun in the north-west
   const alt = at(0, 0);
-  // warm valley floor, faint green mountains: the palette's cream, sand and sage
-  const base = mix([255, 250, 238], [226, 226, 204], (alt - 1600) / 1100);
-  const c = light < 0.707 ? mix(base, [150, 140, 118], (0.707 - light) * 0.75) : mix(base, [255, 255, 250], (light - 0.707) * 1.6);
+  // pale blue valley floor, cooler and deeper up the mountains
+  const base = mix([247, 251, 255], [210, 227, 238], (alt - 1600) / 1100);
+  const c = light < 0.707 ? mix(base, [104, 134, 165], (0.707 - light) * 0.75) : mix(base, [255, 255, 255], (light - 0.707) * 1.6);
   const i = (y * w + x) * 4, edge = Math.min(1, Math.min(x, y, w - 1 - x, h - 1 - y) / (0.12 * w)); // melts into the page instead of ending in a hard border
   c.forEach((v, j) => (out[i + j] = v)); out[i + 3] = 255 * edge * edge * (3 - 2 * edge);
 }

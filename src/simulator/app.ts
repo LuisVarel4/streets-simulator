@@ -25,8 +25,8 @@ const button = (label: string, on: () => void, cls = 'btn', aria?: string) => { 
 type Tool = 'explore' | 'widen' | 'street' | 'line';
 const city = cities[$('app').dataset.city ?? DEFAULT_CITY] ?? cities[DEFAULT_CITY], path = `/cities/${city.id}`;
 const LINE: Record<Exclude<TransitMode, never>, { capacity: number; speed: number; headway: number; color: string }> = {
-  metro: { capacity: 35000, speed: 36, headway: 3.5, color: '#D52941' }, tram: { capacity: 8000, speed: 22, headway: 4, color: '#2D8A68' },
-  cable: { capacity: 3500, speed: 18, headway: 0.2, color: '#8A4FA3' }, brt: { capacity: 3300, speed: 17, headway: 2.8, color: '#0E6F76' },
+  metro: { capacity: 35000, speed: 36, headway: 3.5, color: '#F2384B' }, tram: { capacity: 8000, speed: 22, headway: 4, color: '#2C9A6C' },
+  cable: { capacity: 3500, speed: 18, headway: 0.2, color: '#8A4FA3' }, brt: { capacity: 3300, speed: 17, headway: 2.8, color: '#1A74C4' },
 };
 const STREET: { cls: RoadClass; key: 'street' | 'avenue' | 'expressway'; lanes: number }[] = [{ cls: 'secondary', key: 'street', lanes: 1 }, { cls: 'primary', key: 'avenue', lanes: 2 }, { cls: 'expressway', key: 'expressway', lanes: 3 }];
 
@@ -312,9 +312,9 @@ function addPoint(p: LngLat, _px: { x: number; y: number }) {
   draft.push(j >= 0 ? { p: [net.nodeLon[j], net.nodeLat[j]], node: j } : { p, node: -1 });
   drawDraft(); selection();
 }
-const draftColor = () => (tool === 'line' ? LINE[lineKind].color : '#272838');
+const draftColor = () => (tool === 'line' ? LINE[lineKind].color : '#12263A');
 function drawDraft(cursor?: LngLat) { const p = draft.map((d) => d.p); cm.draft(cursor ? [...p, cursor] : p, p, draftColor()); }
-function clearDraft(panel = true) { draft = []; if (cm) cm.draft([], [], '#272838'); if (panel) selection(); }
+function clearDraft(panel = true) { draft = []; if (cm) cm.draft([], [], '#12263A'); if (panel) selection(); }
 function finish() {
   if (draft.length < 2) return;
   const id = Math.random().toString(36).slice(2, 8), p = draft.map((d) => d.p);

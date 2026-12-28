@@ -7,7 +7,7 @@ import { decodeShapes } from './geometry.ts';
 
 const box = document.querySelector<HTMLElement>('#hero-map')!, canvas = box.querySelector('canvas')!, city = cities[box.dataset.city ?? DEFAULT_CITY], path = `/cities/${city.id}`;
 const $ = (id: string) => document.getElementById(id)!, loc = document.documentElement.lang === 'es' ? 'es-CO' : 'en-US';
-const RAMP: [number, number[]][] = [[0, [180, 191, 211]], [0.45, [163, 173, 196]], [0.7, [227, 169, 79]], [0.9, [219, 106, 44]], [1.05, [213, 41, 65]], [1.4, [122, 15, 42]]];
+const RAMP: [number, number[]][] = [[0, [179, 203, 226]], [0.45, [147, 180, 212]], [0.7, [247, 190, 45]], [0.9, [255, 130, 72]], [1.05, [242, 56, 75]], [1.4, [143, 18, 57]]];
 const LUT = Array.from({ length: 57 }, (_, i) => { const v = i / 40; let k = 1; while (k < RAMP.length - 1 && RAMP[k][0] < v) k++; const [a, A] = RAMP[k - 1], [b, B] = RAMP[k], f = Math.min(1, (v - a) / (b - a)); return `rgb(${A.map((x, j) => Math.round(x + (B[j] - x) * f))})`; });
 
 const [net, base, local] = await Promise.all([
@@ -28,7 +28,7 @@ function layout() {
   const span = wide ? Math.min(W / 0.36, H / 0.158) : Math.min(W / 0.2, H / 0.25), ox = wide ? W * 0.41 : W * 0.5, oy = wide ? H * 0.53 : H * 0.55;
   project = (lon, lat) => { const x = (lon - cx) * k, y = lat - cy; return [ox + (x * c + y * s) * span, oy - (y * c - x * s) * span]; };
   back = document.createElement('canvas'); back.width = canvas.width; back.height = canvas.height;
-  const g = back.getContext('2d')!; g.scale(dpr, dpr); g.lineWidth = Math.max(0.45, W / 2600); g.strokeStyle = '#D8CDB2'; g.lineCap = 'round';
+  const g = back.getContext('2d')!; g.scale(dpr, dpr); g.lineWidth = Math.max(0.45, W / 2600); g.strokeStyle = '#CBDBEA'; g.lineCap = 'round';
   g.beginPath(); trace(g, side, local.shapeStart); g.stroke();
   paths.length = 0;
   for (let l = 0; l < L; l++) { const p = new Path2D(); for (let i = net.shapeStart[l]; i < net.shapeStart[l + 1]; i++) { const [x, y] = project(main[2 * i], main[2 * i + 1]); i === net.shapeStart[l] ? p.moveTo(x, y) : p.lineTo(x, y); } paths.push(p); }

@@ -1,0 +1,17 @@
+---
+/** a line icon on a rounded, uneven patch of colour */
+const PATHS = {
+  moto: 'M9 31a6 6 0 1 0 0-.1M29 31a6 6 0 1 0 0-.1M15 31h8l7-11h-7M30 20l5 11M14 24h9l-3-5h-6M30 20l-2-5h-4',
+  cars: 'M8 31v-8l4-9q.6-1.500 2.400-1.500h15.200q1.800 0 2.400 1.500l4 9v8ZM8 23h28M12 31v4M32 31v4M13 27h2M29 27h2',
+  taxi: 'M8 32v-8l4-8q.6-1.500 2.400-1.500h15.200q1.800 0 2.400 1.500l4 8v8ZM8 24h28M12 32v4M32 32v4M13 28h2M29 28h2M18 14V9h8v5',
+  people: 'M22 20a6 6 0 1 0 0-.1M16 36q0-9 12-9t12 9M10 23a4.500 4.500 0 1 0 0-.1M4 35q0-6 7-7',
+  fork: 'M22 38V26M22 26Q22 18 11 18V8M22 26Q22 18 33 18V8M6 13l5-5 5 5M28 13l5-5 5 5',
+  route: 'M9 34a4 4 0 1 0 0-.1M29 10a4 4 0 1 0 0-.1M17 34h12q7 0 7-6t-7-6H15q-7 0-7-6t7-6h14',
+};
+interface Props { name: keyof typeof PATHS; tone?: 'blue' | 'yellow' | 'pink' }
+const { name, tone = 'blue' } = Astro.props;
+---
+<span class={`blob ${tone}`}><svg viewBox="3 3 38 38" width="54" height="54" aria-hidden="true"><path d={PATHS[name]} /></svg></span>
+<style>
+  .blob { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 47% 53% 44% 56% / 54% 46% 54% 46%; background: var(--blue); color: #fff; } .yellow { background: var(--yellow); color: var(--ink); } .pink { background: var(--pink); color: var(--ink); } svg { fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+</style>

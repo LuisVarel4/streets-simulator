@@ -8,7 +8,7 @@ import { decodeShapes, slice, type LngLat } from './geometry.ts';
 
 setWorkerUrl(workerUrl);
 /** volume/capacity → colour: quiet streets recede, jams darken, so it also reads without telling red from green */
-export const RAMP: [number, string][] = [[0, '#B4BFD3'], [0.45, '#A3ADC4'], [0.7, '#E3A94F'], [0.9, '#DB6A2C'], [1.05, '#D52941'], [1.4, '#7A0F2A']];
+export const RAMP: [number, string][] = [[0, '#B3CBE2'], [0.45, '#93B4D4'], [0.7, '#F7BE2D'], [0.9, '#FF8248'], [1.05, '#F2384B'], [1.4, '#8F1239']];
 const FONT = ['Overpass Variable'];
 const fc = (features: GeoJSON.Feature[] = []): GeoJSON.FeatureCollection => ({ type: 'FeatureCollection', features });
 const line = (coordinates: LngLat[], properties = {}, id?: number): GeoJSON.Feature => ({ type: 'Feature', id, properties, geometry: { type: 'LineString', coordinates } });
@@ -31,7 +31,7 @@ export async function createMap(el: HTMLElement, city: City, net: Network, local
   const kind = (k: string): ExpressionSpecification => ['==', ['get', 'kind'], k];
   const geo = (data: GeoJSON.GeoJSON, more = {}) => ({ type: 'geojson' as const, data, ...more });
   const cls = (c: (typeof ROAD_CLASSES)[number]) => ROAD_CLASSES.indexOf(c);
-  const label = (size: number | ExpressionSpecification, color: string, halo = 1.6) => ({ paint: { 'text-color': color, 'text-halo-color': '#FFFDF7', 'text-halo-width': halo }, size });
+  const label = (size: number | ExpressionSpecification, color: string, halo = 1.6) => ({ paint: { 'text-color': color, 'text-halo-color': '#FFFFFF', 'text-halo-width': halo }, size });
 
   const style: StyleSpecification = {
     version: 8,
@@ -41,28 +41,28 @@ export async function createMap(el: HTMLElement, city: City, net: Network, local
       main: geo(fc(mainF), { tolerance: 0.3 }), extra: geo(fc()), transit: geo(fc()), stops: geo(fc()), selected: geo(fc()), draft: geo(fc()), draftStops: geo(fc()),
     },
     layers: [
-      { id: 'ground', type: 'background', paint: { 'background-color': '#F3EEDC' } },
+      { id: 'ground', type: 'background', paint: { 'background-color': '#EAF3FB' } },
       { id: 'relief', type: 'raster', source: 'relief', paint: { 'raster-fade-duration': 0 } },
-      { id: 'green', type: 'fill', source: 'land', filter: kind('green'), paint: { 'fill-color': '#C6D8B8', 'fill-opacity': 0.55 } },
-      { id: 'water', type: 'fill', source: 'land', filter: kind('water'), paint: { 'fill-color': '#A9C4D6' } },
-      { id: 'river', type: 'line', source: 'land', filter: kind('river'), layout: { 'line-cap': 'round' }, paint: { 'line-color': '#A9C4D6', 'line-width': ['interpolate', ['exponential', 1.6], ['zoom'], 10, 1.2, 14, 5, 17, 30] } },
-      { id: 'runway', type: 'line', source: 'land', filter: kind('runway'), paint: { 'line-color': '#D9D2BF', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 11, 2, 16, 40] } },
-      { id: 'limits', type: 'line', source: 'land', filter: kind('municipality'), paint: { 'line-color': '#7180AC', 'line-opacity': 0.55, 'line-width': 1, 'line-dasharray': [4, 3] } },
-      { id: 'local-case', type: 'line', source: 'local', minzoom: 14, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#DDD2B8', 'line-width': ['interpolate', ['exponential', 1.7], ['zoom'], 14, 2.4, 17, 11, 19, 38] } },
-      { id: 'local', type: 'line', source: 'local', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['interpolate', ['linear'], ['zoom'], 11, '#D5C9AC', 14, '#FFFEFA'], 'line-width': ['interpolate', ['exponential', 1.7], ['zoom'], 10, 0.3, 13, 0.8, 14, 1.4, 17, 9, 19, 34] } },
-      { id: 'main-case', type: 'line', source: 'main', minzoom: 12, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFDF7', 'line-width': width(1.2) } },
+      { id: 'green', type: 'fill', source: 'land', filter: kind('green'), paint: { 'fill-color': '#CBE7D3', 'fill-opacity': 0.55 } },
+      { id: 'water', type: 'fill', source: 'land', filter: kind('water'), paint: { 'fill-color': '#A6D3F7' } },
+      { id: 'river', type: 'line', source: 'land', filter: kind('river'), layout: { 'line-cap': 'round' }, paint: { 'line-color': '#A6D3F7', 'line-width': ['interpolate', ['exponential', 1.6], ['zoom'], 10, 1.2, 14, 5, 17, 30] } },
+      { id: 'runway', type: 'line', source: 'land', filter: kind('runway'), paint: { 'line-color': '#D0DDEA', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 11, 2, 16, 40] } },
+      { id: 'limits', type: 'line', source: 'land', filter: kind('municipality'), paint: { 'line-color': '#7193B8', 'line-opacity': 0.55, 'line-width': 1, 'line-dasharray': [4, 3] } },
+      { id: 'local-case', type: 'line', source: 'local', minzoom: 14, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#C6D7E8', 'line-width': ['interpolate', ['exponential', 1.7], ['zoom'], 14, 2.4, 17, 11, 19, 38] } },
+      { id: 'local', type: 'line', source: 'local', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['interpolate', ['linear'], ['zoom'], 11, '#C2D3E4', 14, '#FFFFFF'], 'line-width': ['interpolate', ['exponential', 1.7], ['zoom'], 10, 0.3, 13, 0.8, 14, 1.4, 17, 9, 19, 34] } },
+      { id: 'main-case', type: 'line', source: 'main', minzoom: 12, layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFFFF', 'line-width': width(1.2) } },
       { id: 'main', type: 'line', source: 'main', layout: { 'line-cap': 'round', 'line-join': 'round', 'line-sort-key': ['-', 10, ['get', 'c']] }, paint: { 'line-color': heat, 'line-width': width(0), 'line-opacity': ['case', ['==', lanes, 0], 0.15, 1] } },
-      { id: 'extra-case', type: 'line', source: 'extra', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#272838', 'line-width': width(2.2) } },
+      { id: 'extra-case', type: 'line', source: 'extra', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#12263A', 'line-width': width(2.2) } },
       { id: 'extra', type: 'line', source: 'extra', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': heat, 'line-width': width(0) } },
-      { id: 'selected', type: 'line', source: 'selected', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#272838', 'line-gap-width': ['interpolate', ['exponential', 1.7], ['zoom'], 10, 3, 13, 6, 16, 18, 19, 90], 'line-width': 2.2 } },
+      { id: 'selected', type: 'line', source: 'selected', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#12263A', 'line-gap-width': ['interpolate', ['exponential', 1.7], ['zoom'], 10, 3, 13, 6, 16, 18, 19, 90], 'line-width': 2.2 } },
       { id: 'transit-case', type: 'line', source: 'transit', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#FFFFFF', 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 2.8, 16, 7.5] } },
       { id: 'transit', type: 'line', source: 'transit', filter: ['!=', ['get', 'mode'], 'cable'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': ['interpolate', ['linear'], ['zoom'], 10, ['match', ['get', 'mode'], 'brt', 0.8, 1.6], 16, ['match', ['get', 'mode'], 'brt', 2.4, 4]] } },
       { id: 'cables', type: 'line', source: 'transit', filter: ['==', ['get', 'mode'], 'cable'], paint: { 'line-color': ['get', 'color'], 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1.3, 16, 3] } },
-      { id: 'street-names', type: 'symbol', source: 'main', minzoom: 12.6, filter: ['!=', ['get', 'name'], ''], layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 12, 11, 17, 15], 'symbol-sort-key': ['get', 'c'], 'symbol-spacing': 340 }, paint: label(0, '#272838').paint },
-      { id: 'local-names', type: 'symbol', source: 'local', minzoom: 15.2, filter: ['!=', ['get', 'name'], ''], layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': 11.5 }, paint: label(0, '#5D6478').paint },
+      { id: 'street-names', type: 'symbol', source: 'main', minzoom: 12.6, filter: ['!=', ['get', 'name'], ''], layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 12, 11, 17, 15], 'symbol-sort-key': ['get', 'c'], 'symbol-spacing': 340 }, paint: label(0, '#12263A').paint },
+      { id: 'local-names', type: 'symbol', source: 'local', minzoom: 15.2, filter: ['!=', ['get', 'name'], ''], layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': 11.5 }, paint: label(0, '#4F657C').paint },
       { id: 'stops', type: 'circle', source: 'stops', minzoom: 11.3, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 11, 1.8, 14, 4, 17, 8], 'circle-color': '#FFFFFF', 'circle-stroke-color': ['get', 'color'], 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 11, 1.2, 16, 3] } },
-      { id: 'stop-names', type: 'symbol', source: 'stops', minzoom: 13.4, layout: { 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': 12.5, 'text-anchor': 'left', 'text-offset': [0.8, 0], 'text-optional': true }, paint: label(0, '#2B4570', 2).paint },
-      { id: 'towns', type: 'symbol', source: 'land', maxzoom: 13.2, filter: kind('town'), layout: { 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 9, 12, 12.5, 17], 'text-variable-anchor': ['center', 'top', 'bottom'] }, paint: label(0, '#272838', 2.2).paint },
+      { id: 'stop-names', type: 'symbol', source: 'stops', minzoom: 13.4, layout: { 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': 12.5, 'text-anchor': 'left', 'text-offset': [0.8, 0], 'text-optional': true }, paint: label(0, '#38618C', 2).paint },
+      { id: 'towns', type: 'symbol', source: 'land', maxzoom: 13.2, filter: kind('town'), layout: { 'text-field': ['get', 'name'], 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 9, 12, 12.5, 17], 'text-variable-anchor': ['center', 'top', 'bottom'] }, paint: label(0, '#12263A', 2.2).paint },
       { id: 'draft', type: 'line', source: 'draft', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 5, 'line-dasharray': [1, 1.6] } },
       { id: 'draft-stops', type: 'circle', source: 'draftStops', paint: { 'circle-radius': 6, 'circle-color': '#FFFFFF', 'circle-stroke-color': ['get', 'color'], 'circle-stroke-width': 3 } },
     ],

@@ -11,7 +11,7 @@ const F = 11; // floats per mark: x y  cos sin  length width  r g b a  outline
 const mercX = (lon: number) => (lon + 180) / 360;
 const mercY = (lat: number) => (1 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / Math.PI) / 2;
 const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
-export const VEHICLE = { car: '#2B4570', moto: '#272838', other: '#FFFFFF' };
+export const VEHICLE = { car: '#214567', moto: '#12263A', other: '#FFFFFF' };
 const KIND = [
   { len: 4.4, wid: 1.9, min: 2.5, color: hex(VEHICLE.car), ring: 0 },
   { len: 2.1, wid: 0.9, min: 1.7, color: hex(VEHICLE.moto), ring: 0 },

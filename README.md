@@ -49,6 +49,7 @@ Use it to compare scenarios, not to predict a junction. Speeds match published f
 - Trips: Encuesta Origen Destino 2025, Área Metropolitana del Valle de Aburrá. The tables come from the [MobiPredict](https://github.com/josezz199/mobipredict) repository, which declares no license. Check the reuse terms with the Área Metropolitana before relying on them commercially.
 - Traffic counts: Secretaría de Movilidad de Medellín, [open data](https://www.datos.gov.co/d/b9s9-jw7c)
 - Population: [WorldPop](https://www.worldpop.org/) 2020, CC BY 4.0
+- Photos on the landing page (`public/img/`): from Wikimedia Commons, cropped and resized, CC BY 2.0 and CC BY-SA 4.0. Authors and links are in the page footer and in `src/i18n/landing.ts`
 - Relief: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/), Mapzen and AWS
 
 Independent project, not affiliated with the city, the Área Metropolitana or Metro de Medellín.

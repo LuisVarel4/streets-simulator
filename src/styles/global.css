@@ -1,17 +1,19 @@
+/* Banana Cream #FFE74C, Bubblegum Pink #FF5964, White, Baltic Blue #38618C and Cool Sky #35A7FF, plus the darker and paler
+   steps that text and backgrounds need. */
 :root {
-  --cream: #FFF8E8; --surface: #FFFFFF; --sand: #E8DFCC; --ink: #272838; --muted: #5D6478;
-  --accent: #0F6E7C; --accent-deep: #0A5461; --worse: #D9822B; --worse-text: #96500F;
-  /* traffic data only, never decoration */ --crimson-deep: #B01E33; --navy: #2B4570; --slate: #7180AC; --sage: #2D8A68; --sage-text: #1F6B50; --ochre: #D9822B; --plate: #F6C90E;
+  --yellow: #FFE74C; --pink: #FF5964; --blue: #38618C; --sky: #35A7FF;
+  --ink: #12263A; --muted: #4F657C; --deep: #1D3A58; --surface: #FFFFFF; --ground: #F1F8FF; --line: #D3E2F0; --ring: #35A7FF;
+  --accent: #1A74C4; --accent-deep: #12568F; --good: #12659F; --bad: #C22C3D; --plate: #FFE74C;
   color-scheme: light;
 }
 * { box-sizing: border-box; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.55 'Overpass Variable', 'Overpass', 'Segoe UI', sans-serif; overflow-x: clip; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 17px/1.55 'Overpass Variable', 'Overpass', 'Segoe UI', sans-serif; overflow-x: clip; }
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; } button:disabled { cursor: not-allowed; opacity: .4; }
-a { color: var(--navy); }
+a { color: var(--blue); }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; } ul, ol { list-style: none; }
-:focus-visible { outline: 3px solid var(--slate); outline-offset: 2px; border-radius: 6px; }
+:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; border-radius: 6px; }
 [hidden] { display: none !important; }
 b, strong { font-weight: 750; } small { font-size: 13.5px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
