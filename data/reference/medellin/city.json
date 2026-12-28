@@ -1,0 +1,40 @@
+{
+  "municipalities": ["Barbosa", "Girardota", "Copacabana", "Bello", "Medellín", "Envigado", "Itagüí", "Sabaneta", "La Estrella", "Caldas"],
+  "downloads": {
+    "col.tif": "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km_UNadj/2020/COL/col_ppp_2020_1km_Aggregated_UNadj.tif",
+    "aforos.csv": "https://medata.app.medellin.gov.co/sites/default/files/distribution/1-023-25-000301/Aforos_Vehiculares.csv"
+  },
+  "bbox": [-75.74, 5.98, -75.22, 6.5],
+  "roadDefaults": {
+    "expressway": { "oneway": 3, "twoway": 1, "speed": 50 },
+    "primary": { "oneway": 2, "twoway": 1, "speed": 36 },
+    "secondary": { "oneway": 2, "twoway": 1, "speed": 31 },
+    "tertiary": { "oneway": 2, "twoway": 1, "speed": 24 },
+    "minor": { "oneway": 1, "twoway": 1, "speed": 17 },
+    "ramp": { "oneway": 1, "twoway": 1, "speed": 30 }
+  },
+  "center": [-75.5736, 6.2476],
+  "towns": { "Medellín": [-75.5686, 6.2518], "Bello": [-75.5583, 6.3373], "Itagüí": [-75.6114, 6.1729], "Envigado": [-75.5861, 6.1699] },
+  "urbanRadius": 2300,
+  "tripsPerZone": 30000,
+  "tripDecay": 5000,
+  "nonMotorisedShare": 0.336,
+  "outboundShare": [0.2, 0.3, 0.6, 0.85, 0.95, 0.95, 0.95, 0.9, 0.83, 0.75, 0.65, 0.52, 0.4, 0.58, 0.55, 0.42, 0.25, 0.18, 0.2, 0.22, 0.2, 0.15, 0.12, 0.15],
+  "workingTrips": [12000, 9000, 8000, 9000, 16000, 30000, 30000, 24000, 60000, 90000, 100000, 100000, 72000, 90000, 100000, 105000, 80000, 42000, 75000, 95000, 85000, 72000, 40000, 24000],
+  "activityWeights": { "university": 80, "college": 25, "school": 18, "hospital": 60, "clinic": 15, "marketplace": 40, "bus_station": 40, "townhall": 20, "courthouse": 20, "theatre": 6, "cinema": 10, "office": 6, "mall": 60, "shop": 2, "landuse": 25, "building": 8 },
+  "transit": [
+    { "ref": "A", "name": "Metro A", "mode": "metro", "color": "#1F5FA8", "relation": 1502510, "capacity": 35555, "speed": 38, "headway": 3.5, "stations": ["La Estrella", "Sabaneta", "Itagüí", "Envigado", "Ayurá", "Aguacatala", "Poblado", "Industriales", "Exposiciones", "Alpujarra", "San Antonio", "Parque Berrío", "Prado", "Hospital", "Universidad", "Caribe", "Tricentenario", "Acevedo", "Madera", "Bello", "Niquía"], "positions": { "La Estrella": [-75.6264, 6.1527] } },
+    { "ref": "B", "name": "Metro B", "mode": "metro", "color": "#EC7A1C", "relation": 1504096, "capacity": 13100, "speed": 35, "headway": 4.75, "stations": ["San Antonio", "Cisneros", "Suramericana", "Estadio", "Floresta", "Santa Lucía", "San Javier"] },
+    { "ref": "T-A", "name": "Tranvía de Ayacucho", "mode": "tram", "color": "#2F9B4E", "relation": 6491411, "capacity": 3807, "speed": 19, "headway": 4.7, "stations": ["San Antonio", "San José", "Pabellón del Agua", "Bicentenario", "Buenos Aires", "Miraflores", "Loyola", "Alejandro Echavarría", "Oriente"] },
+    { "ref": "K", "name": "Metrocable K", "mode": "cable", "color": "#8DB32B", "relation": 1516660, "capacity": 3000, "speed": 18, "headway": 0.2, "stations": ["Acevedo", "Andalucía", "Popular", "Santo Domingo"] },
+    { "ref": "J", "name": "Metrocable J", "mode": "cable", "color": "#D9A300", "relation": 1506181, "capacity": 3000, "speed": 18, "headway": 0.2, "stations": ["San Javier", "Juan XXIII", "Vallejuelos", "La Aurora"], "approx": ["capacity"] },
+    { "ref": "L", "name": "Metrocable L", "mode": "cable", "color": "#8A5A34", "relation": 1520815, "capacity": 1200, "speed": 20, "headway": 0.23, "stations": ["Santo Domingo", "Arví"], "positions": { "Arví": [-75.5029, 6.2817] } },
+    { "ref": "H", "name": "Metrocable H", "mode": "cable", "color": "#B0579C", "relation": 7520265, "capacity": 1800, "speed": 18, "headway": 0.22, "stations": ["Oriente", "Las Torres", "Villa Sierra"] },
+    { "ref": "M", "name": "Metrocable M", "mode": "cable", "color": "#6E4FA0", "relation": 7520371, "capacity": 2500, "speed": 18, "headway": 0.15, "stations": ["Miraflores", "El Pinal", "Trece de Noviembre"] },
+    { "ref": "P", "name": "Metrocable P", "mode": "cable", "color": "#C9252B", "relation": 19703370, "capacity": 4000, "speed": 19, "headway": 0.18, "stations": ["Acevedo", "SENA", "Doce de Octubre", "El Progreso"] },
+    { "ref": "1", "name": "Metroplús 1", "mode": "brt", "color": "#0E6F76", "relation": 5458501, "capacity": 3270, "speed": 16, "headway": 2.75, "stations": ["Universidad de Medellín", "Los Alpes", "La Palma", "Parque Belén", "Rosales", "Fátima", "Nutibara", "Industriales", "Plaza Mayor", "Cisneros", "Minorista", "Chagualo", "Ruta N - Universidad de Antioquia", "Hospital", "Palos Verdes", "Gardel", "Manrique", "Las Esmeraldas", "Berlín", "Parque Aranjuez"] },
+    { "ref": "2", "name": "Metroplús 2", "mode": "brt", "color": "#58A3A6", "relation": 5401999, "capacity": 1417, "speed": 13, "headway": 4.3, "stations": ["Universidad de Medellín", "Los Alpes", "La Palma", "Parque Belén", "Rosales", "Fátima", "Nutibara", "Industriales", "Perpetuo Socorro", "Barrio Colón", "San José", "La Playa", "Catedral", "San Pedro", "Palos Verdes", "Gardel", "Manrique", "Las Esmeraldas", "Berlín", "Parque Aranjuez"] },
+    { "ref": "O", "name": "Metroplús O", "mode": "brt", "color": "#7FB7A6", "via": [[-75.5697, 6.2782], [-75.5922, 6.2741], [-75.6013, 6.2312]], "prefer": "80|81", "stationCount": 14, "capacity": 800, "speed": 15, "headway": 6, "approx": ["alignment", "stations", "speed"] },
+    { "ref": "E", "name": "Metro de la 80", "mode": "tram", "color": "#A81F35", "via": [[-75.5697, 6.2782], [-75.5922, 6.2741], [-75.6013, 6.2312], [-75.5835, 6.1933]], "prefer": "80|81", "stationCount": 17, "capacity": 14000, "speed": 25, "headway": 4, "approx": ["alignment", "stations"], "planned": true }
+  ]
+}

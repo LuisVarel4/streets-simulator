@@ -1,0 +1,22 @@
+---
+import '@fontsource-variable/overpass';
+import '../styles/global.css';
+interface Props { title: string; description: string; lang: 'en' | 'es'; altPath: string; app?: boolean }
+const { title, description, lang, altPath, app } = Astro.props;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta name="theme-color" content={app ? '#2B4570' : '#FFF8E8'} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" hreflang={lang === 'en' ? 'es' : 'en'} href={altPath} />
+    <slot name="head" />
+  </head>
+  <body class:list={{ app }}><slot /></body>
+</html>

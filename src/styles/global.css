@@ -1,0 +1,19 @@
+:root {
+  --cream: #FFF8E8; --surface: #FFFFFF; --sand: #E8DFCC; --ink: #272838; --muted: #5D6478;
+  --crimson: #D52941; --crimson-deep: #B01E33; --navy: #2B4570; --slate: #7180AC; --sage: #2D8A68; --sage-text: #1F6B50; --ochre: #D9822B; --plate: #F6C90E;
+  color-scheme: light;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.55 'Overpass Variable', 'Overpass', 'Segoe UI', sans-serif; overflow-x: clip; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; } button:disabled { cursor: not-allowed; opacity: .4; }
+a { color: var(--navy); }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; } ul, ol { list-style: none; }
+:focus-visible { outline: 3px solid var(--slate); outline-offset: 2px; border-radius: 6px; }
+[hidden] { display: none !important; }
+b, strong { font-weight: 750; } small { font-size: 13.5px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.plate { display: inline-block; background: var(--plate); color: #17171f; border: 2px solid #17171f; border-radius: 6px; padding: 5px 10px 1px; font-weight: 800; font-size: 20px; line-height: 1.2; letter-spacing: .04em; white-space: nowrap; }
+.plate b { display: inline-block; background: #17171f; color: var(--plate); border-radius: 3px; padding: 2px 5px 0; margin-inline-start: 3px; font-weight: 800; }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

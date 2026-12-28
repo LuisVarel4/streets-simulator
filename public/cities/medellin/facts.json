@@ -1,0 +1,18 @@
+{
+ "streets": 29919,
+ "named": 2252,
+ "simulatedKm": 2445,
+ "localKm": 2536,
+ "junctions": 6812,
+ "links": 9357,
+ "zones": 207,
+ "population": 3626802,
+ "kmByClass": {
+  "expressway": 258,
+  "primary": 239,
+  "secondary": 388,
+  "tertiary": 566,
+  "minor": 920,
+  "ramp": 75
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "src", "scripts", "tests"],
+  "compilerOptions": { "allowImportingTsExtensions": true, "noEmit": true, "types": ["node", "astro/client"], "lib": ["ES2023", "DOM", "DOM.Iterable"] }
+}

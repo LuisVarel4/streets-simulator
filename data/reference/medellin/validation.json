@@ -1,0 +1,6067 @@
+{
+ "daySpeed": 18.5,
+ "rushSpeed": 16.1,
+ "freeSpeed": 34.6,
+ "hours": [
+  {
+   "hour": 0,
+   "speed": 34.187,
+   "vehicles": 2880.8,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.014352,
+    "2": 0.007947,
+    "A": 0.0046016,
+    "B": 0.0070465,
+    "T-A": 0.012314,
+    "K": 0.0095198,
+    "J": 0.011771,
+    "L": 0,
+    "H": 0.0023632,
+    "M": 0.0038844,
+    "P": 0.0073222,
+    "O": 0.030592
+   }
+  },
+  {
+   "hour": 1,
+   "speed": 34.246,
+   "vehicles": 2016,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.010167,
+    "2": 0.0053969,
+    "A": 0.003212,
+    "B": 0.0047725,
+    "T-A": 0.0086439,
+    "K": 0.00659,
+    "J": 0.0076785,
+    "L": 0,
+    "H": 0.0015198,
+    "M": 0.0025988,
+    "P": 0.0048369,
+    "O": 0.021114
+   }
+  },
+  {
+   "hour": 2,
+   "speed": 34.491,
+   "vehicles": 2481,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.013737,
+    "2": 0.0074995,
+    "A": 0.0042959,
+    "B": 0.0062831,
+    "T-A": 0.011819,
+    "K": 0.0085886,
+    "J": 0.0091153,
+    "L": 0,
+    "H": 0.0015486,
+    "M": 0.0030302,
+    "P": 0.0069689,
+    "O": 0.029075
+   }
+  },
+  {
+   "hour": 3,
+   "speed": 34.491,
+   "vehicles": 2867.8,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.027393,
+    "2": 0.01594,
+    "A": 0.008836,
+    "B": 0.013761,
+    "T-A": 0.023314,
+    "K": 0.017503,
+    "J": 0.02113,
+    "L": 0,
+    "H": 0.0034805,
+    "M": 0.0051937,
+    "P": 0.01584,
+    "O": 0.060315
+   }
+  },
+  {
+   "hour": 4,
+   "speed": 33.96,
+   "vehicles": 7316.2,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.25697,
+    "2": 0.14417,
+    "A": 0.083996,
+    "B": 0.13158,
+    "T-A": 0.21191,
+    "K": 0.16521,
+    "J": 0.2015,
+    "L": 0,
+    "H": 0.030169,
+    "M": 0.048304,
+    "P": 0.14952,
+    "O": 0.57352
+   }
+  },
+  {
+   "hour": 5,
+   "speed": 27.251,
+   "vehicles": 28658,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.6884,
+    "2": 0.4056,
+    "A": 0.24679,
+    "B": 0.36323,
+    "T-A": 0.57268,
+    "K": 0.49345,
+    "J": 0.61562,
+    "L": 0,
+    "H": 0.082085,
+    "M": 0.1399,
+    "P": 0.46636,
+    "O": 1.2871
+   }
+  },
+  {
+   "hour": 6,
+   "speed": 17.332,
+   "vehicles": 86187,
+   "long": 0.96227,
+   "n": 69,
+   "total": 1.2122,
+   "median": 1.1531,
+   "r": 0.2569,
+   "geh10": 0.24638,
+   "lines": {
+    "1": 1.1689,
+    "2": 1.1328,
+    "A": 0.529,
+    "B": 0.68264,
+    "T-A": 0.95141,
+    "K": 0.95249,
+    "J": 1.1626,
+    "L": 0,
+    "H": 0.13837,
+    "M": 0.25208,
+    "P": 0.92281,
+    "O": 1.4484
+   }
+  },
+  {
+   "hour": 7,
+   "speed": 16.941,
+   "vehicles": 92685,
+   "long": 0.82406,
+   "n": 92,
+   "total": 1.0405,
+   "median": 1.0582,
+   "r": 0.39534,
+   "geh10": 0.27174,
+   "lines": {
+    "1": 1.1838,
+    "2": 0.7,
+    "A": 0.50805,
+    "B": 0.61351,
+    "T-A": 0.89058,
+    "K": 0.9042,
+    "J": 1.0985,
+    "L": 0,
+    "H": 0.12325,
+    "M": 0.23093,
+    "P": 0.87319,
+    "O": 1.419
+   }
+  },
+  {
+   "hour": 8,
+   "speed": 18.106,
+   "vehicles": 67029,
+   "long": 0.83479,
+   "n": 90,
+   "total": 1.0606,
+   "median": 1.0808,
+   "r": 0.39082,
+   "geh10": 0.25556,
+   "lines": {
+    "1": 0.78022,
+    "2": 0.50834,
+    "A": 0.31364,
+    "B": 0.42634,
+    "T-A": 0.67398,
+    "K": 0.69198,
+    "J": 0.76224,
+    "L": 0,
+    "H": 0.081933,
+    "M": 0.17163,
+    "P": 0.55383,
+    "O": 1.1853
+   }
+  },
+  {
+   "hour": 9,
+   "speed": 17.63,
+   "vehicles": 57353,
+   "long": 0.83111,
+   "n": 37,
+   "total": 0.87981,
+   "median": 0.86481,
+   "r": 0.67446,
+   "geh10": 0.24324,
+   "lines": {
+    "1": 0.62104,
+    "2": 0.3957,
+    "A": 0.22261,
+    "B": 0.32038,
+    "T-A": 0.53317,
+    "K": 0.56121,
+    "J": 0.5611,
+    "L": 0,
+    "H": 0.057865,
+    "M": 0.14637,
+    "P": 0.38165,
+    "O": 1.1521
+   }
+  },
+  {
+   "hour": 10,
+   "speed": 18.003,
+   "vehicles": 54848,
+   "long": 0.83907,
+   "n": 33,
+   "total": 0.83907,
+   "median": 0.84328,
+   "r": 0.69613,
+   "geh10": 0.27273,
+   "lines": {
+    "1": 0.64395,
+    "2": 0.38117,
+    "A": 0.21996,
+    "B": 0.31503,
+    "T-A": 0.55019,
+    "K": 0.58349,
+    "J": 0.52436,
+    "L": 0,
+    "H": 0.05383,
+    "M": 0.15842,
+    "P": 0.36254,
+    "O": 1.1506
+   }
+  },
+  {
+   "hour": 11,
+   "speed": 17.487,
+   "vehicles": 56453,
+   "long": 0.84394,
+   "n": 33,
+   "total": 0.84394,
+   "median": 0.84714,
+   "r": 0.68511,
+   "geh10": 0.30303,
+   "lines": {
+    "1": 0.61977,
+    "2": 0.34676,
+    "A": 0.20768,
+    "B": 0.28455,
+    "T-A": 0.53017,
+    "K": 0.57564,
+    "J": 0.4499,
+    "L": 0,
+    "H": 0.054256,
+    "M": 0.16482,
+    "P": 0.3138,
+    "O": 1.072
+   }
+  },
+  {
+   "hour": 12,
+   "speed": 16.868,
+   "vehicles": 66033,
+   "long": 0.8506,
+   "n": 62,
+   "total": 1.0079,
+   "median": 0.85167,
+   "r": 0.53386,
+   "geh10": 0.25806,
+   "lines": {
+    "1": 0.6677,
+    "2": 0.3624,
+    "A": 0.23028,
+    "B": 0.31633,
+    "T-A": 0.57101,
+    "K": 0.65941,
+    "J": 0.53452,
+    "L": 0,
+    "H": 0.066145,
+    "M": 0.19067,
+    "P": 0.347,
+    "O": 1.1393
+   }
+  },
+  {
+   "hour": 13,
+   "speed": 17.668,
+   "vehicles": 60379,
+   "long": 0.83744,
+   "n": 62,
+   "total": 1.011,
+   "median": 0.93257,
+   "r": 0.53675,
+   "geh10": 0.30645,
+   "lines": {
+    "1": 0.64444,
+    "2": 0.3743,
+    "A": 0.21826,
+    "B": 0.30614,
+    "T-A": 0.55256,
+    "K": 0.59318,
+    "J": 0.49649,
+    "L": 0,
+    "H": 0.052758,
+    "M": 0.16603,
+    "P": 0.35328,
+    "O": 1.1193
+   }
+  },
+  {
+   "hour": 14,
+   "speed": 17.645,
+   "vehicles": 60392,
+   "long": 0.82166,
+   "n": 33,
+   "total": 0.82166,
+   "median": 0.84812,
+   "r": 0.67932,
+   "geh10": 0.30303,
+   "lines": {
+    "1": 0.7183,
+    "2": 0.40899,
+    "A": 0.2463,
+    "B": 0.32958,
+    "T-A": 0.61921,
+    "K": 0.65958,
+    "J": 0.53995,
+    "L": 0,
+    "H": 0.061323,
+    "M": 0.18783,
+    "P": 0.38073,
+    "O": 1.396
+   }
+  },
+  {
+   "hour": 15,
+   "speed": 17.545,
+   "vehicles": 60969,
+   "long": 0.82058,
+   "n": 33,
+   "total": 0.82058,
+   "median": 0.81565,
+   "r": 0.66532,
+   "geh10": 0.27273,
+   "lines": {
+    "1": 0.70991,
+    "2": 0.38307,
+    "A": 0.24431,
+    "B": 0.32515,
+    "T-A": 0.61036,
+    "K": 0.68095,
+    "J": 0.55372,
+    "L": 0,
+    "H": 0.070522,
+    "M": 0.19802,
+    "P": 0.35789,
+    "O": 1.3179
+   }
+  },
+  {
+   "hour": 16,
+   "speed": 17.044,
+   "vehicles": 68754,
+   "long": 0.83015,
+   "n": 86,
+   "total": 1.0201,
+   "median": 1.0357,
+   "r": 0.31442,
+   "geh10": 0.24419,
+   "lines": {
+    "1": 0.85175,
+    "2": 0.47874,
+    "A": 0.31883,
+    "B": 0.43528,
+    "T-A": 0.71946,
+    "K": 0.82472,
+    "J": 0.76325,
+    "L": 0,
+    "H": 0.098421,
+    "M": 0.25166,
+    "P": 0.49547,
+    "O": 1.1528
+   }
+  },
+  {
+   "hour": 17,
+   "speed": 15.313,
+   "vehicles": 91719,
+   "long": 0.84632,
+   "n": 94,
+   "total": 1.0302,
+   "median": 0.99676,
+   "r": 0.29934,
+   "geh10": 0.2234,
+   "lines": {
+    "1": 1.1732,
+    "2": 0.67319,
+    "A": 0.48611,
+    "B": 0.60385,
+    "T-A": 0.91459,
+    "K": 0.93541,
+    "J": 1.0896,
+    "L": 0,
+    "H": 0.13699,
+    "M": 0.34506,
+    "P": 0.74282,
+    "O": 1.5858
+   }
+  },
+  {
+   "hour": 18,
+   "speed": 17.193,
+   "vehicles": 69471,
+   "long": 0.83478,
+   "n": 93,
+   "total": 1.0089,
+   "median": 0.90868,
+   "r": 0.30208,
+   "geh10": 0.23656,
+   "lines": {
+    "1": 0.90142,
+    "2": 0.5339,
+    "A": 0.35595,
+    "B": 0.48563,
+    "T-A": 0.73382,
+    "K": 0.89902,
+    "J": 0.8533,
+    "L": 0,
+    "H": 0.11373,
+    "M": 0.27513,
+    "P": 0.55811,
+    "O": 1.5454
+   }
+  },
+  {
+   "hour": 19,
+   "speed": 18.477,
+   "vehicles": 49626,
+   "long": 0.83903,
+   "n": 44,
+   "total": 0.93788,
+   "median": 0.86719,
+   "r": 0.54225,
+   "geh10": 0.15909,
+   "lines": {
+    "1": 0.48507,
+    "2": 0.28762,
+    "A": 0.17075,
+    "B": 0.24843,
+    "T-A": 0.41675,
+    "K": 0.50026,
+    "J": 0.45226,
+    "L": 0,
+    "H": 0.060703,
+    "M": 0.15173,
+    "P": 0.27797,
+    "O": 0.98116
+   }
+  },
+  {
+   "hour": 20,
+   "speed": 22.21,
+   "vehicles": 32970,
+   "long": 0.84156,
+   "n": 25,
+   "total": 0.84156,
+   "median": 0.7055,
+   "r": 0.60307,
+   "geh10": 0.08,
+   "lines": {
+    "1": 0.26997,
+    "2": 0.15881,
+    "A": 0.091556,
+    "B": 0.13616,
+    "T-A": 0.23264,
+    "K": 0.25499,
+    "J": 0.24784,
+    "L": 0,
+    "H": 0.037173,
+    "M": 0.084298,
+    "P": 0.15666,
+    "O": 0.61436
+   }
+  },
+  {
+   "hour": 21,
+   "speed": 24.908,
+   "vehicles": 23688,
+   "long": 0.84956,
+   "n": 25,
+   "total": 0.84956,
+   "median": 0.7302,
+   "r": 0.52929,
+   "geh10": 0.2,
+   "lines": {
+    "1": 0.17717,
+    "2": 0.10509,
+    "A": 0.059954,
+    "B": 0.090831,
+    "T-A": 0.15265,
+    "K": 0.15386,
+    "J": 0.1647,
+    "L": 0,
+    "H": 0.02646,
+    "M": 0.055199,
+    "P": 0.10473,
+    "O": 0.39667
+   }
+  },
+  {
+   "hour": 22,
+   "speed": 30.662,
+   "vehicles": 12464,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.12271,
+    "2": 0.069509,
+    "A": 0.040674,
+    "B": 0.062252,
+    "T-A": 0.10413,
+    "K": 0.089062,
+    "J": 0.10783,
+    "L": 0,
+    "H": 0.019835,
+    "M": 0.035042,
+    "P": 0.068609,
+    "O": 0.26606
+   }
+  },
+  {
+   "hour": 23,
+   "speed": 33.197,
+   "vehicles": 7033.1,
+   "long": null,
+   "n": 0,
+   "total": null,
+   "r": null,
+   "geh10": null,
+   "lines": {
+    "1": 0.043006,
+    "2": 0.024471,
+    "A": 0.013988,
+    "B": 0.021639,
+    "T-A": 0.037038,
+    "K": 0.029541,
+    "J": 0.036854,
+    "L": 0,
+    "H": 0.0073157,
+    "M": 0.012077,
+    "P": 0.023032,
+    "O": 0.09336
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 6,
+   "counted": 418,
+   "model": 2102
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 6,
+   "counted": 796,
+   "model": 1713
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 6,
+   "counted": 1053,
+   "model": 703
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 6,
+   "counted": 1086,
+   "model": 1598
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 6,
+   "counted": 3440,
+   "model": 4332
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 6,
+   "counted": 816,
+   "model": 485
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 6,
+   "counted": 1069,
+   "model": 683
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 6,
+   "counted": 857,
+   "model": 511
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 6,
+   "counted": 988,
+   "model": 299
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 6,
+   "counted": 387,
+   "model": 95
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 6,
+   "counted": 676,
+   "model": 1194
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 6,
+   "counted": 1286,
+   "model": 1326
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 6,
+   "counted": 1126,
+   "model": 1326
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 6,
+   "counted": 8407,
+   "model": 3842
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 6,
+   "counted": 1771,
+   "model": 1838
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 6,
+   "counted": 1386,
+   "model": 911
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 6,
+   "counted": 2866,
+   "model": 3520
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 6,
+   "counted": 1674,
+   "model": 1679
+  },
+  {
+   "name": "Calle 44 - Carrera 59",
+   "hour": 6,
+   "counted": 6621,
+   "model": 2174
+  },
+  {
+   "name": "Av. Regional - Calle 46",
+   "hour": 6,
+   "counted": 692,
+   "model": 2174
+  },
+  {
+   "name": "Av. Regional - Calle 44",
+   "hour": 6,
+   "counted": 8662,
+   "model": 2174
+  },
+  {
+   "name": "Av. Regional - Calle 50",
+   "hour": 6,
+   "counted": 617,
+   "model": 8027
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 6,
+   "counted": 598,
+   "model": 3407
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 6,
+   "counted": 1252,
+   "model": 5956
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 6,
+   "counted": 1090,
+   "model": 3724
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 6,
+   "counted": 1556,
+   "model": 3863
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 6,
+   "counted": 892,
+   "model": 822
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 6,
+   "counted": 1172,
+   "model": 941
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 6,
+   "counted": 2724,
+   "model": 2973
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 6,
+   "counted": 1984,
+   "model": 322
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 6,
+   "counted": 391,
+   "model": 925
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 6,
+   "counted": 1607,
+   "model": 5917
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 6,
+   "counted": 4896,
+   "model": 5362
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 6,
+   "counted": 1539,
+   "model": 3290
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 6,
+   "counted": 391,
+   "model": 3891
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 6,
+   "counted": 1003,
+   "model": 4473
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 6,
+   "counted": 2096,
+   "model": 971
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 6,
+   "counted": 1287,
+   "model": 1484
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 6,
+   "counted": 785,
+   "model": 1484
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 6,
+   "counted": 699,
+   "model": 1484
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 6,
+   "counted": 1661,
+   "model": 565
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 6,
+   "counted": 344,
+   "model": 819
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 6,
+   "counted": 1706,
+   "model": 2285
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 6,
+   "counted": 714,
+   "model": 4667
+  },
+  {
+   "name": "Carrera 30 - Calle 38E",
+   "hour": 6,
+   "counted": 1564,
+   "model": 790
+  },
+  {
+   "name": "Carrera 30 - Calle 45",
+   "hour": 6,
+   "counted": 1082,
+   "model": 1938
+  },
+  {
+   "name": "Carrera 29 - Calle 45",
+   "hour": 6,
+   "counted": 1486,
+   "model": 1355
+  },
+  {
+   "name": "Carrera 28 - Calle 49",
+   "hour": 6,
+   "counted": 1754,
+   "model": 2461
+  },
+  {
+   "name": "Carrera 28 - Calle 40",
+   "hour": 6,
+   "counted": 646,
+   "model": 827
+  },
+  {
+   "name": "Carrera 30 - Calle 51",
+   "hour": 6,
+   "counted": 879,
+   "model": 645
+  },
+  {
+   "name": "Carrera 28 - Calle 52",
+   "hour": 6,
+   "counted": 1754,
+   "model": 1218
+  },
+  {
+   "name": "Carrera 67 - Calle 80",
+   "hour": 6,
+   "counted": 2297,
+   "model": 1896
+  },
+  {
+   "name": "Carrera 72C - Calle 80",
+   "hour": 6,
+   "counted": 3661,
+   "model": 1241
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 6,
+   "counted": 6209,
+   "model": 5066
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 6,
+   "counted": 1604,
+   "model": 646
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 6,
+   "counted": 1621,
+   "model": 2160
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 6,
+   "counted": 2002,
+   "model": 4300
+  },
+  {
+   "name": "Calle 63 - Carrera 128",
+   "hour": 6,
+   "counted": 799,
+   "model": 1534
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 6,
+   "counted": 927,
+   "model": 904
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 6,
+   "counted": 1739,
+   "model": 1676
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 6,
+   "counted": 344,
+   "model": 356
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 6,
+   "counted": 897,
+   "model": 0
+  },
+  {
+   "name": "Av. Bolivariana - Calle 32F",
+   "hour": 6,
+   "counted": 1441,
+   "model": 3480
+  },
+  {
+   "name": "Av. Bolivariana - Calle 33",
+   "hour": 6,
+   "counted": 4157,
+   "model": 6662
+  },
+  {
+   "name": "Calle 33 - Carrera 66B",
+   "hour": 6,
+   "counted": 5775,
+   "model": 701
+  },
+  {
+   "name": "Carrera 66B - Calle 32F",
+   "hour": 6,
+   "counted": 881,
+   "model": 1361
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 6,
+   "counted": 1745,
+   "model": 1481
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 6,
+   "counted": 1552,
+   "model": 3511
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 6,
+   "counted": 669,
+   "model": 2470
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 7,
+   "counted": 724,
+   "model": 2173
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 7,
+   "counted": 1160,
+   "model": 1768
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 7,
+   "counted": 1478,
+   "model": 728
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 7,
+   "counted": 1831,
+   "model": 1650
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 7,
+   "counted": 4134,
+   "model": 4444
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 7,
+   "counted": 1015,
+   "model": 493
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 7,
+   "counted": 1293,
+   "model": 687
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 7,
+   "counted": 1005,
+   "model": 554
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 7,
+   "counted": 1041,
+   "model": 309
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 7,
+   "counted": 563,
+   "model": 123
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 7,
+   "counted": 765,
+   "model": 1223
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 7,
+   "counted": 1190,
+   "model": 1334
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 7,
+   "counted": 928,
+   "model": 1334
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 7,
+   "counted": 8123,
+   "model": 4023
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 7,
+   "counted": 1586,
+   "model": 1878
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 7,
+   "counted": 971,
+   "model": 963
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 7,
+   "counted": 3868,
+   "model": 3532
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 7,
+   "counted": 1409,
+   "model": 1683
+  },
+  {
+   "name": "Calle 44 - Carrera 59",
+   "hour": 7,
+   "counted": 7442,
+   "model": 2224
+  },
+  {
+   "name": "Av. Regional - Calle 48",
+   "hour": 7,
+   "counted": 333,
+   "model": 2224
+  },
+  {
+   "name": "Av. Regional - Calle 46",
+   "hour": 7,
+   "counted": 681,
+   "model": 2224
+  },
+  {
+   "name": "Av. Regional - Calle 44",
+   "hour": 7,
+   "counted": 8953,
+   "model": 2224
+  },
+  {
+   "name": "Av. Regional - Calle 50",
+   "hour": 7,
+   "counted": 598,
+   "model": 8011
+  },
+  {
+   "name": "Carrera 50 - Calle 35",
+   "hour": 7,
+   "counted": 1065,
+   "model": 2222
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 7,
+   "counted": 957,
+   "model": 3544
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 7,
+   "counted": 1530,
+   "model": 6033
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 7,
+   "counted": 1012,
+   "model": 3676
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 7,
+   "counted": 1944,
+   "model": 3835
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 7,
+   "counted": 1112,
+   "model": 904
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 7,
+   "counted": 1380,
+   "model": 1001
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 7,
+   "counted": 3020,
+   "model": 3074
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 7,
+   "counted": 1915,
+   "model": 354
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 7,
+   "counted": 539,
+   "model": 929
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 7,
+   "counted": 1559,
+   "model": 6004
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 7,
+   "counted": 5700,
+   "model": 5407
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 7,
+   "counted": 3074,
+   "model": 3308
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 7,
+   "counted": 502,
+   "model": 3862
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 7,
+   "counted": 1165,
+   "model": 4449
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 7,
+   "counted": 1901,
+   "model": 1024
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 7,
+   "counted": 1106,
+   "model": 1468
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 7,
+   "counted": 689,
+   "model": 1468
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 7,
+   "counted": 553,
+   "model": 1468
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 7,
+   "counted": 1576,
+   "model": 570
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 7,
+   "counted": 420,
+   "model": 858
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 7,
+   "counted": 2551,
+   "model": 1639
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 7,
+   "counted": 1402,
+   "model": 573
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 7,
+   "counted": 2060,
+   "model": 2476
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 7,
+   "counted": 1562,
+   "model": 2750
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 7,
+   "counted": 5314,
+   "model": 4677
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 7,
+   "counted": 3304,
+   "model": 1783
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 7,
+   "counted": 2510,
+   "model": 2017
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 7,
+   "counted": 2139,
+   "model": 2311
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 7,
+   "counted": 831,
+   "model": 4832
+  },
+  {
+   "name": "Carrera 30 - Calle 38E",
+   "hour": 7,
+   "counted": 1387,
+   "model": 842
+  },
+  {
+   "name": "Carrera 30 - Calle 45",
+   "hour": 7,
+   "counted": 991,
+   "model": 1970
+  },
+  {
+   "name": "Carrera 29 - Calle 45",
+   "hour": 7,
+   "counted": 1195,
+   "model": 1374
+  },
+  {
+   "name": "Carrera 28 - Calle 49",
+   "hour": 7,
+   "counted": 1646,
+   "model": 2478
+  },
+  {
+   "name": "Carrera 28 - Calle 40",
+   "hour": 7,
+   "counted": 512,
+   "model": 881
+  },
+  {
+   "name": "Carrera 30 - Calle 51",
+   "hour": 7,
+   "counted": 705,
+   "model": 616
+  },
+  {
+   "name": "Carrera 28 - Calle 52",
+   "hour": 7,
+   "counted": 1569,
+   "model": 1234
+  },
+  {
+   "name": "Carrera 67 - Calle 80",
+   "hour": 7,
+   "counted": 2129,
+   "model": 1880
+  },
+  {
+   "name": "Carrera 72C - Calle 80",
+   "hour": 7,
+   "counted": 3181,
+   "model": 1277
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 7,
+   "counted": 6303,
+   "model": 5297
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 7,
+   "counted": 1401,
+   "model": 703
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 7,
+   "counted": 2600,
+   "model": 4409
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 7,
+   "counted": 3892,
+   "model": 3014
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 7,
+   "counted": 3784,
+   "model": 2754
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 7,
+   "counted": 3724,
+   "model": 4345
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 7,
+   "counted": 3944,
+   "model": 1621
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 7,
+   "counted": 7595,
+   "model": 7837
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 7,
+   "counted": 1186,
+   "model": 1324
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 7,
+   "counted": 4929,
+   "model": 2012
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 7,
+   "counted": 4536,
+   "model": 2482
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 7,
+   "counted": 5726,
+   "model": 4221
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 7,
+   "counted": 2070,
+   "model": 3277
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 7,
+   "counted": 3947,
+   "model": 1323
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 7,
+   "counted": 5781,
+   "model": 3208
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 7,
+   "counted": 1362,
+   "model": 2250
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 7,
+   "counted": 2304,
+   "model": 4366
+  },
+  {
+   "name": "Calle 63 - Carrera 128",
+   "hour": 7,
+   "counted": 847,
+   "model": 1533
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 7,
+   "counted": 986,
+   "model": 883
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 7,
+   "counted": 1865,
+   "model": 1682
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 7,
+   "counted": 413,
+   "model": 320
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 7,
+   "counted": 966,
+   "model": 0
+  },
+  {
+   "name": "Av. Bolivariana - Calle 32F",
+   "hour": 7,
+   "counted": 1483,
+   "model": 3613
+  },
+  {
+   "name": "Av. Bolivariana - Calle 33",
+   "hour": 7,
+   "counted": 4034,
+   "model": 6852
+  },
+  {
+   "name": "Calle 33 - Carrera 66B",
+   "hour": 7,
+   "counted": 6002,
+   "model": 703
+  },
+  {
+   "name": "Carrera 66B - Calle 32F",
+   "hour": 7,
+   "counted": 1034,
+   "model": 1476
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 7,
+   "counted": 2649,
+   "model": 1526
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 7,
+   "counted": 1453,
+   "model": 1538
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 7,
+   "counted": 2219,
+   "model": 3520
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 7,
+   "counted": 1287,
+   "model": 2629
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 8,
+   "counted": 881,
+   "model": 1997
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 8,
+   "counted": 1258,
+   "model": 1568
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 8,
+   "counted": 1288,
+   "model": 665
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 8,
+   "counted": 1417,
+   "model": 1531
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 8,
+   "counted": 4180,
+   "model": 4008
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 8,
+   "counted": 1001,
+   "model": 438
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 8,
+   "counted": 1325,
+   "model": 620
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 8,
+   "counted": 1046,
+   "model": 489
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 8,
+   "counted": 1039,
+   "model": 306
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 8,
+   "counted": 537,
+   "model": 97
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 8,
+   "counted": 678,
+   "model": 1055
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 8,
+   "counted": 1013,
+   "model": 1172
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 8,
+   "counted": 804,
+   "model": 1172
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 8,
+   "counted": 6581,
+   "model": 3675
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 8,
+   "counted": 1189,
+   "model": 1723
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 8,
+   "counted": 745,
+   "model": 786
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 8,
+   "counted": 4919,
+   "model": 3417
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 8,
+   "counted": 1204,
+   "model": 1781
+  },
+  {
+   "name": "Calle 44 - Carrera 59",
+   "hour": 8,
+   "counted": 7241,
+   "model": 2001
+  },
+  {
+   "name": "Av. Regional - Calle 48",
+   "hour": 8,
+   "counted": 320,
+   "model": 2001
+  },
+  {
+   "name": "Av. Regional - Calle 46",
+   "hour": 8,
+   "counted": 669,
+   "model": 2001
+  },
+  {
+   "name": "Av. Regional - Calle 44",
+   "hour": 8,
+   "counted": 9007,
+   "model": 2001
+  },
+  {
+   "name": "Av. Regional - Calle 50",
+   "hour": 8,
+   "counted": 580,
+   "model": 7720
+  },
+  {
+   "name": "Carrera 50 - Calle 35",
+   "hour": 8,
+   "counted": 1052,
+   "model": 1906
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 8,
+   "counted": 974,
+   "model": 3213
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 8,
+   "counted": 1716,
+   "model": 5905
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 8,
+   "counted": 854,
+   "model": 3586
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 8,
+   "counted": 2182,
+   "model": 3737
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 8,
+   "counted": 1156,
+   "model": 850
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 8,
+   "counted": 1240,
+   "model": 992
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 8,
+   "counted": 2876,
+   "model": 2953
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 8,
+   "counted": 1949,
+   "model": 342
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 8,
+   "counted": 522,
+   "model": 909
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 8,
+   "counted": 1485,
+   "model": 5901
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 8,
+   "counted": 5461,
+   "model": 5370
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 8,
+   "counted": 2943,
+   "model": 3296
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 8,
+   "counted": 455,
+   "model": 3859
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 8,
+   "counted": 1167,
+   "model": 4463
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 8,
+   "counted": 1562,
+   "model": 968
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 8,
+   "counted": 889,
+   "model": 1518
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 8,
+   "counted": 581,
+   "model": 1518
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 8,
+   "counted": 450,
+   "model": 1518
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 8,
+   "counted": 1311,
+   "model": 629
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 8,
+   "counted": 370,
+   "model": 830
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 8,
+   "counted": 2403,
+   "model": 1644
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 8,
+   "counted": 1374,
+   "model": 468
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 8,
+   "counted": 2249,
+   "model": 2219
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 8,
+   "counted": 1547,
+   "model": 2760
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 8,
+   "counted": 4691,
+   "model": 4558
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 8,
+   "counted": 3028,
+   "model": 1728
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 8,
+   "counted": 2228,
+   "model": 1883
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 8,
+   "counted": 2280,
+   "model": 2292
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 8,
+   "counted": 960,
+   "model": 4733
+  },
+  {
+   "name": "Carrera 30 - Calle 38E",
+   "hour": 8,
+   "counted": 1026,
+   "model": 814
+  },
+  {
+   "name": "Carrera 30 - Calle 45",
+   "hour": 8,
+   "counted": 987,
+   "model": 2121
+  },
+  {
+   "name": "Carrera 29 - Calle 45",
+   "hour": 8,
+   "counted": 1110,
+   "model": 1503
+  },
+  {
+   "name": "Carrera 28 - Calle 49",
+   "hour": 8,
+   "counted": 1360,
+   "model": 2398
+  },
+  {
+   "name": "Carrera 28 - Calle 40",
+   "hour": 8,
+   "counted": 440,
+   "model": 756
+  },
+  {
+   "name": "Carrera 30 - Calle 51",
+   "hour": 8,
+   "counted": 599,
+   "model": 782
+  },
+  {
+   "name": "Carrera 28 - Calle 52",
+   "hour": 8,
+   "counted": 1338,
+   "model": 1235
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 8,
+   "counted": 5633,
+   "model": 4559
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 8,
+   "counted": 1192,
+   "model": 683
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 8,
+   "counted": 2472,
+   "model": 4196
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 8,
+   "counted": 3451,
+   "model": 2754
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 8,
+   "counted": 3505,
+   "model": 2542
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 8,
+   "counted": 3309,
+   "model": 4185
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 8,
+   "counted": 3640,
+   "model": 1474
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 8,
+   "counted": 7083,
+   "model": 7664
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 8,
+   "counted": 971,
+   "model": 1172
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 8,
+   "counted": 4352,
+   "model": 1866
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 8,
+   "counted": 4510,
+   "model": 2096
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 8,
+   "counted": 5465,
+   "model": 4209
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 8,
+   "counted": 1866,
+   "model": 3227
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 8,
+   "counted": 3752,
+   "model": 1490
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 8,
+   "counted": 5805,
+   "model": 2911
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 8,
+   "counted": 1233,
+   "model": 2080
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 8,
+   "counted": 2460,
+   "model": 3953
+  },
+  {
+   "name": "Calle 63 - Carrera 128",
+   "hour": 8,
+   "counted": 789,
+   "model": 1641
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 8,
+   "counted": 775,
+   "model": 799
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 8,
+   "counted": 1700,
+   "model": 1655
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 8,
+   "counted": 380,
+   "model": 315
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 8,
+   "counted": 954,
+   "model": 0
+  },
+  {
+   "name": "Av. Bolivariana - Calle 32F",
+   "hour": 8,
+   "counted": 1543,
+   "model": 3324
+  },
+  {
+   "name": "Av. Bolivariana - Calle 33",
+   "hour": 8,
+   "counted": 3978,
+   "model": 6532
+  },
+  {
+   "name": "Calle 33 - Carrera 66B",
+   "hour": 8,
+   "counted": 5849,
+   "model": 680
+  },
+  {
+   "name": "Carrera 66B - Calle 32F",
+   "hour": 8,
+   "counted": 976,
+   "model": 1415
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 8,
+   "counted": 2478,
+   "model": 1327
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 8,
+   "counted": 1666,
+   "model": 1312
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 8,
+   "counted": 1853,
+   "model": 3449
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 8,
+   "counted": 1111,
+   "model": 2254
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 9,
+   "counted": 6386,
+   "model": 3701
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 9,
+   "counted": 1106,
+   "model": 1689
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 9,
+   "counted": 733,
+   "model": 717
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 9,
+   "counted": 4642,
+   "model": 3429
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 9,
+   "counted": 1199,
+   "model": 1876
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 9,
+   "counted": 1014,
+   "model": 2978
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 9,
+   "counted": 4139,
+   "model": 3379
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 9,
+   "counted": 2519,
+   "model": 1706
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 9,
+   "counted": 1449,
+   "model": 420
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 9,
+   "counted": 2044,
+   "model": 2088
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 9,
+   "counted": 1458,
+   "model": 2960
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 9,
+   "counted": 4630,
+   "model": 4532
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 9,
+   "counted": 3148,
+   "model": 1711
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 9,
+   "counted": 2143,
+   "model": 1853
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 9,
+   "counted": 5500,
+   "model": 4224
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 9,
+   "counted": 2398,
+   "model": 4169
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 9,
+   "counted": 3701,
+   "model": 2539
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 9,
+   "counted": 3317,
+   "model": 2533
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 9,
+   "counted": 3227,
+   "model": 4177
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 9,
+   "counted": 3776,
+   "model": 1479
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 9,
+   "counted": 7199,
+   "model": 7792
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 9,
+   "counted": 953,
+   "model": 1119
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 9,
+   "counted": 4699,
+   "model": 1739
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 9,
+   "counted": 4366,
+   "model": 2049
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 9,
+   "counted": 5469,
+   "model": 4320
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 9,
+   "counted": 1751,
+   "model": 3381
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 9,
+   "counted": 3660,
+   "model": 1631
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 9,
+   "counted": 6008,
+   "model": 2981
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 9,
+   "counted": 1144,
+   "model": 2049
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 9,
+   "counted": 2209,
+   "model": 3655
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 9,
+   "counted": 842,
+   "model": 746
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 9,
+   "counted": 406,
+   "model": 318
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 9,
+   "counted": 865,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 9,
+   "counted": 2212,
+   "model": 1315
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 9,
+   "counted": 1335,
+   "model": 1309
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 9,
+   "counted": 2021,
+   "model": 3404
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 9,
+   "counted": 1056,
+   "model": 2165
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 10,
+   "counted": 6338,
+   "model": 3682
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 10,
+   "counted": 1159,
+   "model": 1675
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 10,
+   "counted": 798,
+   "model": 675
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 10,
+   "counted": 3459,
+   "model": 3323
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 10,
+   "counted": 1095,
+   "model": 1858
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 10,
+   "counted": 3989,
+   "model": 3364
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 10,
+   "counted": 2423,
+   "model": 1672
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 10,
+   "counted": 1329,
+   "model": 411
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 10,
+   "counted": 2233,
+   "model": 2079
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 10,
+   "counted": 1442,
+   "model": 2904
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 10,
+   "counted": 4571,
+   "model": 4509
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 10,
+   "counted": 2841,
+   "model": 1687
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 10,
+   "counted": 2009,
+   "model": 1831
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 10,
+   "counted": 5525,
+   "model": 4159
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 10,
+   "counted": 2517,
+   "model": 4125
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 10,
+   "counted": 3831,
+   "model": 2487
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 10,
+   "counted": 3080,
+   "model": 2456
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 10,
+   "counted": 2763,
+   "model": 4079
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 10,
+   "counted": 3574,
+   "model": 1456
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 10,
+   "counted": 7322,
+   "model": 7677
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 10,
+   "counted": 1018,
+   "model": 1089
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 10,
+   "counted": 4798,
+   "model": 1748
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 10,
+   "counted": 4501,
+   "model": 1977
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 10,
+   "counted": 5494,
+   "model": 4219
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 10,
+   "counted": 1627,
+   "model": 3268
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 10,
+   "counted": 3613,
+   "model": 1646
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 10,
+   "counted": 6056,
+   "model": 2884
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 10,
+   "counted": 389,
+   "model": 317
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 10,
+   "counted": 808,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 10,
+   "counted": 2101,
+   "model": 1306
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 10,
+   "counted": 1409,
+   "model": 1299
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 10,
+   "counted": 1902,
+   "model": 3360
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 10,
+   "counted": 955,
+   "model": 2141
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 11,
+   "counted": 7207,
+   "model": 3763
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 11,
+   "counted": 1192,
+   "model": 1718
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 11,
+   "counted": 949,
+   "model": 664
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 11,
+   "counted": 3933,
+   "model": 3332
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 11,
+   "counted": 1066,
+   "model": 1894
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 11,
+   "counted": 3844,
+   "model": 3430
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 11,
+   "counted": 2441,
+   "model": 1740
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 11,
+   "counted": 1271,
+   "model": 407
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 11,
+   "counted": 2152,
+   "model": 2117
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 11,
+   "counted": 1674,
+   "model": 2988
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 11,
+   "counted": 4268,
+   "model": 4566
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 11,
+   "counted": 3234,
+   "model": 1709
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 11,
+   "counted": 2151,
+   "model": 1866
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 11,
+   "counted": 5622,
+   "model": 4220
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 11,
+   "counted": 2432,
+   "model": 4118
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 11,
+   "counted": 3474,
+   "model": 2486
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 11,
+   "counted": 2962,
+   "model": 2549
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 11,
+   "counted": 2649,
+   "model": 4134
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 11,
+   "counted": 3458,
+   "model": 1480
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 11,
+   "counted": 7116,
+   "model": 7804
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 11,
+   "counted": 1054,
+   "model": 1073
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 11,
+   "counted": 4447,
+   "model": 1790
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 11,
+   "counted": 4746,
+   "model": 2068
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 11,
+   "counted": 5536,
+   "model": 4318
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 11,
+   "counted": 1608,
+   "model": 3284
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 11,
+   "counted": 3570,
+   "model": 1724
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 11,
+   "counted": 5969,
+   "model": 3004
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 11,
+   "counted": 437,
+   "model": 342
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 11,
+   "counted": 946,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 11,
+   "counted": 2300,
+   "model": 1332
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 11,
+   "counted": 1452,
+   "model": 1345
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 11,
+   "counted": 1994,
+   "model": 3452
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 11,
+   "counted": 1072,
+   "model": 2181
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 12,
+   "counted": 977,
+   "model": 1927
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 12,
+   "counted": 1759,
+   "model": 1488
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 12,
+   "counted": 1153,
+   "model": 679
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 12,
+   "counted": 1165,
+   "model": 1674
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 12,
+   "counted": 3989,
+   "model": 3746
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 12,
+   "counted": 1425,
+   "model": 404
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 12,
+   "counted": 1513,
+   "model": 639
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 12,
+   "counted": 1090,
+   "model": 605
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 12,
+   "counted": 1323,
+   "model": 405
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 12,
+   "counted": 575,
+   "model": 112
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 12,
+   "counted": 847,
+   "model": 1004
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 12,
+   "counted": 1022,
+   "model": 1151
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 12,
+   "counted": 976,
+   "model": 1151
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 12,
+   "counted": 7338,
+   "model": 3979
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 12,
+   "counted": 1318,
+   "model": 1846
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 12,
+   "counted": 1231,
+   "model": 780
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 12,
+   "counted": 3948,
+   "model": 3362
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 12,
+   "counted": 1223,
+   "model": 1910
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 12,
+   "counted": 2037,
+   "model": 6111
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 12,
+   "counted": 1156,
+   "model": 3571
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 12,
+   "counted": 2570,
+   "model": 3933
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 12,
+   "counted": 1707,
+   "model": 1071
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 12,
+   "counted": 1730,
+   "model": 1219
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 12,
+   "counted": 3365,
+   "model": 3132
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 12,
+   "counted": 2308,
+   "model": 457
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 12,
+   "counted": 825,
+   "model": 1099
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 12,
+   "counted": 1723,
+   "model": 6279
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 12,
+   "counted": 5588,
+   "model": 5639
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 12,
+   "counted": 2668,
+   "model": 3523
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 12,
+   "counted": 545,
+   "model": 4019
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 12,
+   "counted": 1541,
+   "model": 4568
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 12,
+   "counted": 2504,
+   "model": 1763
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 12,
+   "counted": 1645,
+   "model": 456
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 12,
+   "counted": 2279,
+   "model": 2253
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 12,
+   "counted": 1624,
+   "model": 3008
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 12,
+   "counted": 4561,
+   "model": 4711
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 12,
+   "counted": 3362,
+   "model": 1759
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 12,
+   "counted": 2384,
+   "model": 1952
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 12,
+   "counted": 2933,
+   "model": 2349
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 12,
+   "counted": 952,
+   "model": 5121
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 12,
+   "counted": 6033,
+   "model": 4592
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 12,
+   "counted": 1318,
+   "model": 787
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 12,
+   "counted": 2466,
+   "model": 4243
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 12,
+   "counted": 3482,
+   "model": 2601
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 12,
+   "counted": 3181,
+   "model": 2540
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 12,
+   "counted": 2645,
+   "model": 4294
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 12,
+   "counted": 3485,
+   "model": 1521
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 12,
+   "counted": 7016,
+   "model": 7977
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 12,
+   "counted": 1365,
+   "model": 1112
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 12,
+   "counted": 4719,
+   "model": 1909
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 12,
+   "counted": 4698,
+   "model": 2289
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 12,
+   "counted": 5636,
+   "model": 4447
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 12,
+   "counted": 1789,
+   "model": 3314
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 12,
+   "counted": 3952,
+   "model": 1749
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 12,
+   "counted": 6255,
+   "model": 3199
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 12,
+   "counted": 1613,
+   "model": 1738
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 12,
+   "counted": 469,
+   "model": 392
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 12,
+   "counted": 1002,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 12,
+   "counted": 2544,
+   "model": 1373
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 12,
+   "counted": 1616,
+   "model": 1439
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 12,
+   "counted": 2099,
+   "model": 3666
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 12,
+   "counted": 887,
+   "model": 2311
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 13,
+   "counted": 717,
+   "model": 1873
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 13,
+   "counted": 1303,
+   "model": 1458
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 13,
+   "counted": 1069,
+   "model": 644
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 13,
+   "counted": 1161,
+   "model": 1556
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 13,
+   "counted": 4126,
+   "model": 3681
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 13,
+   "counted": 1132,
+   "model": 398
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 13,
+   "counted": 1224,
+   "model": 604
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 13,
+   "counted": 984,
+   "model": 540
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 13,
+   "counted": 961,
+   "model": 351
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 13,
+   "counted": 608,
+   "model": 116
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 13,
+   "counted": 813,
+   "model": 945
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 13,
+   "counted": 1078,
+   "model": 1078
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 13,
+   "counted": 948,
+   "model": 1078
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 13,
+   "counted": 6864,
+   "model": 3770
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 13,
+   "counted": 1194,
+   "model": 1743
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 13,
+   "counted": 790,
+   "model": 710
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 13,
+   "counted": 3556,
+   "model": 3320
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 13,
+   "counted": 1228,
+   "model": 1879
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 13,
+   "counted": 1976,
+   "model": 5962
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 13,
+   "counted": 1106,
+   "model": 3553
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 13,
+   "counted": 2454,
+   "model": 3841
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 13,
+   "counted": 1631,
+   "model": 951
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 13,
+   "counted": 1598,
+   "model": 1106
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 13,
+   "counted": 3227,
+   "model": 3009
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 13,
+   "counted": 2190,
+   "model": 397
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 13,
+   "counted": 750,
+   "model": 1014
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 13,
+   "counted": 1748,
+   "model": 6096
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 13,
+   "counted": 4933,
+   "model": 5495
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 13,
+   "counted": 2676,
+   "model": 3413
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 13,
+   "counted": 470,
+   "model": 3926
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 13,
+   "counted": 1340,
+   "model": 4475
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 13,
+   "counted": 2530,
+   "model": 1675
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 13,
+   "counted": 1423,
+   "model": 437
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 13,
+   "counted": 2079,
+   "model": 2122
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 13,
+   "counted": 1573,
+   "model": 2938
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 13,
+   "counted": 4475,
+   "model": 4572
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 13,
+   "counted": 3301,
+   "model": 1710
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 13,
+   "counted": 2297,
+   "model": 1887
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 13,
+   "counted": 2622,
+   "model": 2301
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 13,
+   "counted": 1011,
+   "model": 4869
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 13,
+   "counted": 6097,
+   "model": 4325
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 13,
+   "counted": 1224,
+   "model": 712
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 13,
+   "counted": 2397,
+   "model": 4147
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 13,
+   "counted": 3541,
+   "model": 2552
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 13,
+   "counted": 3104,
+   "model": 2539
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 13,
+   "counted": 2828,
+   "model": 4148
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 13,
+   "counted": 3520,
+   "model": 1469
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 13,
+   "counted": 6994,
+   "model": 7798
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 13,
+   "counted": 1188,
+   "model": 1110
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 13,
+   "counted": 4690,
+   "model": 1802
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 13,
+   "counted": 4767,
+   "model": 2096
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 13,
+   "counted": 5701,
+   "model": 4293
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 13,
+   "counted": 1760,
+   "model": 3274
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 13,
+   "counted": 3757,
+   "model": 1684
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 13,
+   "counted": 6209,
+   "model": 2987
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 13,
+   "counted": 1590,
+   "model": 1688
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 13,
+   "counted": 481,
+   "model": 329
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 13,
+   "counted": 1005,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 13,
+   "counted": 2640,
+   "model": 1334
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 13,
+   "counted": 1635,
+   "model": 1340
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 13,
+   "counted": 2092,
+   "model": 3471
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 13,
+   "counted": 813,
+   "model": 2204
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 14,
+   "counted": 6138,
+   "model": 3807
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 14,
+   "counted": 1157,
+   "model": 1744
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 14,
+   "counted": 694,
+   "model": 711
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 14,
+   "counted": 3722,
+   "model": 3331
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 14,
+   "counted": 1219,
+   "model": 1873
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 14,
+   "counted": 4044,
+   "model": 3445
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 14,
+   "counted": 2462,
+   "model": 1707
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 14,
+   "counted": 1576,
+   "model": 433
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 14,
+   "counted": 2202,
+   "model": 2147
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 14,
+   "counted": 1513,
+   "model": 2931
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 14,
+   "counted": 4502,
+   "model": 4564
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 14,
+   "counted": 3425,
+   "model": 1731
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 14,
+   "counted": 2247,
+   "model": 1873
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 14,
+   "counted": 6038,
+   "model": 4357
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 14,
+   "counted": 2588,
+   "model": 4189
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 14,
+   "counted": 3489,
+   "model": 2551
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 14,
+   "counted": 3362,
+   "model": 2490
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 14,
+   "counted": 2863,
+   "model": 4168
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 14,
+   "counted": 3773,
+   "model": 1490
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 14,
+   "counted": 7348,
+   "model": 7801
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 14,
+   "counted": 1067,
+   "model": 1098
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 14,
+   "counted": 4959,
+   "model": 1810
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 14,
+   "counted": 4792,
+   "model": 2111
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 14,
+   "counted": 5984,
+   "model": 4308
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 14,
+   "counted": 1736,
+   "model": 3234
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 14,
+   "counted": 3977,
+   "model": 1644
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 14,
+   "counted": 6428,
+   "model": 3006
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 14,
+   "counted": 393,
+   "model": 333
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 14,
+   "counted": 970,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 14,
+   "counted": 2650,
+   "model": 1334
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 14,
+   "counted": 1195,
+   "model": 1334
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 14,
+   "counted": 1882,
+   "model": 3504
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 14,
+   "counted": 939,
+   "model": 2204
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 15,
+   "counted": 6917,
+   "model": 3854
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 15,
+   "counted": 1200,
+   "model": 1771
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 15,
+   "counted": 765,
+   "model": 712
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 15,
+   "counted": 3546,
+   "model": 3261
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 15,
+   "counted": 1292,
+   "model": 1871
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 15,
+   "counted": 4167,
+   "model": 3399
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 15,
+   "counted": 2282,
+   "model": 1715
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 15,
+   "counted": 1744,
+   "model": 436
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 15,
+   "counted": 2164,
+   "model": 2127
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 15,
+   "counted": 1661,
+   "model": 2925
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 15,
+   "counted": 4179,
+   "model": 4608
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 15,
+   "counted": 3607,
+   "model": 1724
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 15,
+   "counted": 2124,
+   "model": 1891
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 15,
+   "counted": 6157,
+   "model": 4381
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 15,
+   "counted": 2511,
+   "model": 4156
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 15,
+   "counted": 3275,
+   "model": 2533
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 15,
+   "counted": 3286,
+   "model": 2534
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 15,
+   "counted": 2932,
+   "model": 4135
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 15,
+   "counted": 3619,
+   "model": 1489
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 15,
+   "counted": 7276,
+   "model": 7802
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 15,
+   "counted": 1131,
+   "model": 1086
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 15,
+   "counted": 4987,
+   "model": 1836
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 15,
+   "counted": 4807,
+   "model": 2149
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 15,
+   "counted": 5645,
+   "model": 4285
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 15,
+   "counted": 1812,
+   "model": 3224
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 15,
+   "counted": 3851,
+   "model": 1754
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 15,
+   "counted": 6427,
+   "model": 3030
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 15,
+   "counted": 485,
+   "model": 345
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 15,
+   "counted": 1031,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 15,
+   "counted": 2821,
+   "model": 1341
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 15,
+   "counted": 1539,
+   "model": 1372
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 15,
+   "counted": 1722,
+   "model": 3553
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 15,
+   "counted": 828,
+   "model": 2229
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 16,
+   "counted": 1021,
+   "model": 1897
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 16,
+   "counted": 1843,
+   "model": 1470
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 16,
+   "counted": 1250,
+   "model": 699
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 16,
+   "counted": 1205,
+   "model": 1752
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 16,
+   "counted": 4214,
+   "model": 3685
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 16,
+   "counted": 1554,
+   "model": 389
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 16,
+   "counted": 1446,
+   "model": 579
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 16,
+   "counted": 1240,
+   "model": 636
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 16,
+   "counted": 1114,
+   "model": 429
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 16,
+   "counted": 661,
+   "model": 101
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 16,
+   "counted": 806,
+   "model": 1017
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 16,
+   "counted": 1091,
+   "model": 1121
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 16,
+   "counted": 1008,
+   "model": 1121
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 16,
+   "counted": 7634,
+   "model": 4057
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 16,
+   "counted": 1201,
+   "model": 1897
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 16,
+   "counted": 761,
+   "model": 788
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 16,
+   "counted": 4110,
+   "model": 3200
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 16,
+   "counted": 1498,
+   "model": 1873
+  },
+  {
+   "name": "Calle 44 - Carrera 59",
+   "hour": 16,
+   "counted": 8171,
+   "model": 1629
+  },
+  {
+   "name": "Av. Regional - Calle 48",
+   "hour": 16,
+   "counted": 372,
+   "model": 1629
+  },
+  {
+   "name": "Av. Regional - Calle 46",
+   "hour": 16,
+   "counted": 1135,
+   "model": 1629
+  },
+  {
+   "name": "Av. Regional - Calle 44",
+   "hour": 16,
+   "counted": 10855,
+   "model": 1629
+  },
+  {
+   "name": "Av. Regional - Calle 50",
+   "hour": 16,
+   "counted": 710,
+   "model": 8046
+  },
+  {
+   "name": "Av. Regional - Calle 49",
+   "hour": 16,
+   "counted": 408,
+   "model": 5215
+  },
+  {
+   "name": "Carrera 50 - Calle 35",
+   "hour": 16,
+   "counted": 1203,
+   "model": 1984
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 16,
+   "counted": 1118,
+   "model": 3236
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 16,
+   "counted": 2102,
+   "model": 6117
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 16,
+   "counted": 1289,
+   "model": 3584
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 16,
+   "counted": 2669,
+   "model": 3919
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 16,
+   "counted": 1800,
+   "model": 1024
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 16,
+   "counted": 1705,
+   "model": 1158
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 16,
+   "counted": 3500,
+   "model": 3156
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 16,
+   "counted": 2323,
+   "model": 465
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 16,
+   "counted": 906,
+   "model": 1087
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 16,
+   "counted": 1759,
+   "model": 6282
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 16,
+   "counted": 5746,
+   "model": 5585
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 16,
+   "counted": 2633,
+   "model": 3448
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 16,
+   "counted": 463,
+   "model": 3929
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 16,
+   "counted": 1583,
+   "model": 4501
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 16,
+   "counted": 1778,
+   "model": 1020
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 16,
+   "counted": 897,
+   "model": 1550
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 16,
+   "counted": 704,
+   "model": 1550
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 16,
+   "counted": 519,
+   "model": 1550
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 16,
+   "counted": 1619,
+   "model": 717
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 16,
+   "counted": 573,
+   "model": 853
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 16,
+   "counted": 2489,
+   "model": 1720
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 16,
+   "counted": 1746,
+   "model": 451
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 16,
+   "counted": 2126,
+   "model": 2315
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 16,
+   "counted": 1448,
+   "model": 2901
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 16,
+   "counted": 2180,
+   "model": 4748
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 16,
+   "counted": 3684,
+   "model": 1737
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 16,
+   "counted": 2210,
+   "model": 1964
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 16,
+   "counted": 3224,
+   "model": 2251
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 16,
+   "counted": 1074,
+   "model": 5111
+  },
+  {
+   "name": "Carrera 30 - Calle 38E",
+   "hour": 16,
+   "counted": 1264,
+   "model": 919
+  },
+  {
+   "name": "Carrera 30 - Calle 45",
+   "hour": 16,
+   "counted": 1317,
+   "model": 2544
+  },
+  {
+   "name": "Carrera 29 - Calle 45",
+   "hour": 16,
+   "counted": 1500,
+   "model": 1884
+  },
+  {
+   "name": "Carrera 28 - Calle 49",
+   "hour": 16,
+   "counted": 1496,
+   "model": 2600
+  },
+  {
+   "name": "Carrera 28 - Calle 40",
+   "hour": 16,
+   "counted": 482,
+   "model": 704
+  },
+  {
+   "name": "Carrera 30 - Calle 51",
+   "hour": 16,
+   "counted": 812,
+   "model": 976
+  },
+  {
+   "name": "Carrera 28 - Calle 52",
+   "hour": 16,
+   "counted": 1234,
+   "model": 1268
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 16,
+   "counted": 6774,
+   "model": 4724
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 16,
+   "counted": 1374,
+   "model": 833
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 16,
+   "counted": 2452,
+   "model": 4213
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 16,
+   "counted": 3543,
+   "model": 2586
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 16,
+   "counted": 3702,
+   "model": 2561
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 16,
+   "counted": 2981,
+   "model": 4108
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 16,
+   "counted": 3686,
+   "model": 1520
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 16,
+   "counted": 7282,
+   "model": 7922
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 16,
+   "counted": 1259,
+   "model": 1096
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 16,
+   "counted": 5329,
+   "model": 1955
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 16,
+   "counted": 5120,
+   "model": 2343
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 16,
+   "counted": 5725,
+   "model": 4325
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 16,
+   "counted": 1855,
+   "model": 3114
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 16,
+   "counted": 4405,
+   "model": 1856
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 16,
+   "counted": 6686,
+   "model": 3220
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 16,
+   "counted": 1387,
+   "model": 2187
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 16,
+   "counted": 2169,
+   "model": 3583
+  },
+  {
+   "name": "Calle 63 - Carrera 128",
+   "hour": 16,
+   "counted": 940,
+   "model": 1637
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 16,
+   "counted": 1005,
+   "model": 735
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 16,
+   "counted": 518,
+   "model": 360
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 16,
+   "counted": 1019,
+   "model": 0
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 16,
+   "counted": 2784,
+   "model": 1380
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 16,
+   "counted": 1461,
+   "model": 1436
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 16,
+   "counted": 2194,
+   "model": 3712
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 16,
+   "counted": 931,
+   "model": 2332
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 17,
+   "counted": 990,
+   "model": 1998
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 17,
+   "counted": 1997,
+   "model": 1716
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 17,
+   "counted": 1393,
+   "model": 808
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 17,
+   "counted": 1470,
+   "model": 2066
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 17,
+   "counted": 4296,
+   "model": 3915
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 17,
+   "counted": 1599,
+   "model": 416
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 17,
+   "counted": 1351,
+   "model": 624
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 17,
+   "counted": 1213,
+   "model": 795
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 17,
+   "counted": 1122,
+   "model": 608
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 17,
+   "counted": 675,
+   "model": 92
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 17,
+   "counted": 1044,
+   "model": 1200
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 17,
+   "counted": 1311,
+   "model": 1255
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 17,
+   "counted": 979,
+   "model": 1255
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 17,
+   "counted": 8749,
+   "model": 4471
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 17,
+   "counted": 1644,
+   "model": 2117
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 17,
+   "counted": 1231,
+   "model": 970
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 17,
+   "counted": 5466,
+   "model": 3359
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 17,
+   "counted": 1611,
+   "model": 1907
+  },
+  {
+   "name": "Calle 44 - Carrera 59",
+   "hour": 17,
+   "counted": 7757,
+   "model": 1602
+  },
+  {
+   "name": "Av. Regional - Calle 48",
+   "hour": 17,
+   "counted": 350,
+   "model": 1602
+  },
+  {
+   "name": "Av. Regional - Calle 46",
+   "hour": 17,
+   "counted": 1886,
+   "model": 1602
+  },
+  {
+   "name": "Av. Regional - Calle 44",
+   "hour": 17,
+   "counted": 11812,
+   "model": 1602
+  },
+  {
+   "name": "Av. Regional - Calle 50",
+   "hour": 17,
+   "counted": 727,
+   "model": 8551
+  },
+  {
+   "name": "Av. Regional - Calle 49",
+   "hour": 17,
+   "counted": 816,
+   "model": 5505
+  },
+  {
+   "name": "Carrera 50 - Calle 35",
+   "hour": 17,
+   "counted": 1440,
+   "model": 2275
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 17,
+   "counted": 1085,
+   "model": 3639
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 17,
+   "counted": 2512,
+   "model": 6543
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 17,
+   "counted": 1564,
+   "model": 3669
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 17,
+   "counted": 2695,
+   "model": 4218
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 17,
+   "counted": 1847,
+   "model": 1197
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 17,
+   "counted": 1757,
+   "model": 1333
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 17,
+   "counted": 3494,
+   "model": 3450
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 17,
+   "counted": 2235,
+   "model": 558
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 17,
+   "counted": 876,
+   "model": 1279
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 17,
+   "counted": 1933,
+   "model": 6802
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 17,
+   "counted": 5760,
+   "model": 5932
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 17,
+   "counted": 2780,
+   "model": 3656
+  },
+  {
+   "name": "Calle 44 - Carrera 74",
+   "hour": 17,
+   "counted": 429,
+   "model": 4120
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 17,
+   "counted": 1678,
+   "model": 4685
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 17,
+   "counted": 1791,
+   "model": 1131
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 17,
+   "counted": 986,
+   "model": 1620
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 17,
+   "counted": 869,
+   "model": 1620
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 17,
+   "counted": 538,
+   "model": 1620
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 17,
+   "counted": 1813,
+   "model": 796
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 17,
+   "counted": 729,
+   "model": 920
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 17,
+   "counted": 3344,
+   "model": 1785
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 17,
+   "counted": 2210,
+   "model": 535
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 17,
+   "counted": 2523,
+   "model": 2644
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 17,
+   "counted": 1802,
+   "model": 2976
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 17,
+   "counted": 4031,
+   "model": 5156
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 17,
+   "counted": 3909,
+   "model": 1833
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 17,
+   "counted": 2651,
+   "model": 2135
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 17,
+   "counted": 3499,
+   "model": 2470
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 17,
+   "counted": 1292,
+   "model": 5652
+  },
+  {
+   "name": "Carrera 30 - Calle 38E",
+   "hour": 17,
+   "counted": 1726,
+   "model": 1034
+  },
+  {
+   "name": "Carrera 30 - Calle 45",
+   "hour": 17,
+   "counted": 1596,
+   "model": 2774
+  },
+  {
+   "name": "Carrera 29 - Calle 45",
+   "hour": 17,
+   "counted": 1800,
+   "model": 2070
+  },
+  {
+   "name": "Carrera 28 - Calle 49",
+   "hour": 17,
+   "counted": 1735,
+   "model": 2771
+  },
+  {
+   "name": "Carrera 28 - Calle 40",
+   "hour": 17,
+   "counted": 565,
+   "model": 832
+  },
+  {
+   "name": "Carrera 30 - Calle 51",
+   "hour": 17,
+   "counted": 1118,
+   "model": 1058
+  },
+  {
+   "name": "Carrera 28 - Calle 52",
+   "hour": 17,
+   "counted": 1713,
+   "model": 1272
+  },
+  {
+   "name": "Carrera 67 - Calle 80",
+   "hour": 17,
+   "counted": 2083,
+   "model": 2076
+  },
+  {
+   "name": "Carrera 72C - Calle 80",
+   "hour": 17,
+   "counted": 3479,
+   "model": 1094
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 17,
+   "counted": 7443,
+   "model": 5577
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 17,
+   "counted": 1894,
+   "model": 999
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 17,
+   "counted": 2528,
+   "model": 4463
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 17,
+   "counted": 3409,
+   "model": 2838
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 17,
+   "counted": 3974,
+   "model": 2753
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 17,
+   "counted": 3102,
+   "model": 4465
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 17,
+   "counted": 2692,
+   "model": 1699
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 17,
+   "counted": 7567,
+   "model": 8462
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 17,
+   "counted": 1592,
+   "model": 1132
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 17,
+   "counted": 5097,
+   "model": 2223
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 17,
+   "counted": 4851,
+   "model": 2809
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 17,
+   "counted": 5427,
+   "model": 4783
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 17,
+   "counted": 1624,
+   "model": 3184
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 17,
+   "counted": 4743,
+   "model": 2021
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 17,
+   "counted": 5559,
+   "model": 3759
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 17,
+   "counted": 1428,
+   "model": 2420
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 17,
+   "counted": 2085,
+   "model": 3922
+  },
+  {
+   "name": "Calle 63 - Carrera 128",
+   "hour": 17,
+   "counted": 1002,
+   "model": 1653
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 17,
+   "counted": 930,
+   "model": 848
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 17,
+   "counted": 1979,
+   "model": 1955
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 17,
+   "counted": 599,
+   "model": 446
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 17,
+   "counted": 1108,
+   "model": 0
+  },
+  {
+   "name": "Av. Bolivariana - Calle 32F",
+   "hour": 17,
+   "counted": 1720,
+   "model": 4034
+  },
+  {
+   "name": "Av. Bolivariana - Calle 33",
+   "hour": 17,
+   "counted": 4336,
+   "model": 7609
+  },
+  {
+   "name": "Calle 33 - Carrera 66B",
+   "hour": 17,
+   "counted": 6948,
+   "model": 876
+  },
+  {
+   "name": "Carrera 66A - Calle 34",
+   "hour": 17,
+   "counted": 509,
+   "model": 3882
+  },
+  {
+   "name": "Carrera 66B - Calle 32F",
+   "hour": 17,
+   "counted": 1173,
+   "model": 1715
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 17,
+   "counted": 2992,
+   "model": 1548
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 17,
+   "counted": 1463,
+   "model": 1706
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 17,
+   "counted": 2477,
+   "model": 4109
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 17,
+   "counted": 1113,
+   "model": 2683
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43C",
+   "hour": 18,
+   "counted": 660,
+   "model": 1745
+  },
+  {
+   "name": "Calle  1 Sur - Carrera 43D",
+   "hour": 18,
+   "counted": 1571,
+   "model": 1566
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43AA",
+   "hour": 18,
+   "counted": 1314,
+   "model": 694
+  },
+  {
+   "name": "Calle  4 Sur - Carrera 43C",
+   "hour": 18,
+   "counted": 1309,
+   "model": 1764
+  },
+  {
+   "name": "Carrera 43A - Calle 1 Sur",
+   "hour": 18,
+   "counted": 3702,
+   "model": 3616
+  },
+  {
+   "name": "Carrera 43C - Calle 1A Sur",
+   "hour": 18,
+   "counted": 1227,
+   "model": 377
+  },
+  {
+   "name": "Calle 34 - Carrera 45",
+   "hour": 18,
+   "counted": 851,
+   "model": 563
+  },
+  {
+   "name": "Calle 31 - Carrera 45",
+   "hour": 18,
+   "counted": 958,
+   "model": 667
+  },
+  {
+   "name": "Calle 30 - Carrera 45",
+   "hour": 18,
+   "counted": 922,
+   "model": 450
+  },
+  {
+   "name": "Calle 31 - Carrera 44",
+   "hour": 18,
+   "counted": 539,
+   "model": 99
+  },
+  {
+   "name": "Calle 95 - Carrera 73",
+   "hour": 18,
+   "counted": 1195,
+   "model": 988
+  },
+  {
+   "name": "Calle 94 - Carrera 73",
+   "hour": 18,
+   "counted": 1321,
+   "model": 1102
+  },
+  {
+   "name": "Calle 95 - Carrera 68",
+   "hour": 18,
+   "counted": 1097,
+   "model": 1102
+  },
+  {
+   "name": "Carrera 65 - Calle 71",
+   "hour": 18,
+   "counted": 7228,
+   "model": 4068
+  },
+  {
+   "name": "Calle 80 - Carrera 88",
+   "hour": 18,
+   "counted": 1801,
+   "model": 1898
+  },
+  {
+   "name": "Carrera 74 - Calle 113",
+   "hour": 18,
+   "counted": 1075,
+   "model": 788
+  },
+  {
+   "name": "Calle 50 - Carrera 56B",
+   "hour": 18,
+   "counted": 5483,
+   "model": 3129
+  },
+  {
+   "name": "Calle 86B - Carrera 36",
+   "hour": 18,
+   "counted": 1807,
+   "model": 1842
+  },
+  {
+   "name": "Calle 44 - Carrera 59",
+   "hour": 18,
+   "counted": 6983,
+   "model": 1485
+  },
+  {
+   "name": "Av. Regional - Calle 48",
+   "hour": 18,
+   "counted": 349,
+   "model": 1485
+  },
+  {
+   "name": "Av. Regional - Calle 46",
+   "hour": 18,
+   "counted": 1473,
+   "model": 1485
+  },
+  {
+   "name": "Av. Regional - Calle 44",
+   "hour": 18,
+   "counted": 10707,
+   "model": 1485
+  },
+  {
+   "name": "Av. Regional - Calle 50",
+   "hour": 18,
+   "counted": 532,
+   "model": 8254
+  },
+  {
+   "name": "Av. Regional - Calle 49",
+   "hour": 18,
+   "counted": 836,
+   "model": 5443
+  },
+  {
+   "name": "Carrera 50 - Calle 35",
+   "hour": 18,
+   "counted": 1098,
+   "model": 1896
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 18,
+   "counted": 747,
+   "model": 3178
+  },
+  {
+   "name": "Calle 33 - Carrera 80",
+   "hour": 18,
+   "counted": 2110,
+   "model": 6071
+  },
+  {
+   "name": "Calle 33 - Carrera 78",
+   "hour": 18,
+   "counted": 1283,
+   "model": 3552
+  },
+  {
+   "name": "Calle 33 - Carrera 76",
+   "hour": 18,
+   "counted": 2341,
+   "model": 3847
+  },
+  {
+   "name": "Carrera 73 - Circular 4",
+   "hour": 18,
+   "counted": 1587,
+   "model": 1042
+  },
+  {
+   "name": "Carrera 70 - Circular 1",
+   "hour": 18,
+   "counted": 1370,
+   "model": 1137
+  },
+  {
+   "name": "Circular 74B - Transversal 39B",
+   "hour": 18,
+   "counted": 3408,
+   "model": 3097
+  },
+  {
+   "name": "Calle 33 - Carrera 79",
+   "hour": 18,
+   "counted": 2099,
+   "model": 476
+  },
+  {
+   "name": "Carrera 80 - Calle 35",
+   "hour": 18,
+   "counted": 714,
+   "model": 1085
+  },
+  {
+   "name": "Calle 35 - entre Cr 80B y Av. 80",
+   "hour": 18,
+   "counted": 1794,
+   "model": 6249
+  },
+  {
+   "name": "Calle 44 - Transversal 39B",
+   "hour": 18,
+   "counted": 5449,
+   "model": 5479
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 18,
+   "counted": 2620,
+   "model": 3405
+  },
+  {
+   "name": "Calle 44 - Carrera 73",
+   "hour": 18,
+   "counted": 1479,
+   "model": 4450
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 18,
+   "counted": 1674,
+   "model": 994
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 18,
+   "counted": 895,
+   "model": 1525
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 18,
+   "counted": 899,
+   "model": 1525
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 18,
+   "counted": 463,
+   "model": 1525
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 18,
+   "counted": 1622,
+   "model": 698
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 18,
+   "counted": 784,
+   "model": 829
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 18,
+   "counted": 3090,
+   "model": 1678
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 18,
+   "counted": 1504,
+   "model": 433
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 18,
+   "counted": 2746,
+   "model": 2239
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 18,
+   "counted": 1673,
+   "model": 2861
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 18,
+   "counted": 5337,
+   "model": 4733
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 18,
+   "counted": 3700,
+   "model": 1744
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 18,
+   "counted": 2710,
+   "model": 1939
+  },
+  {
+   "name": "Carrera 56 - Calle 50",
+   "hour": 18,
+   "counted": 3215,
+   "model": 2207
+  },
+  {
+   "name": "Carrera 56C - Calle 54",
+   "hour": 18,
+   "counted": 1368,
+   "model": 5095
+  },
+  {
+   "name": "Carrera 30 - Calle 38E",
+   "hour": 18,
+   "counted": 1684,
+   "model": 901
+  },
+  {
+   "name": "Carrera 30 - Calle 45",
+   "hour": 18,
+   "counted": 1531,
+   "model": 2528
+  },
+  {
+   "name": "Carrera 29 - Calle 45",
+   "hour": 18,
+   "counted": 1701,
+   "model": 1889
+  },
+  {
+   "name": "Carrera 28 - Calle 49",
+   "hour": 18,
+   "counted": 1768,
+   "model": 2595
+  },
+  {
+   "name": "Carrera 28 - Calle 40",
+   "hour": 18,
+   "counted": 594,
+   "model": 683
+  },
+  {
+   "name": "Carrera 30 - Calle 51",
+   "hour": 18,
+   "counted": 1174,
+   "model": 996
+  },
+  {
+   "name": "Carrera 28 - Calle 52",
+   "hour": 18,
+   "counted": 1868,
+   "model": 1267
+  },
+  {
+   "name": "Carrera 67 - Calle 80",
+   "hour": 18,
+   "counted": 2181,
+   "model": 1909
+  },
+  {
+   "name": "Carrera 72C - Calle 80",
+   "hour": 18,
+   "counted": 3652,
+   "model": 988
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 18,
+   "counted": 6038,
+   "model": 4733
+  },
+  {
+   "name": "Carrera 30 - Calle 40A",
+   "hour": 18,
+   "counted": 1872,
+   "model": 833
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 18,
+   "counted": 1929,
+   "model": 4163
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 18,
+   "counted": 3374,
+   "model": 2559
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 18,
+   "counted": 3754,
+   "model": 2495
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 18,
+   "counted": 2588,
+   "model": 4078
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 18,
+   "counted": 2572,
+   "model": 1512
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 18,
+   "counted": 6805,
+   "model": 7867
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 18,
+   "counted": 1668,
+   "model": 1099
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 18,
+   "counted": 4461,
+   "model": 2013
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 18,
+   "counted": 3782,
+   "model": 2328
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 18,
+   "counted": 5135,
+   "model": 4281
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 18,
+   "counted": 1624,
+   "model": 3066
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 18,
+   "counted": 4209,
+   "model": 1849
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 18,
+   "counted": 4608,
+   "model": 3192
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 18,
+   "counted": 1474,
+   "model": 2183
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 18,
+   "counted": 2020,
+   "model": 3565
+  },
+  {
+   "name": "Calle 63 - Carrera 128",
+   "hour": 18,
+   "counted": 1022,
+   "model": 1665
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 18,
+   "counted": 699,
+   "model": 684
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 18,
+   "counted": 1837,
+   "model": 1736
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 18,
+   "counted": 489,
+   "model": 355
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 18,
+   "counted": 893,
+   "model": 0
+  },
+  {
+   "name": "Av. Bolivariana - Calle 32F",
+   "hour": 18,
+   "counted": 1526,
+   "model": 3537
+  },
+  {
+   "name": "Av. Bolivariana - Calle 33",
+   "hour": 18,
+   "counted": 3882,
+   "model": 6802
+  },
+  {
+   "name": "Calle 33 - Carrera 66B",
+   "hour": 18,
+   "counted": 6212,
+   "model": 853
+  },
+  {
+   "name": "Carrera 66A - Calle 34",
+   "hour": 18,
+   "counted": 552,
+   "model": 3592
+  },
+  {
+   "name": "Carrera 66B - Calle 32F",
+   "hour": 18,
+   "counted": 1086,
+   "model": 1525
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 18,
+   "counted": 2720,
+   "model": 1384
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 18,
+   "counted": 1569,
+   "model": 1410
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 18,
+   "counted": 2286,
+   "model": 3749
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 18,
+   "counted": 806,
+   "model": 2326
+  },
+  {
+   "name": "Calle 24 - Carrera 48",
+   "hour": 19,
+   "counted": 835,
+   "model": 2737
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 19,
+   "counted": 3741,
+   "model": 3244
+  },
+  {
+   "name": "Calle 47D - Carrera 82",
+   "hour": 19,
+   "counted": 1283,
+   "model": 931
+  },
+  {
+   "name": "Carrera 83 - Calle 48BB",
+   "hour": 19,
+   "counted": 801,
+   "model": 1483
+  },
+  {
+   "name": "Calle 48A - Carrera 84",
+   "hour": 19,
+   "counted": 851,
+   "model": 1483
+  },
+  {
+   "name": "Calle 47F - Carrera 84",
+   "hour": 19,
+   "counted": 419,
+   "model": 1483
+  },
+  {
+   "name": "Carrera 82 - Calle 48A",
+   "hour": 19,
+   "counted": 1573,
+   "model": 670
+  },
+  {
+   "name": "Calle 47DD - Calle 48 Y Carrera 82",
+   "hour": 19,
+   "counted": 804,
+   "model": 802
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 19,
+   "counted": 2541,
+   "model": 1587
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 19,
+   "counted": 1152,
+   "model": 345
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 19,
+   "counted": 2394,
+   "model": 1796
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 19,
+   "counted": 1576,
+   "model": 2845
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 19,
+   "counted": 5253,
+   "model": 4357
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 19,
+   "counted": 3399,
+   "model": 1637
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 19,
+   "counted": 2504,
+   "model": 1765
+  },
+  {
+   "name": "Carrera 52 - Calle 2 Sur",
+   "hour": 19,
+   "counted": 5278,
+   "model": 3842
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 19,
+   "counted": 2083,
+   "model": 3853
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 19,
+   "counted": 3143,
+   "model": 2307
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 19,
+   "counted": 3558,
+   "model": 2342
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 19,
+   "counted": 2653,
+   "model": 3840
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 19,
+   "counted": 2643,
+   "model": 1390
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 19,
+   "counted": 6539,
+   "model": 7395
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 19,
+   "counted": 1497,
+   "model": 993
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 19,
+   "counted": 3945,
+   "model": 1703
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 19,
+   "counted": 3306,
+   "model": 1816
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 19,
+   "counted": 4721,
+   "model": 4007
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 19,
+   "counted": 1582,
+   "model": 3053
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 19,
+   "counted": 4079,
+   "model": 1736
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 19,
+   "counted": 4256,
+   "model": 2711
+  },
+  {
+   "name": "Calle 35 - Carrera 85",
+   "hour": 19,
+   "counted": 1287,
+   "model": 1912
+  },
+  {
+   "name": "Av. Regional - Calle 89",
+   "hour": 19,
+   "counted": 1717,
+   "model": 3099
+  },
+  {
+   "name": "Carrera 46 - Calle 36",
+   "hour": 19,
+   "counted": 445,
+   "model": 647
+  },
+  {
+   "name": "Carrera 75 - Calle 65",
+   "hour": 19,
+   "counted": 1631,
+   "model": 1585
+  },
+  {
+   "name": "Carrera 66 - Calle 20",
+   "hour": 19,
+   "counted": 425,
+   "model": 313
+  },
+  {
+   "name": "Carrera 65G - Calle 16A",
+   "hour": 19,
+   "counted": 789,
+   "model": 0
+  },
+  {
+   "name": "Av. Bolivariana - Calle 32F",
+   "hour": 19,
+   "counted": 1522,
+   "model": 2932
+  },
+  {
+   "name": "Av. Bolivariana - Calle 33",
+   "hour": 19,
+   "counted": 3911,
+   "model": 6187
+  },
+  {
+   "name": "Calle 33 - Carrera 66B",
+   "hour": 19,
+   "counted": 6098,
+   "model": 697
+  },
+  {
+   "name": "Carrera 66A - Calle 34",
+   "hour": 19,
+   "counted": 584,
+   "model": 3261
+  },
+  {
+   "name": "Carrera 66B - Calle 32F",
+   "hour": 19,
+   "counted": 1086,
+   "model": 1246
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 19,
+   "counted": 2523,
+   "model": 1263
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 19,
+   "counted": 1453,
+   "model": 1271
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 19,
+   "counted": 1576,
+   "model": 3233
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 19,
+   "counted": 837,
+   "model": 2014
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 20,
+   "counted": 2872,
+   "model": 2793
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 20,
+   "counted": 2251,
+   "model": 1406
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 20,
+   "counted": 624,
+   "model": 206
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 20,
+   "counted": 1961,
+   "model": 1207
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 20,
+   "counted": 1355,
+   "model": 2404
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 20,
+   "counted": 4685,
+   "model": 3654
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 20,
+   "counted": 2850,
+   "model": 1408
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 20,
+   "counted": 1983,
+   "model": 1483
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 20,
+   "counted": 1730,
+   "model": 3263
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 20,
+   "counted": 2639,
+   "model": 1926
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 20,
+   "counted": 2750,
+   "model": 1940
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 20,
+   "counted": 2021,
+   "model": 3166
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 20,
+   "counted": 2405,
+   "model": 1123
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 20,
+   "counted": 5086,
+   "model": 6322
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 20,
+   "counted": 1287,
+   "model": 838
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 20,
+   "counted": 2767,
+   "model": 1370
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 20,
+   "counted": 2563,
+   "model": 1143
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 20,
+   "counted": 4817,
+   "model": 3374
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 20,
+   "counted": 1260,
+   "model": 2583
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 20,
+   "counted": 3725,
+   "model": 1480
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 20,
+   "counted": 3635,
+   "model": 1905
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 20,
+   "counted": 2110,
+   "model": 1051
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 20,
+   "counted": 1053,
+   "model": 1034
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 20,
+   "counted": 1405,
+   "model": 2546
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 20,
+   "counted": 964,
+   "model": 1541
+  },
+  {
+   "name": "Calle 44 - Carrera 78",
+   "hour": 21,
+   "counted": 1993,
+   "model": 2451
+  },
+  {
+   "name": "Calle 57 - Carrera 45",
+   "hour": 21,
+   "counted": 1701,
+   "model": 1242
+  },
+  {
+   "name": "Carrera 45 - Transversal 6",
+   "hour": 21,
+   "counted": 490,
+   "model": 156
+  },
+  {
+   "name": "Carrera 51 - Calle 64",
+   "hour": 21,
+   "counted": 1756,
+   "model": 945
+  },
+  {
+   "name": "Carrera 52 - Calle 123",
+   "hour": 21,
+   "counted": 1112,
+   "model": 2060
+  },
+  {
+   "name": "Carrera 69 - Calle 73",
+   "hour": 21,
+   "counted": 3408,
+   "model": 3119
+  },
+  {
+   "name": "Carrera 80 - Calle 20A",
+   "hour": 21,
+   "counted": 2162,
+   "model": 1232
+  },
+  {
+   "name": "Calle 44 - Carrera 94",
+   "hour": 21,
+   "counted": 1574,
+   "model": 1315
+  },
+  {
+   "name": "Carrera 76 - Calle 29",
+   "hour": 21,
+   "counted": 1121,
+   "model": 2763
+  },
+  {
+   "name": "Carrera 43A - Calle 3 Sur",
+   "hour": 21,
+   "counted": 2349,
+   "model": 1631
+  },
+  {
+   "name": "Carrera 70 - Calle 53",
+   "hour": 21,
+   "counted": 2138,
+   "model": 1654
+  },
+  {
+   "name": "Carrera 70 - Calle 51",
+   "hour": 21,
+   "counted": 1641,
+   "model": 2646
+  },
+  {
+   "name": "Calle 6 Sur - Carrera 51",
+   "hour": 21,
+   "counted": 2197,
+   "model": 937
+  },
+  {
+   "name": "Carrera 65 - Calle 50",
+   "hour": 21,
+   "counted": 4025,
+   "model": 5527
+  },
+  {
+   "name": "Carrera 88 - Calle 77A",
+   "hour": 21,
+   "counted": 1109,
+   "model": 684
+  },
+  {
+   "name": "Carrera 43A - Calle 19",
+   "hour": 21,
+   "counted": 2300,
+   "model": 1182
+  },
+  {
+   "name": "Carrera 65 - Calle 14",
+   "hour": 21,
+   "counted": 2219,
+   "model": 793
+  },
+  {
+   "name": "Av. 80 - Calle 50",
+   "hour": 21,
+   "counted": 4772,
+   "model": 2935
+  },
+  {
+   "name": "Calle 50 - Carrera 37",
+   "hour": 21,
+   "counted": 1071,
+   "model": 2239
+  },
+  {
+   "name": "Av. 80 - Calle 55",
+   "hour": 21,
+   "counted": 3408,
+   "model": 1332
+  },
+  {
+   "name": "Carrera 65 - Calle 10",
+   "hour": 21,
+   "counted": 3543,
+   "model": 1455
+  },
+  {
+   "name": "Carrera 84 - Calle 33",
+   "hour": 21,
+   "counted": 1583,
+   "model": 897
+  },
+  {
+   "name": "Calle 104 - carrera 70",
+   "hour": 21,
+   "counted": 933,
+   "model": 834
+  },
+  {
+   "name": "Calle 104 - Carrera 65",
+   "hour": 21,
+   "counted": 1738,
+   "model": 2139
+  },
+  {
+   "name": "Calle 104 - Carrera 67",
+   "hour": 21,
+   "counted": 698,
+   "model": 1195
+  }
+ ]
+}

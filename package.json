@@ -1,0 +1,35 @@
+{
+  "name": "streets-simulator",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test tests/*.test.ts",
+    "data:fetch": "node scripts/fetch-city.ts medellin",
+    "data:build": "node scripts/build-city.ts medellin",
+    "data:calibrate": "node scripts/calibrate.ts medellin",
+    "data:counts": "node scripts/counts.ts medellin",
+    "data:relief": "node scripts/build-relief.ts medellin",
+    "data:experiments": "node scripts/experiments.ts medellin"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^6.0.1",
+    "astro": "^7.5.3",
+    "maplibre-gl": "^6.23.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.12",
+    "geotiff": "^3.0.5",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3"
+  }
+}
