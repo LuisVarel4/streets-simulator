@@ -6,18 +6,22 @@ Covers the ten municipalities of the Valle de Aburrá. English at `/`, Spanish a
 
 ## Run it
 
-Needs Node 22.18 or newer.
+Needs Node 22.23.4 or newer.
 
 ```sh
 npm install
-npm run dev        # http://localhost:4321
+npm run dev        # http://localhost:4330
 ```
 
 | Command | What it does |
 |---|---|
-| `npm run build` | Builds the static site into `dist/`. Any static host can serve it. |
+| `npm run build` | Builds the static site into `dist/`. |
 | `npm run check` | Type checks |
 | `npm test` | Runs the traffic model against known answers (about 20 seconds) |
+
+## Publish it
+
+Cloudflare Pages builds and publishes every push to `main`. [docs/deploy.md](docs/deploy.md) has the setup steps.
 
 ## How it is put together
 

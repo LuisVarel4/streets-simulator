@@ -1,0 +1,19 @@
+---
+// Cloudflare Pages serves this for unknown addresses. Without it, every wrong URL would show the home page.
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page not found" description="This page does not exist." lang="en" altPath="/es/">
+  <meta slot="head" name="robots" content="noindex" />
+  <main>
+    <h1>This street does not exist</h1>
+    <p>Check the address, or go back to the map.</p>
+    <a class="cta" href="/simulator/">Open the simulator</a>
+    <p class="es" lang="es">Esta calle no existe. <a href="/es/simulator/">Abrir el simulador en español</a></p>
+  </main>
+</Base>
+<style>
+  main { min-height: 100svh; display: grid; align-content: center; justify-items: start; gap: 18px; padding: 24px max(6vw, 18px); }
+  h1 { font-size: clamp(34px, 5vw, 60px); line-height: 1.05; font-weight: 850; letter-spacing: -.025em; text-wrap: balance; }
+  .cta { background: var(--crimson); color: #fff; font-weight: 750; font-size: 19px; padding: 15px 26px 11px; border-radius: 10px; text-decoration: none; }
+  .cta:hover { background: var(--crimson-deep); }
+</style>
