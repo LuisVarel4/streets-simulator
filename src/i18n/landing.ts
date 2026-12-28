@@ -1,7 +1,7 @@
 import type { Lang } from './ui.ts';
 
 const en = {
-  title: 'Change Medellín’s streets and watch the traffic', description: 'Widen a street, draw a new one or open a metro line and see what Medellín’s traffic does. Free, in your browser, built on real city data.',
+  title: 'Change Medellín’s streets and watch the traffic', description: 'Widen a street, open a metro line or suspend pico y placa and see how Medellín’s traffic responds. Real city data, free, in your browser.',
   h1: 'Change a street in Medellín. Watch the traffic answer.',
   lead: 'Add a lane to Avenida 80, open a new metro line, suspend pico y placa. A traffic model reroutes everyone and shows what you gained, or lost.',
   open: 'Open the simulator', how: 'How it works', other: 'Español',
@@ -38,7 +38,7 @@ const en = {
 };
 export type Landing = typeof en;
 const es: Landing = {
-  title: 'Cambia las calles de Medellín y mira el tráfico', description: 'Amplía una calle, traza una nueva o abre una línea de metro y mira qué pasa con el tráfico de Medellín. Gratis, en tu navegador y con datos reales.',
+  title: 'Cambia las calles de Medellín y mira el tráfico', description: 'Amplía una calle, abre una línea de metro o suspende el pico y placa y mira cómo responde el tráfico de Medellín. Datos reales, gratis y en tu navegador.',
   h1: 'Cambia una calle de Medellín. Mira cómo responde el tráfico.',
   lead: 'Agrégale un carril a la 80, abre una línea de metro, suspende el pico y placa. Un modelo de tráfico reacomoda a todo el mundo y te muestra qué ganaste o qué perdiste.',
   open: 'Abrir el simulador', how: 'Cómo funciona', other: 'English',

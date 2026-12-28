@@ -1,14 +1,17 @@
 ---
 import '@fontsource-variable/overpass';
 import '../styles/global.css';
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
 import type { Lang } from '../i18n/ui.ts';
 import { LINKS, other } from '../site.ts';
 /** paths: this page's address in each language. Leave it out for pages that search engines should skip. */
 interface Props { title: string; description: string; lang: Lang; paths?: Record<Lang, string>; app?: boolean }
 const { title, description, lang, paths, app } = Astro.props;
-const abs = (p: string) => new URL(p, Astro.site).href, LOCALE = { es: 'es_CO', en: 'en_US' }, image = abs(`/og/${lang}.jpg`);
+const abs = (p: string) => new URL(p, Astro.site).href, LOCALE = { es: 'es_CO', en: 'en_US' }, // the address changes with the picture, or chat apps keep showing the old one
+  image = abs(`/og/${lang}.jpg?v=${createHash('sha1').update(fs.readFileSync(`public/og/${lang}.jpg`)).digest('hex').slice(0, 8)}`);
 const NAME = { es: 'Simulador de calles de Medellín', en: 'Medellín streets simulator' }[lang];
-const ALT = { es: 'Las calles del Valle de Aburrá vistas desde arriba, coloreadas por el tráfico de las 7 de la mañana', en: 'The streets of the Aburrá Valley from above, coloured by 7 a.m. traffic' }[lang];
+const ALT = { es: 'Un carro azul con placa ABC 125 junto al mapa de las calles de Medellín, coloreadas por el tráfico de las 7 de la mañana', en: 'A blue car with the plate ABC 125 beside a map of Medellín’s streets, coloured by 7 a.m. traffic' }[lang];
 ---
 <!doctype html>
 <html lang={lang}>

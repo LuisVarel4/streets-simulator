@@ -19,7 +19,7 @@ if (!chrome) throw new Error('Chrome not found. Set CHROME to its path.');
 
 const net = readPack(`${dir}/network.dat`) as any, local = readPack(`${dir}/local.dat`) as any, r = baselineResult(net, readPack(`${dir}/baseline.dat`) as any, 7, city.center);
 const [cx, cy] = city.center, k = Math.cos((cy * Math.PI) / 180), a = (58 * Math.PI) / 180, c = Math.cos(a), s = Math.sin(a), span = 4700;
-const at = (lon: number, lat: number) => { const x = (lon - cx) * k, y = lat - cy; return [630 + (x * c + y * s) * span, 452 - (y * c - x * s) * span]; };
+const at = (lon: number, lat: number) => { const x = (lon - cx) * k, y = lat - cy; return [500 + (x * c + y * s) * span, 440 - (y * c - x * s) * span]; };
 const trace = (pts: Float64Array, start: Uint32Array, l: number) => { let d = '', seen = false; for (let i = start[l]; i < start[l + 1]; i++) { const [x, y] = at(pts[2 * i], pts[2 * i + 1]); if (x > -20 && x < W + 20 && y > -20 && y < H + 20) seen = true; d += `${i === start[l] ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`; } return seen ? d : ''; };
 const main = decodeShapes(net.shape, net.shapeStart), side = decodeShapes(local.shape, local.shapeStart);
 let quiet = ''; for (let l = 0; l + 1 < local.shapeStart.length; l++) quiet += trace(side, local.shapeStart, l);
@@ -29,16 +29,18 @@ for (let l = 0; l < net.meta.links; l++) { const v = Math.max(r.ratio[2 * l], r.
 const map = `<svg width="${W}" height="${H}" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${quiet}" stroke="#CBDBEA" stroke-width=".9"/>${[...groups].sort().map(([key, d]) => { const [i, w] = key.split('|'); return `<path d="${d}" stroke="${RAMP[+i][1]}" stroke-width="${w}"/>`; }).join('')}</svg>`;
 
 const font = fs.readFileSync('node_modules/@fontsource-variable/overpass/files/overpass-latin-wght-normal.woff2').toString('base64'), logo = fs.readFileSync('public/favicon.svg', 'utf8');
+const car = fs.readFileSync('src/components/landing/Plates.astro', 'utf8').match(/<svg class="car"[\s\S]*?<\/svg>/)![0];
 const TEXT = { es: ['Cambia las calles.<br>Mira el tráfico.', 'Simulador de calles de Medellín'], en: ['Change the streets.<br>Watch the traffic.', 'Medellín streets simulator'] };
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'og-'));
 fs.mkdirSync('public/og', { recursive: true });
 for (const [lang, [title, name]] of Object.entries(TEXT)) {
   const html = `<!doctype html><meta charset="utf-8"><style>@font-face{font-family:O;src:url(data:font/woff2;base64,${font});font-weight:100 900}
-*{margin:0}body{width:${W}px;height:${H}px;overflow:hidden;background:#FFFFFF;color:#12263A;font-family:O;position:relative}svg{display:block}
-.fade{position:absolute;inset:0;background:linear-gradient(180deg,#FFFFFF 34%,#FFFFFFd9 44%,#FFFFFF00 58%)}
-h1{position:absolute;left:60px;top:58px;font-size:104px;line-height:1.0;font-weight:850;letter-spacing:-.03em;white-space:nowrap}
-p{position:absolute;right:44px;bottom:38px;display:flex;align-items:center;gap:18px;background:#38618C;color:#fff;border-radius:16px;padding:14px 26px 14px 16px;font-size:33px;font-weight:700}p b{font-weight:700;padding-top:7px}p svg{width:52px;height:52px}</style>
-${map}<div class="fade"></div><h1>${title}</h1><p>${logo}<b>${name}</b></p>`;
+*{margin:0}body{width:${W}px;height:${H}px;overflow:hidden;background:#FFE74C;color:#12263A;font-family:O;position:relative}svg{display:block}
+.map{position:absolute;left:36px;top:262px;width:1128px;height:332px;border-radius:120px 24px;overflow:hidden;background:#fff}.map svg{position:absolute;left:-36px;top:-262px}
+.spot{position:absolute;right:46px;top:98px;width:430px;height:430px;border-radius:47% 53% 44% 56%/54% 46% 54% 46%;background:#fff}.car{position:absolute;right:18px;top:176px;width:480px;height:auto}.car text{font-family:O;font-weight:800;fill:#17171f}
+h1{position:absolute;left:60px;top:44px;font-size:98px;line-height:1.0;font-weight:850;letter-spacing:-.03em;white-space:nowrap}
+p{position:absolute;left:64px;bottom:58px;display:flex;align-items:center;gap:18px;background:#38618C;color:#fff;border-radius:30px 10px;padding:12px 24px 12px 14px;font-size:30px;font-weight:700}p b{font-weight:700;padding-top:7px}p svg{width:52px;height:52px}</style>
+<div class="map">${map}</div><div class="spot"></div>${car}<h1>${title}</h1><p>${logo}<b>${name}</b></p>`;
   const page = path.join(tmp, `${lang}.html`), png = path.join(tmp, `${lang}.png`);
   fs.writeFileSync(page, html);
   execFileSync(chrome, ['--headless=new', '--hide-scrollbars', '--force-device-scale-factor=2', `--user-data-dir=${path.join(tmp, 'profile')}`, `--window-size=${W},${H}`, '--virtual-time-budget=3000', `--screenshot=${png}`, pathToFileURL(page).href], { stdio: 'ignore', timeout: 40000 });

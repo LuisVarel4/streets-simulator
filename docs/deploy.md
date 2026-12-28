@@ -38,7 +38,8 @@ None are required. The site is static: no server, no database, no API keys.
 
 - `public/_headers`: long caching for files whose names change with their content
 - `public/_redirects`: sends the old `/es/` addresses to the root, now that Spanish is the default
-- `public/og/`: the pictures shown when a link is shared
+- `public/og/`: the pictures shown when a link is shared. Redraw them with `npm run og`; their address changes with the picture
+- `src/pages/sitemap.xml.ts` and `robots.txt.ts`: tell search engines which pages exist
 - `src/pages/404.astro`: without it, Pages answers every wrong address with the home page
 
 ## Try the production version locally
