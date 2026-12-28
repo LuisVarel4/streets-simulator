@@ -1,6 +1,7 @@
 :root {
   --cream: #FFF8E8; --surface: #FFFFFF; --sand: #E8DFCC; --ink: #272838; --muted: #5D6478;
-  --crimson: #D52941; --crimson-deep: #B01E33; --navy: #2B4570; --slate: #7180AC; --sage: #2D8A68; --sage-text: #1F6B50; --ochre: #D9822B; --plate: #F6C90E;
+  --accent: #0F6E7C; --accent-deep: #0A5461; --worse: #D9822B; --worse-text: #96500F;
+  /* traffic data only, never decoration */ --crimson-deep: #B01E33; --navy: #2B4570; --slate: #7180AC; --sage: #2D8A68; --sage-text: #1F6B50; --ochre: #D9822B; --plate: #F6C90E;
   color-scheme: light;
 }
 * { box-sizing: border-box; min-width: 0; }

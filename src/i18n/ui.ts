@@ -87,7 +87,7 @@ const es: Strings = {
   kind: 'Tipo', lanes: 'Carriles por sentido', street: 'Calle', avenue: 'Avenida', expressway: 'Autopista',
   metro: 'Metro', tram: 'Tranvía', cable: 'Metrocable', brt: 'Carril de bus', station: 'Estación', stations: 'estaciones', customStreet: 'Calle nueva', customLine: '{kind} nuevo',
   legendStreets: 'Qué tan llena está la calle', legendFree: 'Vacía', legendFull: 'Desbordada', dot: 'Cada marca son {n} vehículos', dot1: 'Cada marca es un vehículo',
-  legendCar: 'Carro', legendMoto: 'Moto', legendOther: 'Taxi, bus o camión', pause: 'Pausar el tráfico', play: 'Reanudar el tráfico', legend: 'Convenciones',
+  legendCar: 'Carro', legendMoto: 'Moto', legendOther: 'Taxi, bus o camión', pause: 'Pausar el tráfico', play: 'Reanudar el tráfico', legend: 'Detalle',
   presets: { morning: 'Pico de la mañana', midday: 'Mediodía', evening: 'Pico de la tarde', night: 'Noche' },
   estimate: 'Es un modelo, no un pronóstico. Confía más en la diferencia entre escenarios que en una esquina puntual.',
   timeline: 'Vehículos en la calle por hora', close: 'Cerrar', zoomIn: 'Acercar', zoomOut: 'Alejar',

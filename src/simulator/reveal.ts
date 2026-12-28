@@ -13,25 +13,24 @@ function counter(node: HTMLElement) {
 }
 
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const rows = new Map<Element, (f: number) => void>(), running = new Set<Element>();
-  const finish = () => { for (const [r, set] of rows) set(1), r.classList.remove('wait'); rows.clear(); };
+  type Row = { set(f: number): void; state: 'idle' | 'armed' | 'done' };
+  const rows = new Map<Element, Row>();
+  const reset = (el: Element, r: Row, armed: boolean) => { r.state = armed ? 'armed' : 'idle'; r.set(armed ? 0 : 1); el.classList.toggle('wait', armed); };
+  // a row only drops to zero when it is just outside the screen, so anywhere else the page always shows real figures
+  const near = new IntersectionObserver((entries) => {
+    for (const e of entries) { const r = rows.get(e.target)!; if (r.state !== 'done') reset(e.target, r, e.isIntersecting); }
+  }, { rootMargin: '200px 0px' });
   const seen = new IntersectionObserver((entries) => {
-    entries.filter((e) => e.isIntersecting && !running.has(e.target)).forEach(({ target }, i) => {
-      seen.unobserve(target); running.add(target);
-      const t0 = performance.now() + i * 80;
-      const step = (t: number) => {
-        const set = rows.get(target); if (!set) return;
-        const f = Math.max(0, Math.min(1, (t - t0) / MS));
-        if (f > 0) target.classList.remove('wait');
-        set(ease(f)); if (f < 1) requestAnimationFrame(step); else rows.delete(target);
-      };
-      requestAnimationFrame(step);
+    entries.filter((e) => e.isIntersecting && rows.get(e.target)!.state !== 'done').forEach(({ target }, i) => {
+      const r = rows.get(target)!, t0 = performance.now() + i * 80;
+      r.state = 'done'; seen.unobserve(target); near.unobserve(target);
+      const step = (t: number) => { const f = Math.max(0, Math.min(1, (t - t0) / MS)); if (f > 0) target.classList.remove('wait'); r.set(ease(f)); if (f < 1) requestAnimationFrame(step); };
+      target.classList.add('wait'); r.set(0); requestAnimationFrame(step);
     });
   }, { threshold: 0.35 });
   document.querySelectorAll<HTMLElement>('[data-rise] > *').forEach((row) => {
-    if (row.getBoundingClientRect().bottom < 0) return; // already scrolled past, as after a reload
     const set = [...row.querySelectorAll<HTMLElement>('[data-n]')].map(counter);
-    rows.set(row, (f) => set.forEach((s) => s(f))); row.classList.add('wait'); set.forEach((s) => s(0)); seen.observe(row);
+    rows.set(row, { set: (f) => set.forEach((s) => s(f)), state: 'idle' }); near.observe(row); seen.observe(row);
   });
-  addEventListener('beforeprint', finish);
+  addEventListener('beforeprint', () => { for (const [el, r] of rows) if (r.state === 'armed') reset(el, r, false); });
 }
