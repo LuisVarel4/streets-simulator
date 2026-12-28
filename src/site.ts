@@ -13,5 +13,5 @@ export const LINKS = {
   code: 'https://github.com/LuisVarel4/streets-simulator',
   email: 'luisvarela2002@gmail.com',
 };
-export const projectUrl = (l: Lang, slug = '') => `${WEB}/${l === 'es' ? 'es/' : ''}projects/${slug && `${slug}/`}`;
+export const projectUrl = (l: Lang) => `${WEB}/${l === 'es' ? 'es/' : ''}projects/`;
 export const mailto = (subject: string) => `mailto:${LINKS.email}?subject=${encodeURIComponent(subject)}`;

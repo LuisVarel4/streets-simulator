@@ -1,0 +1,8 @@
+/* shared by the sections of the landing page */
+:root { --side: max(5vw, 18px, (100vw - 1160px) / 2); --dim: #AEB9D1; }
+.sec { padding-block: clamp(64px, 8vw, 120px); position: relative; } .in { margin-inline: var(--side); }
+.sec h2, .exit h2 { font-size: clamp(33px, 4.6vw, 62px); line-height: 1.04; font-weight: 850; letter-spacing: -.022em; text-wrap: balance; max-width: 20ch; }
+h3 { font-size: 20px; font-weight: 750; margin: 28px 0 6px; } p { max-width: 68ch; } .lead { font-size: 19px; max-width: 60ch; margin-top: 14px; color: var(--muted); } .lead strong { color: var(--ink); } .note { font-size: 14.5px; color: var(--muted); margin-top: 18px; }
+.cta { display: inline-block; background: var(--accent); color: #fff; font-weight: 750; font-size: 19px; padding: 15px 26px 11px; border-radius: 10px; text-decoration: none; } .cta:hover { background: var(--accent-deep); }
+.night { background: #18223A; color: #E9EDF6; } .night .lead, .night .note { color: var(--dim); } .night :focus-visible { outline-color: #fff; } .night .cta { background: #fff; color: var(--ink); } .night .cta:hover { background: var(--plate); }
+.icon { flex: none; margin-top: -3px; }

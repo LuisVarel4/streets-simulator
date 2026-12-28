@@ -21,13 +21,13 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     for (const e of entries) { const r = rows.get(e.target)!; if (r.state !== 'done') reset(e.target, r, e.isIntersecting); }
   }, { rootMargin: '200px 0px' });
   const seen = new IntersectionObserver((entries) => {
-    entries.filter((e) => e.isIntersecting && rows.get(e.target)!.state !== 'done').forEach(({ target }, i) => {
+    entries.filter((e) => (e.intersectionRatio >= 0.35 || e.intersectionRect.height > 90) && rows.get(e.target)!.state !== 'done').forEach(({ target }, i) => {
       const r = rows.get(target)!, t0 = performance.now() + i * 80;
       r.state = 'done'; seen.unobserve(target); near.unobserve(target);
       const step = (t: number) => { const f = Math.max(0, Math.min(1, (t - t0) / MS)); if (f > 0) target.classList.remove('wait'); r.set(ease(f)); if (f < 1) requestAnimationFrame(step); };
       target.classList.add('wait'); r.set(0); requestAnimationFrame(step);
     });
-  }, { threshold: 0.35 });
+  }, { threshold: [0.1, 0.2, 0.35] });
   document.querySelectorAll<HTMLElement>('[data-rise] > *').forEach((row) => {
     const set = [...row.querySelectorAll<HTMLElement>('[data-n]')].map(counter);
     rows.set(row, { set: (f) => set.forEach((s) => s(f)), state: 'idle' }); near.observe(row); seen.observe(row);
