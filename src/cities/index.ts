@@ -10,6 +10,8 @@ export interface City {
   center: [number, number];
   zoom: number;
   bounds: [[number, number], [number, number]];
+  /** the box around the streets themselves, for "see the whole valley" */
+  extent: [[number, number], [number, number]];
   /** image corners: west, north, east, south */
   relief: [number, number, number, number];
   /** plate restriction */
@@ -27,6 +29,7 @@ export const cities: Record<string, City> = {
     center: [-75.5736, 6.2476],
     zoom: 12.1,
     bounds: [[-75.76, 5.97], [-75.15, 6.57]],
+    extent: [[-75.707, 6.04], [-75.265, 6.485]],
     relief: [-75.761719, 6.577303, -75.146484, 5.965754],
     plates: { from: 5, to: 20, days: [[5, 8], [1, 4], [0, 2], [3, 6], [7, 9]], carDigit: 'last', motoDigit: 'first' },
     presets: [{ id: 'morning', hour: 7 }, { id: 'midday', hour: 12 }, { id: 'evening', hour: 17 }, { id: 'night', hour: 22 }],

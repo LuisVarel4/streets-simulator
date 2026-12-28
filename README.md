@@ -2,7 +2,7 @@
 
 See Medellín's traffic from above, change the city, and watch what happens. Widen a street, draw a new one, add trains to a metro line or build a new cable, change how many vehicles are out, and suspend *pico y placa*. A traffic model runs in the browser and compares your city with today's.
 
-Covers the ten municipalities of the Valle de Aburrá. English at `/`, Spanish at `/es/`.
+Covers the ten municipalities of the Valle de Aburrá. Spanish at `/`, English at `/en/`.
 
 ## Run it
 
@@ -16,6 +16,7 @@ npm run dev        # http://localhost:4330
 | Command | What it does |
 |---|---|
 | `npm run build` | Builds the static site into `dist/`. |
+| `npm run og` | Redraws the pictures shown when a link is shared (needs Chrome installed) |
 | `npm run check` | Type checks |
 | `npm test` | Runs the traffic model against known answers (about 20 seconds) |
 
@@ -29,6 +30,7 @@ Cloudflare Pages builds and publishes every push to `main`. [docs/deploy.md](doc
 |---|---|
 | `src/sim/` | The traffic model. No DOM and no network access, so the browser, the tests and the data scripts share it. |
 | `src/simulator/` | The map, drawing tools, moving vehicles, undo and share links |
+| `src/site.ts` | Addresses, and the donate, contact, LinkedIn, project and email links |
 | `src/cities/` | The list of cities. Medellín is the only one so far. |
 | `src/components/`, `src/pages/`, `src/i18n/` | Pages and their text in both languages |
 | `scripts/` | Downloads the raw data, builds the city files and calibrates the model |

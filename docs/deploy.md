@@ -20,17 +20,25 @@ Cloudflare builds the site and publishes it every time `main` is pushed. Other b
 
 5. Choose **Save and Deploy**. The site appears at `https://<project-name>.pages.dev`.
 
-To use your own domain, open the project and go to **Custom domains**.
+To use your own domain, open the project and go to **Custom domains**. Then add `SITE_URL` (see below) and deploy again.
+
+Chat apps remember link previews. If one looks old after a change, refresh it with the [LinkedIn](https://www.linkedin.com/post-inspector/) or [Facebook](https://developers.facebook.com/tools/debug/) tool.
 
 ## Variables
 
-None are needed. The site is static: no server, no database, no API keys.
+None are required. The site is static: no server, no database, no API keys.
+
+| Variable | When to add it | Example |
+|---|---|---|
+| `SITE_URL` | Once the site has its own domain, so shared links and search engines use it. Without it, the `pages.dev` address is used. | `https://streets.example.com` |
 
 `.node-version` sets the Node version. If a build complains about Node anyway, add `NODE_VERSION` = `22.23.4` under **Settings > Variables and Secrets**.
 
 ## Files that matter here
 
 - `public/_headers`: long caching for files whose names change with their content
+- `public/_redirects`: sends the old `/es/` addresses to the root, now that Spanish is the default
+- `public/og/`: the pictures shown when a link is shared
 - `src/pages/404.astro`: without it, Pages answers every wrong address with the home page
 
 ## Try the production version locally

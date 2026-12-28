@@ -90,7 +90,8 @@ export class VehicleLayer implements CustomLayerInterface {
       for (const d of [2 * l, 2 * l + 1]) if (this.flow[d] > 0 && this.speed[d] > 0) { total += ((this.flow[d] * p.len) / 1000 / this.speed[d]) * this.perPce; this.pick.push(d); this.cum.push(total); }
     }
     // fewer marks at city scale, where they would bury the street colours
-    const room = this.max * Math.min(1, Math.max(0.28, 0.28 + (this.map.getZoom() - 12.2) * 0.3));
+    // fewer marks when the whole valley shows, or they would hide the streets' colours
+    const z = this.map.getZoom(), room = this.max * (z < 11.8 ? Math.max(0.07, 0.28 - (11.8 - z) * 0.17) : Math.min(1, Math.max(0.28, 0.28 + (z - 12.2) * 0.3)));
     const count = Math.min(Math.round(room), Math.round(total)), scale = Math.max(1, total / Math.max(1, count));
     if (Math.abs(scale - this.scale) > 0.01) (this.scale = scale), this.onScale(scale);
     this.marks.length = Math.min(this.marks.length, count);

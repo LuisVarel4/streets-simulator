@@ -1,7 +1,7 @@
 import type { Lang } from './ui.ts';
 
 const en = {
-  title: 'Streets simulator: Medellín', description: 'Widen a street, draw a new one or open a metro line in Medellín and see what the traffic does. Built on every mapped street, the 2025 travel survey and the city’s own counts.',
+  title: 'Change Medellín’s streets and watch the traffic', description: 'Widen a street, draw a new one or open a metro line and see what Medellín’s traffic does. Free, in your browser, built on real city data.',
   h1: 'Change a street in Medellín. Watch the traffic answer.',
   lead: 'Add a lane to Avenida 80, open a new metro line, suspend pico y placa. A traffic model reroutes everyone and shows what you gained, or lost.',
   open: 'Open the simulator', how: 'How it works', other: 'Español',
@@ -26,11 +26,17 @@ const en = {
   checkTitle: 'How close it gets', checkLead: 'The model against measurements it can be held to.', thMeasure: 'Measure', thModel: 'Model', thReal: 'Measured',
   checks: { rush: 'Rush-hour speed', free: 'Speed on empty streets', volume: 'Total traffic through {n} counted junctions at 7:00', corr: 'Match at individual junctions at 7:00' }, corrNote: 'weak, correlation {r}',
   limits: ['Good for comparing scenarios. Not for predicting one junction: volumes there are often off by half or more.', 'City counts are from 2017 to 2019; the travel survey is from 2025.', 'Not modelled: traffic lights one by one, crashes, rain, parking, weekends, or people moving house because a road opened.', 'Traffic from Rionegro and other towns outside the valley is only included as part of a general estimate.', 'Vehicle occupancy, how strongly people react to time, and how many restricted plates still drive are assumptions.'],
+  navProjects: 'More projects', contact: 'Contact', donate: 'Donate', newTab: 'opens in a new tab',
+  projectsTitle: 'More projects', projectsLead: 'Other things I have built, all of them working.', projectsAll: 'See them all on my website',
+  projects: [['sigap', 'SIGAP', 'Prepaid lunches with a QR ticket for a university cafeteria.'], ['pounce', 'Pounce', 'Measures your vertical jump from a phone video.'], ['hydrodrag', 'Hydrodrag', 'Shows the water resistance on a swimmer, body part by body part.'], ['qr-fast', 'QR fast', 'Styled QR codes for any page, test-scanned before you print.'], ['chrome-themes', 'Chrome themes', 'Swimmers and a campus at the foot of every new tab.']],
+  askTitle: 'What should it do next?', askLead: 'Ask for a feature or for your city, or write if you want to know more about how it was made.',
+  asks: [['A new feature', 'Streets simulator: a new feature'], ['Another city', 'Streets simulator: another city'], ['More information', 'Streets simulator: more information']], copy: 'Copy address', copied: 'Copied',
+  madeBy: 'Made by Luis Varela in Medellín.',
   limitsTitle: 'What it cannot tell you', sourcesTitle: 'Sources', footer: 'An independent project. Not affiliated with the city, the Área Metropolitana or Metro de Medellín.', code: 'Code and research notes',
 };
 export type Landing = typeof en;
 const es: Landing = {
-  title: 'Simulador de calles: Medellín', description: 'Amplía una calle, traza una nueva o abre una línea de metro en Medellín y mira qué pasa con el tráfico. Hecho con todas las calles del mapa, la encuesta de viajes de 2025 y los aforos de la ciudad.',
+  title: 'Cambia las calles de Medellín y mira el tráfico', description: 'Amplía una calle, traza una nueva o abre una línea de metro y mira qué pasa con el tráfico de Medellín. Gratis, en tu navegador y con datos reales.',
   h1: 'Cambia una calle de Medellín. Mira cómo responde el tráfico.',
   lead: 'Agrégale un carril a la 80, abre una línea de metro, suspende el pico y placa. Un modelo de tráfico reacomoda a todo el mundo y te muestra qué ganaste o qué perdiste.',
   open: 'Abrir el simulador', how: 'Cómo funciona', other: 'English',
@@ -55,6 +61,12 @@ const es: Landing = {
   checkTitle: 'Qué tan cerca está', checkLead: 'El modelo frente a mediciones con las que se puede comparar.', thMeasure: 'Medida', thModel: 'Modelo', thReal: 'Medido',
   checks: { rush: 'Velocidad en hora pico', free: 'Velocidad con calles vacías', volume: 'Tráfico total en {n} cruces aforados a las 7:00', corr: 'Coincidencia cruce por cruce a las 7:00' }, corrNote: 'débil, correlación {r}',
   limits: ['Sirve para comparar escenarios. No para predecir un cruce: ahí el volumen suele fallar por la mitad o más.', 'Los aforos de la ciudad son de 2017 a 2019; la encuesta de viajes es de 2025.', 'No se modelan: semáforos uno por uno, choques, lluvia, parqueo, fines de semana ni la gente que se muda porque abrieron una vía.', 'El tráfico de Rionegro y otros municipios de afuera solo entra dentro de un estimado general.', 'Son supuestos: cuánta gente va en cada vehículo, cuánto pesa el tiempo al decidir y cuántas placas restringidas circulan de todos modos.'],
+  navProjects: 'Más proyectos', contact: 'Contacto', donate: 'Donar', newTab: 'se abre en otra pestaña',
+  projectsTitle: 'Más proyectos', projectsLead: 'Otras cosas que he construido, todas funcionando.', projectsAll: 'Verlos todos en mi página',
+  projects: [['sigap', 'SIGAP', 'Almuerzos prepagados con ticket QR para una cafetería universitaria.'], ['pounce', 'Pounce', 'Mide tu salto vertical con un video del celular.'], ['hydrodrag', 'Hydrodrag', 'Muestra la resistencia del agua en cada parte del cuerpo de un nadador.'], ['qr-fast', 'QR fast', 'Códigos QR con estilo para cualquier página, probados antes de imprimir.'], ['chrome-themes', 'Temas de Chrome', 'Nadadores y un campus al pie de cada pestaña nueva.']],
+  askTitle: '¿Qué le agregarías?', askLead: 'Pide una función nueva o tu ciudad, o escríbeme si quieres saber más de cómo se hizo.',
+  asks: [['Una función nueva', 'Simulador de calles: una función nueva'], ['Otra ciudad', 'Simulador de calles: otra ciudad'], ['Más información', 'Simulador de calles: más información']], copy: 'Copiar correo', copied: 'Copiado',
+  madeBy: 'Hecho por Luis Varela en Medellín.',
   limitsTitle: 'Lo que no te puede decir', sourcesTitle: 'Fuentes', footer: 'Proyecto independiente. Sin relación con la Alcaldía, el Área Metropolitana ni el Metro de Medellín.', code: 'Código y notas de investigación',
 };
 export const landing: Record<Lang, Landing> = { en, es };

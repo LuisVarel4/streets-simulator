@@ -146,9 +146,20 @@ function changes() {
   for (const [k, ls] of groups) { const kind = k.split('|')[1], km = ls.reduce((s, l) => s + net.linkLen[l], 0) / 1000; item(net.meta.names[net.linkName[ls[0]]] || t.unnamed, `${kind === 'x' ? t.closed : kind === '-1' ? t.removeLane : t.addLane}, ${n1(km)} km`, () => { setTool('widen'); pick(ls[0], ls.length > 1); fly(sel.flatMap((l) => cm.shapes[l])); }, () => ls.forEach((l) => delete sc.lanes[l])); }
   $('changes').replaceChildren(...items); $('no-changes').hidden = items.length > 0;
 }
+/** room taken by whatever menus are showing */
+const pad = (top = 0) => {
+  const d = $('app').dataset, f = d.fold ?? '', clean = 'clean' in d;
+  if (innerWidth <= 820) return clean ? { left: 16, right: 16, top: 70, bottom: 30 } : { left: 24, right: 24, top: 120, bottom: 200 };
+  return { left: clean || f.includes('left') ? 70 : 360, right: clean || f.includes('right') ? 40 : 340, top: clean ? 40 : Math.max(90, top), bottom: clean || f.includes('time') ? 40 : 180 };
+};
+/** hides every menu, or brings them back */
+function clean(on: boolean) {
+  if (on) { setTool('explore'); $('app').dataset.clean = ''; } else delete $('app').dataset.clean;
+  $('menus').hidden = !on; (on ? $('menus') : $('hide')).focus({ preventScroll: true });
+}
 const fly = (p: LngLat[]) => {
-  const xs = p.map((q) => q[0]), ys = p.map((q) => q[1]), wide = innerWidth > 820;
-  cm.map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { padding: wide ? { left: 360, right: 340, top: tool === 'widen' ? 345 : 100, bottom: 190 } : 60, maxZoom: 14.6, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900 });
+  const xs = p.map((q) => q[0]), ys = p.map((q) => q[1]);
+  cm.map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { padding: pad(tool === 'widen' ? 345 : 100), maxZoom: 14.6, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900 });
 };
 
 // ── Controls ───────────────────────────────────────────────────────────────────────────────────
@@ -206,11 +217,16 @@ function wire() {
   };
   document.querySelectorAll<HTMLElement>('[data-for]').forEach((b) => (b.onclick = () => $(b.dataset.for!).click()));
   $('play').onclick = () => { cars.playing = !cars.playing; playLabel(); cm.map.triggerRepaint(); };
+  $('hide').onclick = () => clean(true); $('menus').onclick = () => clean(false);
+  $('whole').onclick = () => cm.map.fitBounds(city.extent, { padding: pad(), bearing: 0, pitch: 0, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 900 });
+  document.querySelectorAll<HTMLElement>('.fold').forEach((b) => (b.onclick = () => { const a = $('app'), s = new Set((a.dataset.fold ?? '').split(' ').filter(Boolean)), id = b.dataset.fold!; s.has(id) ? s.delete(id) : s.add(id); a.dataset.fold = [...s].join(' '); b.setAttribute('aria-expanded', String(!s.has(id))); }));
   $('zoom-in').onclick = () => cm.map.zoomIn(); $('zoom-out').onclick = () => cm.map.zoomOut();
   document.querySelectorAll<HTMLElement>('[data-sheet]').forEach((b) => (b.onclick = () => { const a = $('app'), s = b.dataset.sheet!; a.dataset.open = a.dataset.open === s ? '' : s; document.querySelectorAll('[data-sheet]').forEach((x) => x.setAttribute('aria-expanded', String((x as HTMLElement).dataset.sheet === a.dataset.open))); }));
   addEventListener('keydown', (e) => {
     if ((e.target as HTMLElement).matches('input[type=text]')) return;
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); travel(e.shiftKey ? hist.redo() : hist.undo()); }
+    else if (e.key.toLowerCase() === 'h' && !e.ctrlKey && !e.metaKey && !e.altKey) clean(!('clean' in $('app').dataset));
+    else if (e.key === 'Escape' && 'clean' in $('app').dataset) clean(false);
     else if (e.key === 'Escape') { if (draft.length) clearDraft(); else setTool('explore'); }
     else if (e.key === 'Enter' && draft.length > 1 && !(e.target as HTMLElement).matches('button')) finish();
     else if (e.key === 'Backspace' && draft.length && !(e.target as HTMLElement).matches('input[type=number]')) { draft.pop(); drawDraft(); selection(); }
@@ -247,6 +263,7 @@ const lanesOf = (l: number): [number, number] => sc.lanes[l] ?? [net.lanesF[l], 
 function click(p: LngLat, px: { x: number; y: number }) {
   if (tool === 'street') return addPoint(p, px);
   if (tool === 'line') { draft.push({ p, node: -1 }); drawDraft(); return selection(); }
+  if ('clean' in $('app').dataset) return; // just looking
   const l = hit(px);
   if (l >= 0) { if (tool === 'explore') setTool('widen'); return pick(l); }
   if (tool === 'widen' && cm.map.getZoom() > 12.5 && hit(px, 'local') >= 0) toast(t.hintLocal);

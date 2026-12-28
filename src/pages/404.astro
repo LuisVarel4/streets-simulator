@@ -1,14 +1,14 @@
 ---
 // Cloudflare Pages serves this for unknown addresses. Without it, every wrong URL would show the home page.
 import Base from '../layouts/Base.astro';
+import { SIM } from '../site.ts';
 ---
-<Base title="Page not found" description="This page does not exist." lang="en" altPath="/es/">
-  <meta slot="head" name="robots" content="noindex" />
+<Base title="Página no encontrada" description="Esta página no existe." lang="es">
   <main>
-    <h1>This street does not exist</h1>
-    <p>Check the address, or go back to the map.</p>
-    <a class="cta" href="/simulator/">Open the simulator</a>
-    <p class="es" lang="es">Esta calle no existe. <a href="/es/simulator/">Abrir el simulador en español</a></p>
+    <h1>Esta calle no existe</h1>
+    <p>Revisa la dirección o vuelve al mapa.</p>
+    <a class="cta" href={SIM.es}>Abrir el simulador</a>
+    <p lang="en">This street does not exist. <a href={SIM.en}>Open the simulator in English</a></p>
   </main>
 </Base>
 <style>

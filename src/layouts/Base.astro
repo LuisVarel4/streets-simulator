@@ -1,8 +1,14 @@
 ---
 import '@fontsource-variable/overpass';
 import '../styles/global.css';
-interface Props { title: string; description: string; lang: 'en' | 'es'; altPath: string; app?: boolean }
-const { title, description, lang, altPath, app } = Astro.props;
+import type { Lang } from '../i18n/ui.ts';
+import { LINKS, other } from '../site.ts';
+/** paths: this page's address in each language. Leave it out for pages that search engines should skip. */
+interface Props { title: string; description: string; lang: Lang; paths?: Record<Lang, string>; app?: boolean }
+const { title, description, lang, paths, app } = Astro.props;
+const abs = (p: string) => new URL(p, Astro.site).href, LOCALE = { es: 'es_CO', en: 'en_US' }, image = abs(`/og/${lang}.jpg`);
+const NAME = { es: 'Simulador de calles de Medellín', en: 'Medellín streets simulator' }[lang];
+const ALT = { es: 'Las calles del Valle de Aburrá vistas desde arriba, coloreadas por el tráfico de las 7 de la mañana', en: 'The streets of the Aburrá Valley from above, coloured by 7 a.m. traffic' }[lang];
 ---
 <!doctype html>
 <html lang={lang}>
@@ -11,12 +17,34 @@ const { title, description, lang, altPath, app } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta name="author" content="Luis Varela" />
     <meta name="theme-color" content={app ? '#2B4570' : '#FFF8E8'} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="alternate" hreflang={lang === 'en' ? 'es' : 'en'} href={altPath} />
-    <slot name="head" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {paths ? <Fragment>
+      <link rel="canonical" href={abs(paths[lang])} />
+      <link rel="alternate" hreflang="es" href={abs(paths.es)} />
+      <link rel="alternate" hreflang="en" href={abs(paths.en)} />
+      <link rel="alternate" hreflang="x-default" href={abs(paths.es)} />
+      <meta property="og:url" content={abs(paths[lang])} />
+      <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebApplication', name: NAME, url: abs(paths[lang]), description, inLanguage: lang, image, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: 0, priceCurrency: 'COP' }, author: { '@type': 'Person', name: 'Luis Varela', url: 'https://web.luisvarela.dev/', sameAs: [LINKS.linkedin] } })} />
+    </Fragment> : <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={NAME} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content={LOCALE[lang]} />
+    <meta property="og:locale:alternate" content={LOCALE[other(lang)]} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ALT} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <meta name="twitter:image:alt" content={ALT} />
   </head>
   <body class:list={{ app }}><slot /></body>
 </html>

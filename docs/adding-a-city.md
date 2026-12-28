@@ -44,6 +44,6 @@ node scripts/experiments.ts <id> plates   # one per example shown on the landing
 
 ## 4. Register it
 
-Add an entry to `src/cities/index.ts` with the map centre, plate restriction and preset hours. `relief` takes the image corners that `build-relief.ts` prints.
+Add an entry to `src/cities/index.ts` with the map centre, the box around its streets (`extent`), plate restriction and preset hours. `relief` takes the image corners that `build-relief.ts` prints.
 
 The pages currently show `DEFAULT_CITY`. With a second city, give each its own route and add a picker. The landing page text in `src/i18n/landing.ts` is written for Medellín.
